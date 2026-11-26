@@ -2,7 +2,7 @@ import {
   COLORS, emptyState, normalizeState, loadState, saveState, localDate, addDays,
   weekStart, sortEvents, eventTime, findConflicts, demoState,
 } from "./model.mjs";
-import { parseCalendar, createCalendar } from "./ics.mjs";
+import { parseCalendar, createCalendar, calendarImportKey } from "./ics.mjs";
 
 const views = {
   uebersicht: "Übersicht",
@@ -17,7 +17,7 @@ const weekdayFormat = new Intl.DateTimeFormat("de-DE", { weekday: "short" });
 const monthFormat = new Intl.DateTimeFormat("de-DE", { month: "long", year: "numeric" });
 const shortMonthFormat = new Intl.DateTimeFormat("de-DE", { month: "short" });
 const escapeCharacters = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
-const colors = new Set(COLORS);
+const PLANNER_KEY = "klausurplaner.v1";
 const content = document.querySelector("#content");
 const editor = document.querySelector("#editor");
 const editorForm = document.querySelector("#editor-form");
@@ -27,6 +27,10 @@ const submitButton = document.querySelector("#dialog-submit");
 const toast = document.querySelector("#toast");
 
 let state = emptyState();
+let demoPlan;
+let inDemo = false;
+let storageSnapshot = null;
+let dialogSnapshot = null;
 let storageError = "";
 let view = getView();
 let week = weekStart(localDate());
@@ -68,6 +72,7 @@ function showToast(message) {
 
 function restoreBrowserState() {
   try {
+    storageSnapshot = window.localStorage.getItem(PLANNER_KEY);
     state = loadState(window.localStorage);
     storageError = "";
   } catch (error) {
@@ -76,10 +81,21 @@ function restoreBrowserState() {
 }
 
 function persist(next, replace = false) {
+  if (inDemo) {
+    state = demoPlan = normalizeState({ ...next, demo: true });
+    return;
+  }
   if (storageError && !replace) {
     throw new Error("Öffne die Einstellungen, um eine Sicherung zu laden oder den Plan zurückzusetzen.");
   }
-  state = saveState(window.localStorage, next) ?? normalizeState(next);
+  const storage = window.localStorage;
+  if (storage.getItem(PLANNER_KEY) !== storageSnapshot) {
+    restoreBrowserState();
+    render();
+    throw new Error("Ein anderer Tab hat den Plan geändert. Öffne den Eintrag erneut.");
+  }
+  state = saveState(storage, next);
+  storageSnapshot = JSON.stringify(state);
   storageError = "";
 }
 
@@ -139,6 +155,7 @@ function eventList(events, options = {}) {
       : overlapping.length
         ? `<span class="tag tag-conflict" title="${text(conflictTitle)}">Terminkonflikt</span>`
         : "";
+    const linkedExam = event.examId ? eventById(event.examId) : null;
     const note = options.details
       ? [event.topic ? `Lernstoff: ${event.topic}` : "", event.notes, event.source ? `Quelle: ${event.source}` : "",
         overlapping.length ? `Terminhinweis: ${conflictTitle}` : ""].filter(Boolean).join(" · ")
@@ -153,9 +170,10 @@ function eventList(events, options = {}) {
           <span class="child-label"><i style="--child-color:${text(child.color)}"></i>${text(child.name)}</span>
           <span>${kindLabel(event.kind)}</span><span>${period(event)}</span>
         </div>
+        ${linkedExam ? `<p class="event-linked">Lernzeit für ${text(linkedExam.title)}</p>` : ""}
         ${note ? `<p class="event-note">${text(note)}</p>` : ""}
       </div>
-      <div class="event-actions">${status}${options.details ? button("Bearbeiten", "edit-event", { small: true, tone: "ghost", id: event.id }) : ""}</div>
+      <div class="event-actions">${status}${options.details ? button(event.done ? "Wieder öffnen" : "Erledigen", "toggle-event", { small: true, tone: "ghost", id: event.id }) : ""}</div>
     </li>`;
   }).join("")}</ul>`;
 }
@@ -172,6 +190,8 @@ function weekPanel() {
       <span class="week-label">${text(weekdayFormat.format(calendarDate(date)).replace(".", ""))}</span>
       <span class="week-date">${Number(date.slice(8))}</span>
       <span class="week-dots" aria-hidden="true">${dots}${scheduled.length > 4 ? `<small>+${scheduled.length - 4}</small>` : ""}</span>
+      ${scheduled.length ? `<span class="week-events" aria-hidden="true">${sortEvents(scheduled).slice(0, 2).map((event) =>
+        `<span class="week-event" style="--child-color:${text(childById(event.childId).color)}">${text(event.title)}</span>`).join("")}</span>` : ""}
     </button>`;
   }).join("");
   const controls = `<div class="pagination">${button("‹", "week-prev", { small: true })}${button("Heute", "week-today", { small: true })}${button("›", "week-next", { small: true })}</div>`;
@@ -270,7 +290,10 @@ function calendar() {
     button("+ Klausur", "add-exam", { tone: "primary", id: selectedDate }) + button("+ Lernzeit", "add-study", { id: selectedDate })) +
     `<section class="panel calendar-panel">
         ${panelHeader(monthFormat.format(calendarDate(visibleMonth)), "", controls)}
-        <label class="field calendar-filter">Kind<select id="calendar-child">${childOptions(calendarChild, true)}</select></label>
+        <div class="calendar-tools">
+          <label class="field calendar-filter">Kind<select id="calendar-child">${childOptions(calendarChild, true)}</select></label>
+          <label class="field calendar-jump">Zum Datum<input type="date" id="calendar-jump" value="${selectedDate}" min="1900-01-01" max="9998-12-31"></label>
+        </div>
         <div class="calendar-grid">${weekdays}${grid.join("")}</div>
       </section>
       <section class="panel selected-day">
@@ -330,7 +353,7 @@ function settingsView() {
   const tip = permission === "unsupported" ? "Dieser Browser unterstützt keine Desktop-Benachrichtigungen." :
     permission === "denied" ? "Benachrichtigungen sind in den Website-Einstellungen des Browsers blockiert." :
     active ? "Desktop-Benachrichtigungen sind aktiviert." : "Desktop-Benachrichtigungen sind ausgeschaltet.";
-  const reminderAction = permission === "unsupported" ? "" : button(active ? "Deaktivieren" : "Aktivieren", "notifications", { small: true });
+  const reminderAction = permission === "unsupported" || inDemo ? "" : button(active ? "Deaktivieren" : "Aktivieren", "notifications", { small: true });
   return page("Einstellungen", "Verwalte Erinnerungen, Kalenderdateien und lokale Sicherungen.") +
     `<div class="settings-grid">
       <section class="panel">${panelHeader("Erinnerungen")}
@@ -341,13 +364,18 @@ function settingsView() {
         <p>Übernimm einzelne Termine aus einer .ics-Datei oder übertrage deine offenen Termine samt Erinnerungen in einen anderen Kalender.</p>
         <div class="actions">${button("ICS importieren", "import-calendar", { small: true })}${button("ICS exportieren", "export-calendar", { small: true })}</div>
       </section>
-      <section class="panel">${panelHeader("Lokale Sicherung")}
-        <p>Deine Daten bleiben in diesem Browser. Speichere eine JSON-Sicherung, um sie auf einem anderen Gerät zu übernehmen oder nach dem Löschen der Browserdaten wiederherzustellen.</p>
+      <section class="panel">${panelHeader("Daten und Sicherung")}
+        <p class="storage-status">${inDemo ? "Beispielplan für diese Ansicht" : storageError ? "Browserspeicher nicht verfügbar" : "Speicherort dieses Plans: dein Browser"}</p>
+        <dl class="storage-summary">
+          <div class="storage-metric"><dt>Kinderprofile</dt><dd>${state.children.length}</dd></div>
+          <div class="storage-metric"><dt>Termine</dt><dd>${state.events.length}</dd></div>
+        </dl>
+        <p>Der Familienplan wird beim Speichern als JSON im Webspeicher des Browsers abgelegt. Er ist an dieses Browserprofil und diese Webadresse gebunden. Mit einer JSON-Sicherung kannst du ihn auf ein anderes Gerät übertragen.</p>
         <div class="actions">${button("JSON sichern", "backup", { small: true })}${button("JSON laden", "restore", { small: true })}</div>
       </section>
       <section class="panel">${panelHeader("Beispiele und Neustart")}
-        <p>Beispieldaten zeigen zwei Kinder und typische Termine. Beim Zurücksetzen werden die Daten dieses Familienplans aus dem Browser entfernt.</p>
-        <div class="actions">${button("Beispiel öffnen", "demo", { small: true })}${button("Plan zurücksetzen", "reset", { tone: "danger", small: true })}</div>
+        <p>Der Beispielmodus öffnet fiktive Daten in einer eigenen Ansicht. „Plan zurücksetzen“ betrifft den gerade geöffneten Plan.</p>
+        <div class="actions">${inDemo ? button("Zum Familienplan", "leave-demo", { small: true }) : button("Beispiel öffnen", "demo", { small: true })}${button("Plan zurücksetzen", "reset", { tone: "danger", small: true })}</div>
       </section>
     </div>`;
 }
@@ -365,7 +393,9 @@ function render() {
   });
   const storageNotice = storageError
     ? `<div class="notice notice-warning" role="alert"><strong>Daten konnten nicht geladen werden.</strong><p>${text(storageError)} <a href="#daten">Zu den Einstellungen</a></p></div>` : "";
-  const demoNotice = state.demo ? `<div class="notice demo-notice"><span><strong>Beispielmodus</strong> · Fiktive Termine</span>${button("Beispiel beenden", "reset", { small: true, tone: "ghost" })}</div>` : "";
+  const demoNotice = inDemo
+    ? `<div class="notice demo-notice"><span><strong>Beispielmodus</strong> · Fiktive Termine</span>${button("Zum Familienplan", "leave-demo", { small: true, tone: "ghost" })}</div>`
+    : state.demo ? `<div class="notice demo-notice"><span><strong>Dieser Plan enthält Beispieldaten.</strong></span>${button("Hinweis ausblenden", "keep-demo-data", { small: true, tone: "ghost" })}</div>` : "";
   content.innerHTML = storageNotice + demoNotice + pages[view]();
 }
 function modal(title, body, handler, label = "Speichern") {
@@ -375,6 +405,7 @@ function modal(title, body, handler, label = "Speichern") {
   editorError.hidden = true;
   submitButton.textContent = label;
   dialogSubmit = handler;
+  dialogSnapshot = storageSnapshot;
   editor.showModal();
 }
 
@@ -392,10 +423,11 @@ function confirmChange(title, message, handler) {
   modal(title, `<p>${text(message)}</p>`, handler, "Bestätigen");
 }
 
-function editChild(id) {
+function editChild(id, afterSave) {
   const existing = childById(id);
   const child = existing || { id: crypto.randomUUID(), name: "", grade: "", color: COLORS[state.children.length % COLORS.length] };
-  const options = COLORS.map((color, index) => `<label class="color-option" title="Farbe ${index + 1}"><input type="radio" name="color" aria-label="Farbe ${index + 1}" value="${color}" ${color === child.color ? "checked" : ""}><span class="color-swatch" style="background:${color};--child-color:${color}" aria-hidden="true">●</span></label>`).join("");
+  const availableColors = COLORS.includes(child.color) ? COLORS : [child.color, ...COLORS];
+  const options = availableColors.map((color, index) => `<label class="color-option" title="Farbe ${index + 1}"><input type="radio" name="color" aria-label="Farbe ${index + 1}" value="${color}" ${color === child.color ? "checked" : ""}><span class="color-swatch" style="background:${color};--child-color:${color}" aria-hidden="true">●</span></label>`).join("");
   modal(existing ? "Kind bearbeiten" : "Kind hinzufügen",
     `<div class="form-grid">${field("Name oder Spitzname", "name", child.name, "text", "required maxlength=40")}${field("Klasse (optional)", "grade", child.grade, "text", "maxlength=20")}
       <fieldset class="full-width"><legend>Kalenderfarbe</legend>${options}</fieldset></div>
@@ -403,17 +435,23 @@ function editChild(id) {
     (data) => {
       const item = { ...child, name: data.get("name").trim(), grade: data.get("grade").trim(), color: data.get("color") };
       change({ ...state, children: existing ? state.children.map((old) => old.id === id ? item : old) : [...state.children, item] }, "Kind gespeichert.");
+      afterSave?.(item.id);
     });
 }
 
-function editEvent(kind, id, date, linked) {
+function examOptions(childId, examId) {
+  return '<option value="">Ohne Zuordnung</option>' + sortEvents(state.events.filter((event) => event.childId === childId && event.kind === "exam"))
+    .map((event) => `<option value="${text(event.id)}"${selected(examId, event.id)}>${text(event.title + " · " + dateLabel(event.date))}</option>`).join("");
+}
+
+function editEvent(kind, id, date, linked, preselectedChild) {
   if (!state.children.length) {
-    editChild();
+    editChild("", (childId) => editEvent(kind, id, date, linked, childId));
     return;
   }
   const existing = eventById(id);
   const event = existing || {
-    id: crypto.randomUUID(), kind, childId: linked?.childId || calendarChild || state.children[0].id, title: linked ? `Lernen für ${linked.title}` : "",
+    id: crypto.randomUUID(), kind, childId: linked?.childId || preselectedChild || (view === "kalender" && calendarChild) || (view === "termine" && filters.child) || state.children[0].id, title: linked ? `Lernen für ${linked.title}` : "",
     date: date || localDate(), time: "", endTime: "", notes: "", topic: linked?.topic || "", source: "", reminderDays: 1, done: false, examId: linked?.id || "", importKey: "",
   };
   const reminderOptions = [["", "Aus"], [0, "Am selben Tag"], [1, "1 Tag vorher"], [2, "2 Tage vorher"], [3, "3 Tage vorher"], [7, "1 Woche vorher"]]
@@ -428,6 +466,7 @@ function editEvent(kind, id, date, linked) {
       ${field("Ende (optional)", "endTime", event.endTime, "time")}
       ${field("Lernstoff (optional)", "topic", event.topic, "text", "maxlength=200")}
       ${field("Quelle (optional)", "source", event.source, "text", "maxlength=150")}
+      ${event.kind === "study" ? `<label class="field full-width">Zugehörige Klausur<select name="examId">${examOptions(event.childId, event.examId)}</select></label>` : ""}
       <label class="field full-width">Notizen<textarea name="notes" rows="3" maxlength="1500">${text(event.notes)}</textarea></label>
       <label class="full-width"><input type="checkbox" name="done"${event.done ? " checked" : ""}> Erledigt</label>
     </div>
@@ -437,7 +476,7 @@ function editEvent(kind, id, date, linked) {
       for (const key of ["title", "childId", "date", "time", "endTime", "topic", "source", "notes"]) item[key] = data.get(key).trim();
       item.done = data.has("done");
       item.reminderDays = data.get("reminderDays") === "" ? null : Number(data.get("reminderDays"));
-      if (item.childId !== event.childId) item.examId = "";
+      item.examId = item.kind === "study" ? String(data.get("examId") || "") : "";
       const events = state.events.map((old) => {
         if (old.id === id) return item;
         return old.examId === id && item.childId !== old.childId ? { ...old, examId: "" } : old;
@@ -459,7 +498,7 @@ function loadFile(kind) {
   const calendarImport = kind === "ics";
   modal(calendarImport ? "Kalender importieren" : "Sicherung laden",
     `<label class="field">${calendarImport ? "ICS-Datei" : "JSON-Datei"}<input type="file" name="file" accept=".${kind}" required></label>
-    <p>${calendarImport ? "Einzeltermine aus der Datei werden als Klausuren übernommen. Terminserien und mehrtägige Termine werden übersprungen." : "Die Sicherung ersetzt den aktuellen Familienplan nach deiner Bestätigung."}</p>`,
+    <p>${calendarImport ? "Einzeltermine werden übernommen. Bei Dateien aus anderen Kalendern erscheinen sie als Klausuren. Terminserien und mehrtägige Termine werden übersprungen." : "Die Sicherung ersetzt den aktuellen Familienplan nach deiner Bestätigung."}</p>`,
     async (data) => {
       const file = data.get("file");
       if (file.size > 5_000_000) throw new Error("Die Datei darf höchstens 5 MB groß sein.");
@@ -473,7 +512,10 @@ function loadFile(kind) {
         try { raw = JSON.parse(input); } catch { throw new Error("Die Datei enthält kein gültiges JSON."); }
         const restored = normalizeState(raw);
         confirmChange("Sicherung übernehmen", `Der Plan wird durch ${restored.children.length} Kinder und ${restored.events.length} Termine aus der Sicherung ersetzt.`,
-          () => change(restored, "Sicherung übernommen.", true));
+          () => {
+            resetFilters();
+            change(restored, "Sicherung übernommen.", true);
+          });
       }
     }, "Datei prüfen");
 }
@@ -484,12 +526,13 @@ function previewImport({ entries, skipped }) {
     `<label class="field">Kind<select name="childId" required>${childOptions("")}</select></label><p>${entries.length} Einzeltermine · ${skipped} übersprungen</p><ul>${list}</ul>`,
     (data) => {
       const childId = data.get("childId");
-      const seen = new Set(state.events.filter((event) => event.childId === childId).map((event) => event.importKey));
+      const seen = new Set(state.events.filter((event) => event.childId === childId)
+        .flatMap((event) => [event.importKey, calendarImportKey(event.id)]));
       const added = [];
       for (const item of entries) {
         if (seen.has(item.importKey)) continue;
         seen.add(item.importKey);
-        added.push({ ...item, id: crypto.randomUUID(), childId, kind: "exam", source: "Kalenderimport", reminderDays: 1, done: false, examId: "", topic: "" });
+        added.push({ kind: "exam", source: "Kalenderimport", reminderDays: 1, topic: "", ...item, id: crypto.randomUUID(), childId, done: false, examId: "" });
       }
       if (!added.length) { showToast("Diese Termine sind bereits vorhanden."); return; }
       change({ ...state, events: [...state.events, ...added] }, `${added.length} Termine importiert.`);
@@ -501,6 +544,11 @@ function goToDate(date) {
   visibleMonth = date.slice(0, 7) + "-01";
 }
 
+function resetFilters() {
+  calendarChild = "";
+  filters = { child: "", kind: "", query: "", scope: "upcoming" };
+}
+
 async function action(name, id) {
   switch (name) {
     case "close-dialog": editor.close(); break;
@@ -509,6 +557,13 @@ async function action(name, id) {
     case "add-exam": editEvent("exam", "", id); break;
     case "add-study": editEvent("study", "", id); break;
     case "edit-event": if (eventById(id)) editEvent("", id); break;
+    case "toggle-event": {
+      const event = eventById(id);
+      if (!event) break;
+      change({ ...state, events: state.events.map((item) => item.id === id ? { ...item, done: !item.done } : item) },
+        event.done ? "Termin wieder geöffnet." : "Termin als erledigt markiert.");
+      break;
+    }
     case "study-for": {
       const exam = eventById(id);
       if (exam) editEvent("study", "", exam.date > localDate() ? addDays(exam.date, -1) : exam.date, exam);
@@ -548,20 +603,38 @@ async function action(name, id) {
       content.querySelector(`[data-action="select-day"][data-id="${id}"]`)?.focus();
       break;
     case "demo":
-      if (!state.events.length && !state.children.length && !storageError) change(demoState(), "Beispieldaten geladen.");
-      else confirmChange("Beispiel öffnen", "Die Beispieldaten ersetzen den aktuellen Plan. Eine JSON-Sicherung kann ihn später wiederherstellen.", () => change(demoState(), "Beispieldaten geladen.", true));
+      inDemo = true;
+      state = demoPlan ??= demoState();
+      resetFilters();
+      render();
+      showToast("Beispielplan geöffnet.");
+      break;
+    case "leave-demo":
+      inDemo = false;
+      state = emptyState();
+      resetFilters();
+      restoreBrowserState();
+      render();
+      showToast("Familienplan geöffnet.");
+      break;
+    case "keep-demo-data":
+      change({ ...state, demo: false }, "Hinweis ausgeblendet.");
       break;
     case "reset":
-      confirmChange("Plan zurücksetzen", "Alle Kinder und Termine werden aus dem aktuellen Browserplan entfernt.", () => {
-        calendarChild = "";
-        filters = { child: "", kind: "", query: "", scope: "upcoming" };
-        change(emptyState(), "Plan zurückgesetzt.", true);
+      confirmChange("Plan zurücksetzen", inDemo ? "Der Beispielplan wird mit den ursprünglichen Beispieldaten neu geladen." : "Alle Kinder und Termine werden aus diesem Browserplan entfernt.", () => {
+        resetFilters();
+        change(inDemo ? demoState() : emptyState(), inDemo ? "Beispielplan zurückgesetzt." : "Plan zurückgesetzt.", true);
       });
       break;
-    case "backup": download(JSON.stringify(state, null, 2), `klausurplaner-${localDate()}.json`, "application/json"); break;
+    case "backup": {
+      const value = storageError && !inDemo ? storageSnapshot : JSON.stringify(state, null, 2);
+      if (!value) { showToast("Es sind keine lesbaren Plandaten für den Export vorhanden."); break; }
+      download(value, `klausurplaner-${localDate()}.json`, "application/json");
+      break;
+    }
     case "restore": loadFile("json"); break;
     case "import-calendar":
-      if (state.children.length) loadFile("ics"); else editChild();
+      if (state.children.length) loadFile("ics"); else editChild("", () => loadFile("ics"));
       break;
     case "export-calendar": {
       const events = state.events.filter((event) => !event.done);
@@ -583,7 +656,7 @@ async function action(name, id) {
 
 function checkReminders() {
   if (day !== localDate() && !editor.open) render();
-  if (!state.settings.notifications || typeof Notification === "undefined" || Notification.permission !== "granted") return;
+  if (inDemo || !state.settings.notifications || typeof Notification === "undefined" || Notification.permission !== "granted") return;
   try {
     const key = "klausurplaner.sent-reminders.v1";
     const saved = JSON.parse(localStorage.getItem(key) ?? "[]");
@@ -613,6 +686,9 @@ editorForm.addEventListener("submit", async (event) => {
   editorError.hidden = true;
   submitButton.disabled = true;
   try {
+    if (!inDemo && dialogSnapshot !== storageSnapshot) {
+      throw new Error("Ein anderer Tab hat den Plan geändert. Schließe den Dialog und öffne den Eintrag erneut.");
+    }
     await handler(new FormData(editorForm));
     if (dialogSubmit === handler) editor.close();
   } catch (error) {
@@ -639,6 +715,13 @@ document.addEventListener("change", (event) => {
   if (["filter-child", "filter-kind", "filter-scope"].includes(id)) {
     filters[id.slice(7)] = value;
     document.querySelector("#filtered-results").innerHTML = filterResults();
+  } else if (event.target.name === "childId" && editor.open) {
+    const examPicker = editorForm.elements.namedItem("examId");
+    if (examPicker) examPicker.innerHTML = examOptions(value, examPicker.value);
+  } else if (id === "calendar-jump" && value && event.target.validity.valid) {
+    goToDate(value);
+    render();
+    document.querySelector("#calendar-jump")?.focus();
   } else if (id === "calendar-child") {
     calendarChild = value;
     render();
@@ -653,8 +736,10 @@ window.addEventListener("hashchange", () => {
   window.scrollTo(0, 0);
 });
 window.addEventListener("storage", (event) => {
-  if (!event.key || event.key === "klausurplaner.v1") {
+  if (!inDemo && (!event.key || event.key === PLANNER_KEY)) {
     restoreBrowserState();
+    if (!childById(filters.child)) filters.child = "";
+    if (!childById(calendarChild)) calendarChild = "";
     render();
   }
 });

@@ -1,4 +1,6 @@
 const reminders = new Set([0, 1, 2, 3, 7]);
+const alarmTrigger = Symbol("alarm trigger");
+const plannerUidSuffix = "@klausurplaner.local";
 const utf8 = new TextEncoder();
 const hour = 60 * 60 * 1000;
 const day = 24 * hour;
@@ -88,7 +90,8 @@ function readDateProperty(property, formatters) {
   const { allDay, wallDate, utc } = basic;
   const zone = property.params.get("TZID")?.replace(/^\//, "");
   const valueType = property.params.get("VALUE")?.toUpperCase();
-  if ((valueType === "DATE" && !allDay) || (valueType === "DATE-TIME" && allDay)) return null;
+  if (valueType && valueType !== (allDay ? "DATE" : "DATE-TIME")) return null;
+  if (zone && (allDay || utc)) return null;
 
   const fixed = !allDay && Boolean(utc || zone);
   const instant = !utc && fixed ? zonedInstant(wallDate, zone, formatters) : wallDate;
@@ -142,6 +145,21 @@ function durationInMilliseconds(property, allDay) {
   return elapsed > 0 && Number.isSafeInteger(elapsed) ? elapsed : null;
 }
 
+function uidKey(uid, recurrence = "") {
+  return JSON.stringify(["uid", uid, recurrence]);
+}
+
+export function calendarImportKey(id) {
+  return uidKey(id + plannerUidSuffix);
+}
+
+function plannerReminder(trigger) {
+  if (trigger === "PT0S") return 0;
+  const match = /^-P([0-9]+)D$/.exec(trigger ?? "");
+  const value = match ? Number(match[1]) : null;
+  return reminders.has(value) ? value : null;
+}
+
 function readEvent(properties, formatters) {
   // Skip series masters instead of expanding them without a bounded date range.
   // Explicit, non-cancelled occurrence overrides can still be imported.
@@ -183,10 +201,23 @@ function readEvent(properties, formatters) {
   const recurrence = readDateProperty(recurrenceProperty, formatters);
   if (recurrenceProperty && (!recurrence || recurrence.allDay !== start.allDay)) return null;
 
-  const key = uid
-    ? ["uid", uid, recurrence ? occurrenceKey(recurrence) : ""]
-    : ["start", occurrenceKey(start), title];
-  return { title, date: start.date, time: start.allDay ? "" : start.time, endTime, notes, importKey: JSON.stringify(key) };
+  const importKey = uid
+    ? uidKey(uid, recurrence ? occurrenceKey(recurrence) : "")
+    : JSON.stringify(["start", occurrenceKey(start), title]);
+  const entry = { title, date: start.date, time: start.allDay ? "" : start.time, endTime, notes, importKey };
+
+  if (uid.endsWith(plannerUidSuffix)) {
+    const category = properties.get("CATEGORIES")?.value.split(",", 1)[0];
+    entry.kind = category === "Lernzeit" ? "study" : "exam";
+    entry.topic = unescapeText(properties.get("X-KLAUSURPLANER-TOPIC")?.value).trim();
+    entry.source = unescapeText(properties.get("X-KLAUSURPLANER-SOURCE")?.value).trim();
+    entry.reminderDays = plannerReminder(properties.get(alarmTrigger));
+  }
+
+  // Skip a record that cannot fit the data model while importing other valid events.
+  if (title.length > 200 || notes.trim().length > 10000 || importKey.length > 2000 ||
+      entry.topic?.length > 4000 || entry.source?.length > 500) return null;
+  return entry;
 }
 
 export function parseCalendar(text) {
@@ -221,6 +252,9 @@ export function parseCalendar(text) {
       }
     } else if (properties && stack.length === 2 && !properties.has(property.name)) {
       properties.set(property.name, property);
+    } else if (properties && stack.length === 3 && stack[2] === "VALARM" &&
+               property.name === "TRIGGER" && !properties.has(alarmTrigger)) {
+      properties.set(alarmTrigger, property.value.trim().toUpperCase());
     }
   }
 
@@ -281,7 +315,7 @@ export function createCalendar(events, children) {
     const categories = [kind, childName].filter(Boolean).map(escapeText).join(",");
     lines.push(
       "BEGIN:VEVENT",
-      "UID:" + escapeText(event.id) + "@klausurplaner.local",
+      "UID:" + escapeText(event.id + plannerUidSuffix),
       "DTSTAMP:" + stamp,
       (event.time ? "DTSTART:" : "DTSTART;VALUE=DATE:") + start,
       "SUMMARY:" + summary,
