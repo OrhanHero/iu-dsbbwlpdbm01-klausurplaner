@@ -10,6 +10,12 @@ const views = {
   termine: "Termine",
   kinder: "Kinder",
   daten: "Einstellungen",
+  projekt: "Projekt",
+  problem: "Problem",
+  umfrage: "Umfrage",
+  markt: "Markt & Wettbewerb",
+  geschaeftsmodell: "Business Model Canvas",
+  ki: "KI-Nutzung",
 };
 const dateFormat = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "long", year: "numeric" });
 const headingDateFormat = new Intl.DateTimeFormat("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -380,8 +386,250 @@ function settingsView() {
     </div>`;
 }
 
+function docPanel(title, subtitle, body) {
+  return `<section class="panel"><div class="doc-content">${panelHeader(title, subtitle)}${body}</div></section>`;
+}
+
+function docStub(title, subtitle, hint) {
+  return `<section class="panel"><div class="doc-content">${panelHeader(title, subtitle)}<div class="doc-hint"><p>${text(hint)}</p></div></div></section>`;
+}
+
+function projektDoku() {
+  const steckbrief = [
+    ["Thema", "Digitaler Klausurplaner für Eltern"],
+    ["Zielgruppe", "Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen)"],
+    ["Arbeitsform", "Einzelarbeit (genehmigte Sonderregelung)"],
+    ["Empirische Methode", "anonymer Online-Umfragebogen statt Interviews (Sonderregelung)"],
+    ["Doku-Stack", "Kiro + GitHub Markdown + PDF-Export für myCampus (7–10 Seiten, APA)"],
+  ].map(([label, value]) => `<tr><th scope="row">${text(label)}</th><td>${text(value)}</td></tr>`).join("");
+
+  const phasen = ["REAL PROBLEM", "REAL PEOPLE", "EVIDENCE", "DECISION", "BUSINESS MODEL", "TEST", "ITERATION"]
+    .map((phase) => `<li>${text(phase)}</li>`).join("");
+
+  const deliverables = [
+    ["D1 Problem Brief", "fertig"],
+    ["D2 Customer Evidence", "Konzept/Fragebogen fertig, echte Daten folgen"],
+    ["D3 Business Model Landscape", "fertig"],
+    ["D4 Business Model Canvas v1.0", "Entwurf (hypothesengetrieben)"],
+  ].map(([deliverable, status]) => `<tr><td>${text(deliverable)}</td><td>${text(status)}</td></tr>`).join("");
+
+  return page("Projektdokumentation", "Digitale Business-Modelle (DSBBWLPDBM01) · IU Internationale Hochschule") +
+    `<section class="panel"><div class="doc-content">
+      <div class="doc-hint"><p>Die oben erreichbare App ist der funktionsfähige Prototyp; die folgenden Seiten dokumentieren das Geschäftsmodell-Projekt dahinter.</p></div>
+    </div></section>` +
+    docPanel("Steckbrief", "", `<table class="doc-table"><tbody>${steckbrief}</tbody></table>`) +
+    docPanel("IU-Phasenlogik", "", `<ol class="doc-phases">${phasen}</ol>`) +
+    docPanel("Deliverable-Status", "",
+      `<table class="doc-table"><thead><tr><th scope="col">Deliverable</th><th scope="col">Status</th></tr></thead><tbody>${deliverables}</tbody></table>
+       <p class="doc-note">Der Umfragebogen ist Teil von D2.</p>`);
+}
+
+function projektProblem() {
+  const kontext = [
+    "Zielgruppe: Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen); besonders betroffen sind Haushalte mit mehreren Kindern und/oder berufstätige Eltern.",
+    "Nutzungskontext: der familiäre Schulalltag während der Prüfungsphasen, in dem Klausurtermine, Lernumfänge und zeitliche Überschneidungen koordiniert werden müssen.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const loesungen = [
+    "Manuelles Übertragen von Terminen in den (digitalen oder analogen) Familienkalender.",
+    "Nachfragen bei den Kindern, um Termine und Lernumfänge zu erfahren.",
+    "Eltern-Chatgruppen (z. B. in Messengern) zum informellen Austausch.",
+    "Nutzung schulzentrierter Apps (z. B. Untis, SchoolFox) mit teils passiven oder eingeschränkten Eltern-Ansichten.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const defizite = [
+    "Termine werden kurzfristig übersehen.",
+    "Vorbereitungszeiten fehlen bzw. werden zu spät erkannt.",
+    "Hoher organisatorischer Stress im Familienalltag.",
+    "Informationen liegen dezentral und in unterschiedlichen Formaten vor.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const hypothesen = [
+    "H1: Eltern verlieren während der Prüfungsphasen regelmäßig den Überblick über Klausurtermine ihrer Kinder.",
+    "H2: Die dezentrale Verteilung der Informationen über mehrere Kanäle ist eine Hauptursache des Problems.",
+    "H3: Bestehende Schul- und Familien-Apps decken den elternspezifischen Klausur-Überblick nur unzureichend ab.",
+    "H4: Das Problem verursacht spürbaren organisatorischen Stress und Mehraufwand im Familienalltag.",
+    "H5: Es besteht Zahlungs- bzw. Nutzungsbereitschaft für eine zentrale, elternorientierte Lösung.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  return page("Problem", "Deliverable 1 – Problem Brief") +
+    docPanel("Problem Statement (wörtlich)", "",
+      `<blockquote class="doc-quote">Eltern von Schulkinder:innen haben im Schulalltag während der Prüfungsphasen das Problem, den Überblick über bevorstehende Klausurtermine, Lernumfänge und Überschneidungen ihrer Kinder zu verlieren, weil Klausurpläne dezentral über Zettel, unterschiedliche Schul-Apps (Untis, SchoolFox etc.) oder mündliche Informationen kommuniziert werden. Bisher wird dieses Problem durch manuelles Übertragen in den Familienkalender, Nachfragen bei den Kindern oder Eltern-Chatgruppen gelöst. Dabei besteht insbesondere das Defizit, dass Termine kurzfristig übersehen werden, Vorbereitungszeiten fehlen und hoher organisatorischer Stress im Familienalltag entsteht.</blockquote>`) +
+    docPanel("Nutzungskontext & Zielgruppe", "",
+      `<ul>${kontext}</ul>
+       <h3>Bestehende Lösungen und Verhaltensweisen</h3><ul>${loesungen}</ul>
+       <h3>Erkennbare Defizite</h3><ul>${defizite}</ul>`) +
+    docPanel("Ausgangshypothesen", "noch nicht empirisch validiert",
+      `<div class="doc-hint"><p>Die folgenden Punkte sind Hypothesen und noch nicht empirisch validiert. Sie werden über die Online-Umfrage (D2) überprüft.</p></div>
+       <ul>${hypothesen}</ul>`);
+}
+
+function projektUmfrage() {
+  function fragen(items, start) {
+    return `<ol class="doc-questions" start="${start}">${items.map((item) => `<li>${text(item)}</li>`).join("")}</ol>`;
+  }
+
+  const konzept = [
+    "Ziel: 20–40 anonyme Antworten von Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen).",
+    "Methode: anonymer Online-Umfragebogen.",
+    "Zweck: Validierung der Ausgangshypothesen H1–H5 (Problemrelevanz, Ursachen, Ausweichlösungen, Defizite, Lösungsbedarf).",
+    "Anonymität & Datenschutz: Es werden keine personenbezogenen Daten (Name, Adresse, Geburtsdatum, Namen/Schulen realer Kinder) erhoben; die Antworten werden ausschließlich aggregiert ausgewertet.",
+    "Skalen: In Abschnitt 3 werden Likert-Skalen von 1 bis 5 verwendet (1 = trifft überhaupt nicht zu, 5 = trifft voll zu).",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const abschnitt1 = [
+    'Haben Sie mindestens ein schulpflichtiges Kind? (Ja / Nein) [Screening: bei "Nein" Umfrageende]',
+    "Besucht mindestens eines Ihrer Kinder eine weiterführende Schule? (Ja / Nein)",
+    "Wie viele schulpflichtige Kinder leben in Ihrem Haushalt? (1 / 2 / 3 / 4 oder mehr)",
+    "In welcher Jahrgangsstufe befindet sich Ihr ältestes schulpflichtiges Kind? (Mehrfachauswahl / Bereich)",
+    "Welche Rolle beschreibt Sie am ehesten? (Elternteil / Erziehungsberechtigte Person / Sonstige)",
+    "Wie würden Sie Ihre berufliche Auslastung einschätzen? (Vollzeit / Teilzeit / nicht berufstätig / Sonstiges)",
+  ];
+  const abschnitt2 = [
+    "Über welche Kanäle erfahren Sie von Klausur-/Prüfungsterminen Ihrer Kinder? (Mehrfachauswahl: Schul-App z. B. Untis/SchoolFox / Zettel & Hefte / mündlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Sonstiges)",
+    "Welche App(s) oder Werkzeuge nutzen Sie aktuell für die Familien-/Schulorganisation? (offene Antwort oder Auswahlliste)",
+    "Wie viele unterschiedliche Kanäle müssen Sie typischerweise im Blick behalten? (1 / 2 / 3 / 4 oder mehr)",
+    "Wie werden die Termine aktuell in Ihrer Familie zusammengeführt? (gar nicht / Familienkalender / Kalender-App / Papier / im Kopf / Sonstiges)",
+  ];
+  const abschnitt3 = [
+    '"Ich verliere während der Prüfungsphasen den Überblick über Klausurtermine meiner Kinder." (1–5)',
+    '"Es kommt vor, dass Klausurtermine kurzfristig übersehen werden." (1–5)',
+    '"Mir fehlt ausreichend Vorbereitungszeit, weil ich zu spät von Terminen erfahre." (1–5)',
+    '"Die Organisation der Prüfungsphasen verursacht bei mir Stress." (1–5)',
+    '"Die Informationen sind über zu viele Kanäle verteilt." (1–5)',
+    '"Terminüberschneidungen zwischen Fächern/Kindern sind schwer zu erkennen." (1–5)',
+    "O-Ton (offen): Beschreiben Sie eine konkrete Situation, in der die Organisation von Klausurterminen besonders schwierig war.",
+    "O-Ton (offen): Was ist für Sie der größte Stressfaktor rund um die Prüfungsphasen Ihrer Kinder?",
+  ];
+  const abschnitt4 = [
+    "Wie lösen Sie das Problem heute? (Mehrfachauswahl: manuelles Übertragen in den Familienkalender / Nachfragen bei den Kindern / Eltern-Chatgruppen / Schul-App / gar nicht / Sonstiges)",
+    "Wie zufrieden sind Sie mit Ihrer aktuellen Lösung? (Likert 1–5: 1 = sehr unzufrieden, 5 = sehr zufrieden)",
+    "Welche Nachteile hat Ihre aktuelle Lösung? (offene Antwort)",
+    "Welche Funktion fehlt Ihnen heute am meisten? (offene Antwort)",
+  ];
+  const abschnitt5 = [
+    '"Eine App, die alle Klausurtermine meiner Kinder zentral bündelt, wäre für mich hilfreich." (Likert 1–5)',
+    "Welche Funktionen wären Ihnen am wichtigsten? (Mehrfachauswahl: zentrale Terminübersicht / automatische Erinnerungen / Erkennung von Überschneidungen / Lernzeit-Planung / Mehr-Kinder-Ansicht / Import aus Schul-Apps / Sonstiges)",
+    '"Ich wäre bereit, für eine solche Lösung zu zahlen." (Likert 1–5)',
+    "Falls zahlungsbereit: Welches Preismodell fänden Sie angemessen? (einmalig / Abo monatlich / Abo jährlich / kostenlos mit Zusatzfunktionen / weiß nicht)",
+    "O-Ton (offen): Was müsste eine ideale Lösung leisten, damit sie Ihren Alltag spürbar erleichtert?",
+  ];
+
+  return page("Umfrage", "Deliverable 2 – Umfragebogen & Befragungskonzept") +
+    docPanel("Befragungskonzept", "", `<ul>${konzept}</ul>`) +
+    docPanel("Fragenkatalog", "27 Fragen in 5 Abschnitten",
+      `<h3>Abschnitt 1 – Screening & Demografie</h3>${fragen(abschnitt1, 1)}
+       <h3>Abschnitt 2 – Ist-Zustand & Informationskanäle</h3>${fragen(abschnitt2, 7)}
+       <h3>Abschnitt 3 – Schmerzpunkte & Belastung (Likert 1–5: 1 = trifft überhaupt nicht zu, 5 = trifft voll zu)</h3>${fragen(abschnitt3, 11)}
+       <h3>Abschnitt 4 – Bisherige Ausweichlösungen & Defizite</h3>${fragen(abschnitt4, 19)}
+       <h3>Abschnitt 5 – Lösungsbedarf (Problem-Solution-Fit)</h3>${fragen(abschnitt5, 23)}`) +
+    `<section class="panel"><div class="doc-content"><div class="doc-hint"><p>Ergebnisse (Customer Evidence) folgen nach der Datenerhebung. Es liegen noch KEINE echten Umfragedaten vor (IU-Regel: keine synthetischen Primärdaten).</p></div></div></section>`;
+}
+
+function projektMarkt() {
+  const kategorieA = [
+    "Schulmanager Online (schulmanager-online.de): modulare Plattform für Schulen mit nach eigenen Angaben über 4.000 Schulen und 33 Modulen; relevant u. a. das Modul \u201EKlassenarbeiten – Alle Klassenarbeiten auf einen Blick\u201C und ein zentraler Kalender. Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
+    "Sdui (sdui.de): Teil von \u201ESeven Education\u201C, positioniert als vernetzte Bildungsplattform in drei Suites (Schulverwaltung; Kommunikation; Lernmanagement), DSGVO-konform; belegte B2B-Beispiele: Saarland (OSS-Messenger auf Sdui-Basis) und Stadt Solingen (Empfehlung als Standard). Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
+    "SchoolFox (foxeducation.com/schoolfox): Schulkommunikations-App mit digitalem Klassenbuch, Zahlungsmanagement FoxPay sowie Übersetzung in über 46 Sprachen. Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
+    "WebUntis / Untis: schulzentrierte Stundenplan- und Klassenbuch-Software; konkretes Preis-/Lizenzmodell als Annahme (Hypothese, noch nicht validiert – Quelle während der Recherche nicht erreichbar).",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const kategorieB = [
+    "TimeTree (timetreeapp.com): geteilter Familien-/Gruppenkalender im Freemium-Modell: Gratis-Version werbefinanziert; TimeTree Premium 4,49 USD/Monat bzw. 44,99 USD/Jahr (Preise regionsabhängig). Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
+    "Google/Apple Familienkalender: für Endnutzer kostenlos; Monetarisierung indirekt über Plattform-Ökosystem und Gerätebindung (Hidden Revenue).",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const kategorieC = [
+    "Analoge Wandkalender, Hausaufgabenhefte, WhatsApp-Elterngruppen, Kühlschranknotizen: etablierte Verhaltensweisen ohne eigentliches Geschäftsmodell und ohne Monetarisierung.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  const marktlogik = [
+    ["WebUntis / Untis", "B2B-Lizenz / SaaS-Abo, Lock-in", "Lizenz-/Abo-Erlöse von Schulen (konkret: Annahme, noch nicht validiert)"],
+    ["SchoolFox", "B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay)", "Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement"],
+    ["Sdui", "B2B-SaaS-Plattform, Lock-in", "Lizenz-/Vertragsmodelle mit Schulen, Kommunen, Ministerien"],
+    ["Schulmanager Online", "B2B-SaaS, modular (Baukasten), Lock-in / Long Tail", "Lizenz je Schule; modular zubuchbar, kostenlos testbar"],
+    ["TimeTree", "Freemium + werbefinanziert", "Werbung (Gratis) + Premium-Abo (4,49 USD/Monat bzw. 44,99 USD/Jahr)"],
+    ["Google/Apple Familienkalender", "Plattform / Ökosystem, Hidden Revenue, Lock-in", "Indirekt über Gerätebindung und Ökosystem (für Endnutzer kostenlos)"],
+    ["Substitute (analog/informell)", "Kein Geschäftsmodell", "Keine Monetarisierung"],
+  ].map(([objekt, muster, capture]) => `<tr><td>${text(objekt)}</td><td>${text(muster)}</td><td>${text(capture)}</td></tr>`).join("");
+
+  const vergleich = [
+    ["Kategorie A (B2B-Schul-Apps)", "nein", "ja", "nein"],
+    ["Kategorie B (B2C-Familien-Apps)", "ja", "nein", "nein"],
+    ["Kategorie C (Substitute)", "ja", "teilweise", "nein"],
+    ["Geplante Lösung (Klausurplaner)", "ja", "ja", "ja"],
+  ].map(([objekt, eltern, schul, uebergreifend]) => `<tr><td>${text(objekt)}</td><td>${text(eltern)}</td><td>${text(schul)}</td><td>${text(uebergreifend)}</td></tr>`).join("");
+
+  return page("Markt & Wettbewerb", "Deliverable 3 – Business Model Landscape") +
+    docPanel("Einleitung & Methodik", "",
+      `<p>Die Analyse ordnet den geplanten Klausurplaner als Geschäftsmodell in die Marktlandschaft ein, entlang von fünf Kriterien:</p>
+       <ol>
+         <li>Zielgruppen & Value Proposition</li>
+         <li>Kanäle & Kundenbeziehungen</li>
+         <li>Erlös- & Kostenlogik</li>
+         <li>Partner & Ressourcen</li>
+         <li>Digitale Skalierung / Daten / Netzwerkeffekte</li>
+       </ol>
+       <div class="doc-hint"><p>Belegte Angaben stammen aus öffentlich zugänglichen Anbieter-Websites (abgerufen im Projektverlauf). Aussagen darüber hinaus sind als \u201EAnnahme (noch nicht validiert)\u201C markiert. Es werden keine Nutzerzahlen, Preise oder Marktanteile erfunden.</p></div>`) +
+    docPanel("Kategorie A – Direkte B2B-Schul-Apps", "WebUntis, SchoolFox, Sdui, Schulmanager Online", `<ul>${kategorieA}</ul>`) +
+    docPanel("Kategorie B – Indirekte B2C-Familien-Apps", "TimeTree, Google-/Apple-Familienkalender", `<ul>${kategorieB}</ul>`) +
+    docPanel("Kategorie C – Substitute (analog & informell)", "", `<ul>${kategorieC}</ul>`) +
+    docPanel("Business-Model-Typen / Marktlogik", "",
+      `<table class="doc-table"><thead><tr><th scope="col">Analyseobjekt</th><th scope="col">Dominierendes Muster</th><th scope="col">Monetarisierung (Capture)</th></tr></thead><tbody>${marktlogik}</tbody></table>
+       <p class="doc-note">Kursmuster: Subscription, Freemium, Werbe-/Hidden Revenue, Long Tail und Lock-in. DVC-Hinweis: In Kategorie A fällt das Capture auf der Schulseite an, während der Wert bei Eltern und Schülern entsteht.</p>`) +
+    docPanel("Value-Proposition-Vergleich", "",
+      `<table class="doc-table"><thead><tr><th scope="col">Angebot</th><th scope="col">elternzentriert?</th><th scope="col">Schul-/Lernbezug?</th><th scope="col">kind-/app-übergreifend?</th></tr></thead><tbody>${vergleich}</tbody></table>`) +
+    docPanel("Opportunity", "als Hypothese, noch nicht validiert",
+      `<div class="doc-hint"><p>Opportunity-Hypothese (noch nicht validiert): elternzentrierte, schul- und app-übergreifende Bündelung der Klausur- und Lerntermine über mehrere Kinder hinweg – inklusive Erkennung von Überschneidungen und proaktiver Erinnerung an Vorbereitungszeiten.</p></div>`);
+}
+
+function projektBMC() {
+  const felder = [
+    ["Customer Segments", "Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen); besonders relevant: Haushalte mit mehreren Kindern und/oder berufstätige Eltern."],
+    ["Value Proposition", "Zentrale, elternorientierte Übersicht aller Klausurtermine, Lernumfänge und Überschneidungen – weniger organisatorischer Stress, rechtzeitige Vorbereitung, keine kurzfristig übersehenen Termine."],
+    ["Channels", "App-Stores, Elternnetzwerke sowie ggf. Kooperationen mit Schulen/Elternvertretungen."],
+    ["Customer Relationships", "Self-Service mit proaktiven Erinnerungen; vertrauensbasiert über Datenschutz und Anonymität."],
+    ["Key Activities", "Bündelung von Terminen aus mehreren Kanälen, automatische Erinnerungen, Erkennung von Überschneidungen, Mehr-Kinder-Ansicht; Hypothese: Import/Abgleich aus bestehenden Schul-Apps (technische Machbarkeit noch zu prüfen)."],
+    ["Key Resources", "Entwicklungs-/Produktteam, sichere Dateninfrastruktur, strukturierte Termindaten für Automatisierung."],
+    ["Key Partners", "Schulen/Elternvertretungen; ggf. Anbieter bestehender Schul-Apps für Schnittstellen."],
+    ["Cost Structure", "Entwicklung & Betrieb (Hosting), Support, Datenschutz-Compliance."],
+    ["Revenue Streams", "Hypothese: Freemium mit Abo (monatlich/jährlich) für Zusatzfunktionen. Die Zahlungsbereitschaft wird in der Umfrage (Abschnitt 5) erhoben."],
+  ].map(([titel, inhalt]) => `<div class="bmc-cell"><h3>${text(titel)}</h3><p>${text(inhalt)}</p></div>`).join("");
+
+  return page("Business Model Canvas", "Deliverable 4 – BMC v1.0") +
+    `<section class="panel"><div class="doc-content">
+       <div class="doc-hint"><p>Business Model Canvas v1.0 – entstanden VOR der Datenerhebung. Alle Einträge sind Hypothesen, noch nicht validiert.</p></div>
+       <div class="bmc-grid">${felder}</div>
+     </div></section>`;
+}
+
+function projektKI() {
+  const protokoll = [
+    ["Erstellen des Repository-Grundgerüsts und der Projektdokumentation", "Kiro", "Entwürfe für Struktur und Texte", "geprüft/angepasst, keine erfundenen empirischen Daten"],
+  ].map(([schritt, werkzeug, zweck, status]) => `<tr><td>${text(schritt)}</td><td>${text(werkzeug)}</td><td>${text(zweck)}</td><td>${text(status)}</td></tr>`).join("");
+
+  const grundsaetze = [
+    "KI-Ausgaben werden geprüft und redigiert, nicht ungeprüft übernommen.",
+    "Empirische Primärdaten werden NICHT von KI erzeugt.",
+    "Annahmen und Hypothesen werden explizit als solche gekennzeichnet.",
+    "Es werden keine echten personenbezogenen Daten in das öffentliche Repository übernommen.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  return page("KI-Nutzung", "IU-Pflichtdokumentation des KI-Einsatzes") +
+    docPanel("Überblick", "",
+      `<p>Dieses Log dokumentiert nachvollziehbar, an welchen Arbeitsschritten KI-Werkzeuge eingesetzt wurden, wofür sie genutzt wurden und wie das Ergebnis geprüft wurde (übernommen, verändert oder verworfen).</p>`) +
+    docPanel("Einsatzprotokoll", "",
+      `<table class="doc-table"><thead><tr><th scope="col">Arbeitsschritt</th><th scope="col">KI-Werkzeug</th><th scope="col">Wofür eingesetzt?</th><th scope="col">Übernommen/verändert/verworfen</th></tr></thead><tbody>${protokoll}</tbody></table>`) +
+    docPanel("Grundsätze", "", `<ul>${grundsaetze}</ul>`) +
+    docPanel("Abschlussreflexion", "",
+      `<div class="doc-hint"><p>Wird am Projektende ausgefüllt.</p></div>`);
+}
+
 function render() {
-  const pages = { uebersicht: dashboard, kalender: calendar, termine: appointments, kinder: childrenView, daten: settingsView };
+  const pages = {
+    uebersicht: dashboard, kalender: calendar, termine: appointments, kinder: childrenView, daten: settingsView,
+    projekt: projektDoku, problem: projektProblem, umfrage: projektUmfrage, markt: projektMarkt, geschaeftsmodell: projektBMC, ki: projektKI,
+  };
   day = localDate();
   const topbarDate = document.querySelector("#topbar-date");
   topbarDate.dateTime = day;

@@ -1722,3 +1722,177 @@ dialog::backdrop {
     scroll-behavior: auto !important;
   }
 }
+
+/* Projektdokumentation: Navigations-Trenner (additiv) */
+.nav-section {
+  margin: 0.95rem 0 0.1rem;
+  padding: 0.75rem 0.7rem 0;
+  border-top: 1px solid #323c56;
+  color: #b6c0df;
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Projektdokumentation: Lesbarkeit der Doku-Inhalte (additiv) */
+.doc-content {
+  min-width: 0;
+}
+
+.doc-content :is(p, li) {
+  max-width: 68ch;
+  line-height: 1.6;
+}
+
+.doc-content :is(h3, h4) {
+  margin: 1.4rem 0 0.5rem;
+  line-height: 1.3;
+}
+
+.doc-content :is(ul, ol) {
+  margin: 0.6rem 0 1rem;
+  padding-left: 1.3rem;
+}
+
+.doc-content li {
+  margin-bottom: 0.3rem;
+}
+
+.doc-phases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.7rem;
+  margin: 0.6rem 0 1rem;
+  padding: 0;
+  list-style: none;
+  max-width: 68ch;
+}
+
+.doc-phases li {
+  position: relative;
+  margin: 0;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid #d8ccfc;
+  border-radius: 0.6rem;
+  background: #f3efff;
+  color: #4a338d;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.doc-note {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Projektdokumentation: Tabellen (additiv) */
+.doc-table-wrap,
+.doc-table {
+  max-width: 100%;
+}
+
+.doc-content .doc-table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  margin: 0.6rem 0 1rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.doc-table :is(th, td) {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #d8ccfc;
+  text-align: left;
+  vertical-align: top;
+}
+
+.doc-table thead th {
+  background: #f3efff;
+  color: #4a338d;
+  font-weight: 650;
+}
+
+.doc-table tbody tr:nth-child(even) td,
+.doc-table tbody tr:nth-child(even) th {
+  background: #f8f6ff;
+}
+
+.doc-table th[scope="row"] {
+  width: 32%;
+  font-weight: 600;
+  color: var(--text, #1b2440);
+}
+
+/* Projektdokumentation: Hinweis- und Zitatboxen (additiv, auf .notice-Basis) */
+.doc-hint {
+  margin-bottom: 1rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #d8ccfc;
+  border-radius: 0.7rem;
+  background: #f3efff;
+  color: #4a338d;
+  font-size: 0.9rem;
+}
+
+.doc-hint p:last-child {
+  margin-bottom: 0;
+}
+
+.doc-quote {
+  margin: 0.8rem 0 1rem;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid #a498ff;
+  background: #f8f6ff;
+  color: #3a3a57;
+  font-style: italic;
+}
+
+/* Projektdokumentation: Fragenkatalog (additiv) */
+.doc-content .doc-questions {
+  max-width: 72ch;
+  margin: 0.4rem 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.doc-content .doc-questions li {
+  margin: 0.3rem 0;
+  padding-left: 0.2rem;
+}
+
+/* Projektdokumentation: Business Model Canvas 9-Felder-Grid (additiv) */
+.bmc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.7rem;
+  margin: 0.6rem 0 0.4rem;
+}
+
+.bmc-cell {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #d8ccfc;
+  border-radius: 0.7rem;
+  background: #f8f6ff;
+}
+
+.bmc-cell h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: #4a338d;
+}
+
+.bmc-cell p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #3a3a57;
+}
+
+@media (max-width: 720px) {
+  .bmc-grid {
+    grid-template-columns: 1fr;
+  }
+}
