@@ -403,6 +403,18 @@ a {
   background: #ffdfeb;
 }
 
+.button-results {
+  border-color: var(--teal);
+  background: var(--teal);
+  color: #fff;
+  box-shadow: 0 3px 7px #0b6d6326;
+}
+
+.button-results:not(:disabled):hover {
+  border-color: #095750;
+  background: #095750;
+}
+
 .button-small {
   min-height: 2.25rem;
   padding-inline: 0.66rem;
