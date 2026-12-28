@@ -44,9 +44,13 @@
 
 | Autor(en) | Werk (Kurztitel) | Wofür im Bericht | Campus-Suchbegriff | Status |
 | --- | --- | --- | --- | --- |
-| Osterwalder, A. & Pigneur, Y. | Business Model Generation | Business Model Canvas (Kap. 6, BMC v1.0) | „Business Model Generation Osterwalder" | offen |
-| Osterwalder, A. et al. | Value Proposition Design | Value Proposition (Phase IV) | „Value Proposition Design" | offen |
-| Gassmann, O., Frankenberger, K. & Csik, M. | Geschäftsmodelle entwickeln / The Business Model Navigator | St. Galler Navigator, 55 Muster (Kap. 5 Marktlogik) | „Business Model Navigator Gassmann" | offen |
+| Osterwalder, A. & Pigneur, Y. (2011) | Business Model Generation | Business Model Canvas (Kap. 6, BMC v1.0) | „Business Model Generation Osterwalder" | aufgenommen |
+| Osterwalder, A. et al. (2014) | Value Proposition Design | Value Proposition (Phase IV) | „Value Proposition Design" | aufgenommen |
+| Gassmann, O., Frankenberger, K. & Choudury, M. (2021) | Geschäftsmodelle entwickeln (3. Aufl.) | St. Galler Navigator, 55+ Muster (Kap. 5 Marktlogik) | „Business Model Navigator Gassmann" | aufgenommen |
+
+> **Hinweis:** Zitiert wird ausschließlich die deutsche 3. Auflage 2021 (Hanser);
+> das englische St. Galler Working Paper und die englische Pearson-Ausgabe werden
+> NICHT zusätzlich zitiert, um Doppelzählung desselben Werks zu vermeiden.
 
 ## Säule 2 – Digitale Geschäftsmodelle & Plattformökonomie
 
@@ -68,6 +72,8 @@
 | Ries, E. | The Lean Startup | MVP, Build-Measure-Learn, Pivot (Phase VI) | „Lean Startup Ries" | offen |
 | Blank, S. | The Four Steps to the Epiphany / Customer Development | Customer Development, „Get out of the building" (Phase II) | „Customer Development Blank" | offen |
 | Maurya, A. | Running Lean | Problem-Solution-Fit (D1, Phase IV) | „Running Lean Maurya" | offen |
+| Kandolf, T. (2016) | Geschäftsmodellentwicklung für Start-up Unternehmen | schrittweises Vorgehen, Validierung über Markttest/BMC, Kundenprofiling (Methodik Phase II) | „Geschäftsmodellentwicklung Start-up Granig Hartlieb Lingenhel" | aufgenommen |
+| Schwarz-Musch, A. (2016) | Customer Centered Innovation | Kundenproblem-Fokus, Einbeziehung von Kunden über Primärmarktforschung (Methodik Phase II) | „Customer Centered Innovation Granig Hartlieb Lingenhel" | aufgenommen |
 
 ## Säule 4 – Empirische Methodik & Marktforschung (für D2/Umfrage)
 
@@ -75,6 +81,7 @@
 
 | Autor(en) | Werk (Kurztitel) | Wofür im Bericht | Campus-Suchbegriff | Status |
 | --- | --- | --- | --- | --- |
+| Steiner, E. & Benesch, M. (2021) | Der Fragebogen (5. Aufl.) | Methodenwahl, Fragebogenaufbau, Auswertung (Kap. 3/4) | „Der Fragebogen Steiner Benesch" | aufgenommen |
 | Kuß, A., Wildner, R. & Kreis, H. | Marktforschung | Methodik Erhebung/Auswertung (Kap. 3) | „Marktforschung Kuß" | offen |
 | Porst, R. | Fragebogen. Ein Arbeitsbuch | Fragebogenkonstruktion, Skalen, Bias | „Fragebogen Porst" | offen |
 | `[Autor]` | Empirische Sozialforschung (Überblick) | quantitative Methoden, Stichprobe, Likert | „empirische Sozialforschung", „Umfrageforschung" | offen |
@@ -95,6 +102,8 @@
 
 | Quelle | Art | Wofür im Bericht | Zugang/Suchbegriff | Status |
 | --- | --- | --- | --- | --- |
+| Statista Market Insights (2026) | Marktdaten App-Markt Bildung Deutschland | Marktgröße, Prognose 2025–2030 (D3, Kap. 5.4) | Statista (IU-Lizenz): „App-Markt Bildung Deutschland" | aufgenommen |
+| DAK (2025) | Statista-Daten Mediennutzung Schulkinder | Nutzungskontext, Marktbedarf (Kap. 5.4) | Statista (IU-Lizenz): „Mediennutzungsdauer Schulkinder" | aufgenommen |
 | Statista | Marktdaten EdTech / Bildungs-Apps | Marktgröße, Nutzung (D3) | Statista (IU-Lizenz): „EdTech Deutschland", „Schul-App" | offen |
 | `[Anbieter]` | Branchenreport EdTech | Wettbewerbsumfeld | „EdTech market report Germany" | offen |
 | Anbieter-Websites (WebUntis, SchoolFox, Sdui, Schulmanager, TimeTree) | Primärquellen (bereits in D3 genutzt) | Wettbewerberanalyse (bereits zitiert) | direkt (abgerufen im Projektverlauf) | aufgenommen (D3) |
@@ -152,3 +161,20 @@ im Bericht erscheinen:
 Die eigenen, selbst erhobenen Umfrageergebnisse sind zitierfähig bzw. als
 **Primärdaten** verwendbar. Sie gehören in den **Anhang** und nicht als
 Fremdquelle in das Literaturverzeichnis.
+
+---
+
+## Aufgenommene Quellen (APA – IU-Format)
+
+> Vom Projektinhaber final bestätigte Quellen (kein Komma vor „&", kein
+> Abrufdatum, deutsches Format). Jahr/Auflage sind vor der finalen Abgabe noch
+> gegenzuprüfen (siehe Klammerzusatz).
+
+- Osterwalder, A. & Pigneur, Y. (2011). *Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer*. Campus. (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- Osterwalder, A., Pigneur, Y., Bernarda, G. & Smith, A. (2014). *Value Proposition Design: How to Create Products and Services Customers Want*. Wiley. (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- Gassmann, O., Frankenberger, K. & Choudury, M. (2021). *Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator* (3., überarb. u. erw. Aufl.). Hanser. (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- Steiner, E. & Benesch, M. (2021). *Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung* (5., aktual. u. überarb. Aufl.). facultas. (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- Statista Market Insights. (2026). *App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030*. Statista. https://de.statista.com/outlook/amo/app/bildung/deutschland/ (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- DAK. (2025). *Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag)*. Statista. https://de.statista.com/statistik/daten/studie/1489507/umfrage/taegliche-mediennutzungsdauer-unter-schulkindern-in-deutschland-nach-klassen/ (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 79–91). Springer Gabler.
+- Schwarz-Musch, A. (2016). Customer Centered Innovation: Einbeziehung von Kunden in den Innovationsprozess. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 95–105). Springer Gabler.
