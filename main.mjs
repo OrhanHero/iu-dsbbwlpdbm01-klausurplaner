@@ -398,6 +398,9 @@ function docStub(title, subtitle, hint) {
 
 function projektDoku() {
   const steckbrief = [
+    ["Autor", "Orhan Kahraman"],
+    ["Studiengang", "Betriebswirtschaftslehre, IU Internationale Hochschule"],
+    ["Modul", "Digitale Business-Modelle (DSBBWLPDBM01)"],
     ["Thema", "Digitaler Klausurplaner für Eltern"],
     ["Zielgruppe", "Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen)"],
     ["Arbeitsform", "Einzelarbeit (genehmigte Sonderregelung)"],
