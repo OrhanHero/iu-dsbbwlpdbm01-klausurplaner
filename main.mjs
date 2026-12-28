@@ -471,58 +471,28 @@ function projektUmfrage() {
 
   const konzept = [
     "Ziel: 20–40 anonyme Antworten von Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen).",
-    "Methode: anonymer Online-Umfragebogen.",
+    "Methode: anonymer Online-Umfragebogen (Microsoft Forms), Dauer ca. 2 Minuten.",
     "Zweck: Validierung der Ausgangshypothesen H1–H5 (Problemrelevanz, Ursachen, Ausweichlösungen, Defizite, Lösungsbedarf).",
     "Anonymität & Datenschutz: Es werden keine personenbezogenen Daten (Name, Adresse, Geburtsdatum, Namen/Schulen realer Kinder) erhoben; die Antworten werden ausschließlich aggregiert ausgewertet.",
-    "Skalen: In Abschnitt 3 werden Likert-Skalen von 1 bis 5 verwendet (1 = trifft überhaupt nicht zu, 5 = trifft voll zu).",
+    "Umfang: bewusst verschlankt auf genau eine Frage pro Abschnitt (6 Pflichtfragen) plus eine optionale offene Frage – ein guter Fragebogen enthält nicht möglichst viele, sondern gezielte Fragen und senkt so die Abbruchquote.",
+    "Skalen: Die Zustimmungsfragen nutzen eine 5-stufige Skala (1 = trifft überhaupt nicht zu, 5 = trifft voll zu).",
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
-  const abschnitt1 = [
-    'Haben Sie mindestens ein schulpflichtiges Kind? (Ja / Nein) [Screening: bei "Nein" Umfrageende]',
-    "Besucht mindestens eines Ihrer Kinder eine weiterführende Schule? (Ja / Nein)",
-    "Wie viele schulpflichtige Kinder leben in Ihrem Haushalt? (1 / 2 / 3 / 4 oder mehr)",
-    "In welcher Jahrgangsstufe befindet sich Ihr ältestes schulpflichtiges Kind? (Mehrfachauswahl / Bereich)",
-    "Welche Rolle beschreibt Sie am ehesten? (Elternteil / Erziehungsberechtigte Person / Sonstige)",
-    "Wie würden Sie Ihre berufliche Auslastung einschätzen? (Vollzeit / Teilzeit / nicht berufstätig / Sonstiges)",
-  ];
-  const abschnitt2 = [
-    "Über welche Kanäle erfahren Sie von Klausur-/Prüfungsterminen Ihrer Kinder? (Mehrfachauswahl: Schul-App z. B. Untis/SchoolFox / Zettel & Hefte / mündlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Sonstiges)",
-    "Welche App(s) oder Werkzeuge nutzen Sie aktuell für die Familien-/Schulorganisation? (offene Antwort oder Auswahlliste)",
-    "Wie viele unterschiedliche Kanäle müssen Sie typischerweise im Blick behalten? (1 / 2 / 3 / 4 oder mehr)",
-    "Wie werden die Termine aktuell in Ihrer Familie zusammengeführt? (gar nicht / Familienkalender / Kalender-App / Papier / im Kopf / Sonstiges)",
-  ];
-  const abschnitt3 = [
-    '"Ich verliere während der Prüfungsphasen den Überblick über Klausurtermine meiner Kinder." (1–5)',
-    '"Es kommt vor, dass Klausurtermine kurzfristig übersehen werden." (1–5)',
-    '"Mir fehlt ausreichend Vorbereitungszeit, weil ich zu spät von Terminen erfahre." (1–5)',
-    '"Die Organisation der Prüfungsphasen verursacht bei mir Stress." (1–5)',
-    '"Die Informationen sind über zu viele Kanäle verteilt." (1–5)',
-    '"Terminüberschneidungen zwischen Fächern/Kindern sind schwer zu erkennen." (1–5)',
-    "O-Ton (offen): Beschreiben Sie eine konkrete Situation, in der die Organisation von Klausurterminen besonders schwierig war.",
-    "O-Ton (offen): Was ist für Sie der größte Stressfaktor rund um die Prüfungsphasen Ihrer Kinder?",
-  ];
-  const abschnitt4 = [
-    "Wie lösen Sie das Problem heute? (Mehrfachauswahl: manuelles Übertragen in den Familienkalender / Nachfragen bei den Kindern / Eltern-Chatgruppen / Schul-App / gar nicht / Sonstiges)",
-    "Wie zufrieden sind Sie mit Ihrer aktuellen Lösung? (Likert 1–5: 1 = sehr unzufrieden, 5 = sehr zufrieden)",
-    "Welche Nachteile hat Ihre aktuelle Lösung? (offene Antwort)",
-    "Welche Funktion fehlt Ihnen heute am meisten? (offene Antwort)",
-  ];
-  const abschnitt5 = [
-    '"Eine App, die alle Klausurtermine meiner Kinder zentral bündelt, wäre für mich hilfreich." (Likert 1–5)',
-    "Welche Funktionen wären Ihnen am wichtigsten? (Mehrfachauswahl: zentrale Terminübersicht / automatische Erinnerungen / Erkennung von Überschneidungen / Lernzeit-Planung / Mehr-Kinder-Ansicht / Import aus Schul-Apps / Sonstiges)",
-    '"Ich wäre bereit, für eine solche Lösung zu zahlen." (Likert 1–5)',
-    "Falls zahlungsbereit: Welches Preismodell fänden Sie angemessen? (einmalig / Abo monatlich / Abo jährlich / kostenlos mit Zusatzfunktionen / weiß nicht)",
-    "O-Ton (offen): Was müsste eine ideale Lösung leisten, damit sie Ihren Alltag spürbar erleichtert?",
-  ];
+  const fragenliste = [
+    'Abschnitt 1 – Screening & Demografie: "Haben Sie mindestens ein schulpflichtiges Kind?" (Einfachauswahl: Ja / Nein; bei "Nein" Umfrageende) — Zweck: Screening.',
+    'Abschnitt 2 – Ist-Zustand & Informationskanäle: "Über welche Kanäle erfahren Sie von Klausur-/Prüfungsterminen Ihrer Kinder?" (Mehrfachauswahl: Schul-App z. B. Untis/SchoolFox / Zettel & Hefte / mündlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Anderes) — Zweck: H2 (dezentrale Kanäle).',
+    'Abschnitt 3 – Schmerzpunkte & Belastung: "Die Organisation der Prüfungsphasen Ihrer Kinder verursacht bei mir Stress." (Skala 1–5) — Zweck: H1/H4.',
+    'Abschnitt 4 – Bisherige Ausweichlösungen & Defizite: "Wie behalten Sie die Klausurtermine heute im Blick?" (Mehrfachauswahl: manuelles Übertragen in den Familienkalender / Nachfragen bei den Kindern / Eltern-Chatgruppen / Schul-App / gar nicht / Anderes) — Zweck: bestehende Lösung/Defizit.',
+    'Abschnitt 5 – Lösungsbedarf (Problem-Solution-Fit): "Eine App, die alle Klausurtermine Ihrer Kinder zentral bündelt, wäre für mich hilfreich." (Skala 1–5) — Zweck: H3/H5.',
+    'Optional (offene Antwort): "Was müsste eine ideale Lösung leisten, damit sie Ihren Alltag spürbar erleichtert?" — Zweck: qualitativer O-Ton.',
+  ].map((item) => `<li>${text(item)}</li>`).join("");
 
-  return page("Umfrage", "Deliverable 2 – Umfragebogen & Befragungskonzept") +
+  return page("Umfrage", "Teil von Deliverable 2 – Umfragebogen & Befragungskonzept") +
     docPanel("Befragungskonzept", "", `<ul>${konzept}</ul>`) +
-    docPanel("Fragenkatalog", "27 Fragen in 5 Abschnitten",
-      `<h3>Abschnitt 1 – Screening & Demografie</h3>${fragen(abschnitt1, 1)}
-       <h3>Abschnitt 2 – Ist-Zustand & Informationskanäle</h3>${fragen(abschnitt2, 7)}
-       <h3>Abschnitt 3 – Schmerzpunkte & Belastung (Likert 1–5: 1 = trifft überhaupt nicht zu, 5 = trifft voll zu)</h3>${fragen(abschnitt3, 11)}
-       <h3>Abschnitt 4 – Bisherige Ausweichlösungen & Defizite</h3>${fragen(abschnitt4, 19)}
-       <h3>Abschnitt 5 – Lösungsbedarf (Problem-Solution-Fit)</h3>${fragen(abschnitt5, 23)}`) +
+    docPanel("Fragenkatalog", "6 Pflichtfragen – je eine pro Abschnitt – plus eine optionale offene Frage",
+      `<ul class="doc-questions">${fragenliste}</ul>`) +
+    docPanel("Bewusst nicht erhoben", "",
+      `<div class="doc-content"><p>Die Zahlungsbereitschaft wird in dieser Kurzumfrage bewusst nicht erhoben, sondern erst in einer späteren Testphase (Phase VI) gezielt geprüft, um die Umfrage kurz und die Abbruchquote niedrig zu halten.</p></div>`) +
     `<section class="panel"><div class="doc-content"><div class="doc-hint"><p>Ergebnisse (Customer Evidence) folgen nach der Datenerhebung. Es liegen noch KEINE echten Umfragedaten vor (IU-Regel: keine synthetischen Primärdaten).</p></div></div></section>`;
 }
 
