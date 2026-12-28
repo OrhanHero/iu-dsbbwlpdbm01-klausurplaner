@@ -448,7 +448,7 @@ function projektProblem() {
   const hypothesen = [
     "H1: Eltern verlieren während der Prüfungsphasen regelmäßig den Überblick über Klausurtermine ihrer Kinder.",
     "H2: Die dezentrale Verteilung der Informationen über mehrere Kanäle ist eine Hauptursache des Problems.",
-    "H3: Bestehende Schul- und Familien-Apps decken den elternspezifischen Klausur-Überblick nur unzureichend ab.",
+    "H3: Eltern nutzen für den Klausur-Überblick überwiegend keine spezialisierte, zentrale Lösung, sondern verteilte oder manuelle Behelfe (Schul-Apps mit eingeschränkter Elternsicht, Nachfragen, Chatgruppen, Zettel) – erhoben über Frage 2 und Frage 4. Die Qualitätsbewertung bestehender Apps erfolgt in der Marktanalyse, nicht über die Elternumfrage.",
     "H4: Das Problem verursacht spürbaren organisatorischen Stress und Mehraufwand im Familienalltag.",
     "H5: Es besteht Zahlungs- bzw. Nutzungsbereitschaft für eine zentrale, elternorientierte Lösung.",
   ].map((item) => `<li>${text(item)}</li>`).join("");
@@ -481,9 +481,9 @@ function projektUmfrage() {
 
   const fragenliste = [
     'Abschnitt 1 – Screening (Pflicht, Auswahl): "Haben Sie mindestens ein schulpflichtiges Kind?" (Ja / Nein; bei "Nein" Umfrageende) — Zweck: Screening.',
-    'Abschnitt 2 – Informationskanäle (Pflicht, Mehrfachauswahl): "Wie erfahren Sie normalerweise von Klausur- und Prüfungsterminen Ihrer Kinder?" (Schul-App z. B. Untis/SchoolFox / Zettel oder Hefte / mündlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Sonstiges) — Zweck: H2 (dezentrale Kanäle).',
+    'Abschnitt 2 – Informationskanäle (Pflicht, Mehrfachauswahl): "Wie erfahren Sie normalerweise von Klausur- und Prüfungsterminen Ihrer Kinder?" (Schul-App z. B. Untis/SchoolFox / Zettel oder Hefte / mündlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Sonstiges) — Zweck: H2 (dezentrale Kanäle); H3 (keine zentrale Lösung im Einsatz).',
     'Abschnitt 3 – Belastung (Pflicht, Bewertung 1–5): "Wie sehr stimmen Sie zu: Die Organisation der Prüfungsphasen meiner Kinder stresst mich." (1 = stimme gar nicht zu, 5 = stimme voll zu) — Zweck: H1/H4.',
-    'Abschnitt 4 – Heutiges Vorgehen (Pflicht, Mehrfachauswahl): "Wie behalten Sie die Klausurtermine Ihrer Kinder aktuell im Blick?" (in den Familienkalender übertragen / bei den Kindern nachfragen / Eltern-Chatgruppen / Schul-App / gar nicht / Sonstiges) — Zweck: bestehende Lösung/Defizit.',
+    'Abschnitt 4 – Heutiges Vorgehen (Pflicht, Mehrfachauswahl): "Wie behalten Sie die Klausurtermine Ihrer Kinder aktuell im Blick?" (in den Familienkalender übertragen / bei den Kindern nachfragen / Eltern-Chatgruppen / Schul-App / gar nicht / Sonstiges) — Zweck: bestehende Lösung/Defizit; H3 (keine zentrale Lösung im Einsatz).',
     'Abschnitt 5 – Lösungsbedarf (Pflicht, Bewertung 1–5): "Wie sehr stimmen Sie zu: Eine App, die alle Klausurtermine meiner Kinder an einem Ort bündelt, wäre für mich hilfreich." (1 = stimme gar nicht zu, 5 = stimme voll zu) — Zweck: H5a (Nutzungsbereitschaft).',
     'Abschnitt 5 – Zahlungsbereitschaft (Pflicht, Auswahl): "Haben Sie schon einmal Geld für eine App oder ein Hilfsmittel zur Familien- oder Lernorganisation ausgegeben?" (Ja / Nein / Weiß nicht) — Zweck: H5b (verhaltensnahe Zahlungsbereitschaft).',
     'Optional (offene Antwort): "Was müsste eine ideale Lösung leisten? (optional)" — Zweck: qualitativer O-Ton.',
