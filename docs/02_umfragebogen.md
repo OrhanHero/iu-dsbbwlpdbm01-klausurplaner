@@ -5,6 +5,8 @@
 
 ## Befragungskonzept
 
+- **Status:** Die Umfrage ist **live** und sammelt Antworten.
+- **Link zur Umfrage:** <https://forms.cloud.microsoft/e/PKc4b2K17L>
 - **Ziel:** 20–40 **anonyme** Antworten von Eltern mit schulpflichtigen Kindern
   (insb. weiterführende Schulen).
 - **Methode:** anonymer Online-Fragebogen über **Microsoft Forms**.
