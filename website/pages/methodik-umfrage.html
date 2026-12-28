@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Methodik &amp; Umfrage &middot; Digitaler Klausurplaner f&uuml;r Eltern</title>
-  <meta name="description" content="Befragungskonzept und schlanker Fragenkatalog: 6 Pflichtfragen - je eine pro Abschnitt - plus eine optionale offene Frage (Teil von Deliverable 2).">
+  <meta name="description" content="Befragungskonzept und schlanker Fragenkatalog: 6 Fragen, je eine pro Abschnitt - davon 5 Pflicht plus eine optionale offene Frage (Teil von Deliverable 2).">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -44,8 +44,8 @@
       <main class="main" id="main">
         <p class="lead">
           Befragungskonzept und schlanker Fragenkatalog f&uuml;r die empirische Erhebung:
-          <strong>6 Pflichtfragen &ndash; je eine pro Abschnitt &ndash; plus eine optionale offene
-          Frage</strong>. Die Umfrage ersetzt (per genehmigter Sonderregelung) die qualitativen
+          <strong>6 Fragen &ndash; je eine pro Abschnitt &ndash; davon 5 Pflichtfragen plus eine
+          optionale offene Frage</strong>. Die Umfrage ersetzt (per genehmigter Sonderregelung) die qualitativen
           Interviews.
         </p>
 
@@ -68,7 +68,7 @@
             <dd>Es werden <strong>keine personenbezogenen Daten</strong> erhoben &ndash; keine Namen, Adressen oder Geburtsdaten der Teilnehmenden und keine Namen/Schulen der Kinder. Die Teilnahme ist freiwillig; die Antworten werden ausschlie&szlig;lich aggregiert f&uuml;r diese Projektarbeit ausgewertet. Rohdaten werden anonymisiert unter <code>data/survey_responses.csv</code> gespeichert.</dd>
 
             <dt>Skalen</dt>
-            <dd>Likert-Fragen werden als <strong>5-stufige Einfachauswahl</strong> umgesetzt; die Skalenrichtung ist durchg&auml;ngig konsistent (1 = trifft &uuml;berhaupt nicht zu, 5 = trifft voll zu).</dd>
+            <dd>Likert-Fragen werden als <strong>5-stufige Bewertung</strong> umgesetzt; die Skalenrichtung ist durchg&auml;ngig konsistent (1 = stimme gar nicht zu, 5 = stimme voll zu).</dd>
           </dl>
           <p>
             Der Fragebogen wurde bewusst von 27 auf <strong>genau eine Frage pro Abschnitt</strong>
@@ -80,39 +80,39 @@
         <section aria-labelledby="abschnitt-1">
           <h2 id="abschnitt-1">Abschnitt 1 &ndash; Screening &amp; Demografie</h2>
           <ol>
-            <li><strong>F1 (Pflicht, Einfachauswahl):</strong> &bdquo;Haben Sie mindestens ein schulpflichtiges Kind?&ldquo; &ndash; Ja / Nein. <em>[Screening: bei &bdquo;Nein&ldquo; Umfrageende; Verzweigung in Forms manuell setzen.]</em></li>
+            <li><strong>F1 (Pflicht, Auswahl):</strong> &bdquo;Haben Sie mindestens ein schulpflichtiges Kind?&ldquo; &ndash; Ja / Nein. <em>[Screening: bei &bdquo;Nein&ldquo; Umfrageende; Verzweigung beim manuellen Anlegen in Forms setzen (siehe <code>forms_anleitung.md</code>).]</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-2">
           <h2 id="abschnitt-2">Abschnitt 2 &ndash; Ist-Zustand &amp; Informationskan&auml;le</h2>
           <ol start="2">
-            <li><strong>F2 (Pflicht, Mehrfachauswahl):</strong> &bdquo;&Uuml;ber welche Kan&auml;le erfahren Sie von Klausur-/Pr&uuml;fungsterminen Ihrer Kinder? (Mehrfachauswahl m&ouml;glich)&ldquo; &ndash; Schul-App (z.&nbsp;B. Untis, SchoolFox) / Zettel &amp; Hefte / m&uuml;ndlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Anderes, und zwar: ___. <em>(Zweck: H2 &ndash; dezentrale Kan&auml;le.)</em></li>
+            <li><strong>F2 (Pflicht, Auswahl mit Mehrfachauswahl):</strong> &bdquo;Wie erfahren Sie normalerweise von Klausur- und Pr&uuml;fungsterminen Ihrer Kinder? (Mehrfachauswahl m&ouml;glich)&ldquo; &ndash; &Uuml;ber eine Schul-App (z.&nbsp;B. Untis, SchoolFox) / &Uuml;ber Zettel oder Hefte / M&uuml;ndlich vom Kind / &Uuml;ber eine Eltern-Chatgruppe / Per E-Mail von der Schule / Sonstiges. <em>(Zweck: H2 &ndash; dezentrale Kan&auml;le.)</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-3">
           <h2 id="abschnitt-3">Abschnitt 3 &ndash; Schmerzpunkte &amp; Belastung</h2>
           <div class="notice">
-            <p><strong>Likert als 5-stufige Einfachauswahl</strong> (1 = trifft &uuml;berhaupt nicht zu, 5 = trifft voll zu).</p>
+            <p><strong>Likert als 5-stufige Bewertung</strong> (1 = stimme gar nicht zu, 5 = stimme voll zu).</p>
           </div>
           <ol start="3">
-            <li><strong>F3 (Pflicht, Einfachauswahl, Likert 1&ndash;5):</strong> &bdquo;Die Organisation der Pr&uuml;fungsphasen Ihrer Kinder verursacht bei mir Stress.&ldquo; &ndash; 1 trifft &uuml;berhaupt nicht zu / 2 trifft eher nicht zu / 3 teils/teils / 4 trifft eher zu / 5 trifft voll zu. <em>(Zweck: H1/H4.)</em></li>
+            <li><strong>F3 (Pflicht, Bewertung 1&ndash;5):</strong> &bdquo;Wie sehr stimmen Sie zu: Die Organisation der Pr&uuml;fungsphasen meiner Kinder stresst mich.&ldquo; &ndash; Skala 1&ndash;5, 1 = stimme gar nicht zu, 5 = stimme voll zu. <em>(Zweck: H1/H4.)</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-4">
           <h2 id="abschnitt-4">Abschnitt 4 &ndash; Bisherige Ausweichl&ouml;sungen &amp; Defizite</h2>
           <ol start="4">
-            <li><strong>F4 (Pflicht, Mehrfachauswahl):</strong> &bdquo;Wie behalten Sie die Klausurtermine heute im Blick? (Mehrfachauswahl m&ouml;glich)&ldquo; &ndash; manuelles &Uuml;bertragen in den Familienkalender / Nachfragen bei den Kindern / Eltern-Chatgruppen / Schul-App / gar nicht / Anderes, und zwar: ___. <em>(Hinweis: &bdquo;gar nicht&ldquo; nicht mit anderen Optionen kombinierbar. Zweck: bestehende L&ouml;sung / Defizit.)</em></li>
+            <li><strong>F4 (Pflicht, Auswahl mit Mehrfachauswahl):</strong> &bdquo;Wie behalten Sie die Klausurtermine Ihrer Kinder aktuell im Blick? (Mehrfachauswahl m&ouml;glich)&ldquo; &ndash; Ich &uuml;bertrage sie in den Familienkalender / Ich frage bei meinen Kindern nach / &Uuml;ber Eltern-Chatgruppen / &Uuml;ber eine Schul-App / Gar nicht / Sonstiges. <em>(Hinweis: &bdquo;Gar nicht&ldquo; nicht mit anderen Optionen kombinierbar. Zweck: bestehende L&ouml;sung / Defizit.)</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-5">
           <h2 id="abschnitt-5">Abschnitt 5 &ndash; L&ouml;sungsbedarf (Problem-Solution-Fit)</h2>
           <ol start="5">
-            <li><strong>F5 (Pflicht, Einfachauswahl, Likert 1&ndash;5):</strong> &bdquo;Eine App, die alle Klausurtermine Ihrer Kinder zentral b&uuml;ndelt, w&auml;re f&uuml;r mich hilfreich.&ldquo; &ndash; 1 trifft &uuml;berhaupt nicht zu &hellip; 5 trifft voll zu. <em>(Zweck: H3/H5.)</em></li>
-            <li><strong>F6 (optional, offene Antwort):</strong> &bdquo;Was m&uuml;sste eine ideale L&ouml;sung leisten, damit sie Ihren Alltag sp&uuml;rbar erleichtert? (optional)&ldquo; <em>(Zweck: qualitativer O-Ton.)</em></li>
+            <li><strong>F5 (Pflicht, Bewertung 1&ndash;5):</strong> &bdquo;Wie sehr stimmen Sie zu: Eine App, die alle Klausurtermine meiner Kinder an einem Ort b&uuml;ndelt, w&auml;re f&uuml;r mich hilfreich.&ldquo; &ndash; Skala 1&ndash;5, 1 = stimme gar nicht zu, 5 = stimme voll zu. <em>(Zweck: H3/H5.)</em></li>
+            <li><strong>F6 (optional, Text lange Antwort):</strong> &bdquo;Gibt es etwas, das Ihnen den Familienalltag rund um Klausurtermine sp&uuml;rbar erleichtern w&uuml;rde? (optional)&ldquo; <em>(Zweck: qualitativer O-Ton.)</em></li>
           </ol>
         </section>
 
