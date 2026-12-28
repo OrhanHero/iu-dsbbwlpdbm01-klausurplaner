@@ -116,3 +116,39 @@
 - Für jede als `geprüft` markierte Quelle die **vollständige APA-Angabe** ergänzen
   (hier oder direkt im `projektbericht.md`-Literaturverzeichnis).
 - Aufnahme in den Bericht erst nach gemeinsamer Bestätigung.
+
+---
+
+## Zitierregeln nach IU (APA – IU-spezifische Abweichungen)
+
+Für den Projektbericht gilt der **APA-Stil in der von der IU vorgegebenen
+Fassung**. Dabei sind folgende IU-spezifische Abweichungen und Besonderheiten zu
+beachten:
+
+- Die **Seitenangabe** ist bei der IU auch bei **indirekten (sinngemäßen)
+  Zitaten** verpflichtend, nicht nur bei direkten Zitaten.
+- **Kein Komma** vor dem kaufmännischen „&" in Quellenangaben (IU-Vorgabe,
+  abweichend vom Standard-APA).
+- Es ist das **deutsche Datumsformat** zu verwenden.
+- Fehlt das Jahr, wird **„o. J."** bzw. **„n.d."** angegeben.
+- Bei Online-Quellen wird **kein Abrufdatum** angegeben, sofern der Leitfaden es
+  nicht ausdrücklich verlangt.
+
+### Nicht zitierfähige Quellen
+
+Die folgenden Quellen sind **nicht zitierfähig** und dürfen **nicht** als Quelle
+im Bericht erscheinen:
+
+- **KI-generierte Inhalte** (z. B. ChatGPT) sind nicht zitierfähig. Die
+  KI-Nutzung wird separat im KI-Nutzungsnachweis dokumentiert.
+- **Vorlesungs- und Kursskripte, Vorlesungsfolien, Studienskripte sowie
+  Webinar-Aufzeichnungen der IU** sind nicht zitierfähig. Stattdessen sind immer
+  die **Originalwerke** (die den Skripten zugrunde liegende Primärliteratur) zu
+  suchen und zu zitieren.
+- Allgemein sind **Wikipedia** und nicht belegbare Webquellen zu vermeiden.
+
+### Hinweis zu eigenen Daten
+
+Die eigenen, selbst erhobenen Umfrageergebnisse sind zitierfähig bzw. als
+**Primärdaten** verwendbar. Sie gehören in den **Anhang** und nicht als
+Fremdquelle in das Literaturverzeichnis.

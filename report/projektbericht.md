@@ -18,6 +18,20 @@
 - **Produkt:** Digitaler Klausurplaner für Eltern.
 - **Zielgruppe:** Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen).
 
+### Verbindliche IU-Formalia
+
+Für die finale Abgabe gelten die folgenden verbindlichen Formatvorgaben der IU:
+
+- **Schriftart:** Arial 11 pt (Fließtext).
+- **Zeilenabstand:** 1,5-zeilig.
+- **Seitenränder:** 2 cm (alle Seiten; ggf. zusätzlicher Korrekturrand gemäß
+  Leitfaden der IU).
+- **Ausrichtung:** Blocksatz, Silbentrennung aktiviert.
+- **Seitennummerierung:** durchgehende Seitennummerierung.
+- **Sprachliche Form:** durchgängig sachlich und in der **dritten Person**.
+  Keine Ich- oder Wir-Form, kein unpersönliches „man", keine Umgangssprache und
+  keine Emojis.
+
 ---
 
 ## Deckblatt
@@ -25,19 +39,32 @@
 > **Hinweis:** Das Deckblatt wird erst beim finalen, nicht-öffentlichen
 > PDF-Export für myCampus mit den persönlichen Angaben gefüllt. Im öffentlichen
 > Repository werden **keine personenbezogenen Daten** hinterlegt – nur generische
-> Platzhalter.
+> Platzhalter. Echte Daten (Name, Matrikelnummer, Campus, Prüfer:in, Datum)
+> werden ausschließlich in der finalen, nicht-öffentlichen DOCX-/PDF-Abgabe
+> eingetragen.
 
-- Titel: Digitaler Klausurplaner für Eltern
-- Modul: Digitale Business-Modelle (DSBBWLPDBM01)
-- Autor:in: `[Name]`
-- Matrikelnummer: `[Matrikelnummer]`
-- Studiengang: `[Studiengang]`
-- Tutor:in: `[Tutor:in]`
-- Abgabedatum: `[Datum]`
+Das Deckblatt folgt der offiziellen IU-Vorlage
+„Vorlage-Deckblatt-Projekt-Bachelor" mit folgenden Feldern:
+
+- **Hochschule:** IU Internationale Hochschule
+- **Studiengang:** `[Studiengang]`
+- **Modul / Kurs:** Digitale Business-Modelle (DSBBWLPDBM01)
+- **Art der Arbeit:** Projektbericht
+- **Thema/Titel:** Digitaler Klausurplaner für Eltern
+- **Name der/des Studierenden:** `[Vorname Nachname]`
+- **Matrikelnummer:** `[Matrikelnummer]`
+- **Studienort/Campus:** `[Campus]`
+- **Name Tutor/Prüfer:** `[Tutor:in]`
+- **Abgabedatum:** `[Datum]`
 
 ## Inhaltsverzeichnis
 
 > _wird im finalen Export automatisch generiert_
+
+> **Hinweis zu Umfang und Gewichtung (IU):** Der Textteil (Hauptteil) umfasst
+> **7–10 Seiten**. Die Gewichtung des Textteils verteilt sich auf **Einleitung
+> ca. 10–15 %**, **Hauptteil ca. 70–80 %** und **Fazit/Schluss ca. 10–15 %**.
+> Die folgende Gliederung ist entsprechend zu dimensionieren.
 
 ---
 
@@ -129,3 +156,42 @@
 > **Hinweis zu Primärdaten:** Alle empirischen Ergebnisse werden erst nach der
 > tatsächlichen Datenerhebung eingetragen. Dieser Entwurf enthält keine
 > synthetischen oder erfundenen Umfragewerte.
+
+---
+
+## Bewertungskriterien (IU)
+
+> **Hinweis (nicht Teil des Berichtsinhalts):** Die folgende Gewichtung dient
+> ausschließlich der Orientierung an der IU-Bewertungsrubrik und wird nicht in
+> den Bericht übernommen.
+>
+> - Prozess/Vorgehen: 25 %
+> - Qualität der Ergebnisse: 25 %
+> - Transfer/Anwendung: 15 %
+> - Kreativität/Innovation: 15 %
+> - Ressourceneinsatz: 10 %
+> - Dokumentation/formale Gestaltung: 10 %
+
+---
+
+## Eidesstattliche Erklärung
+
+> **Hinweis:** Dieser Abschnitt enthält einen Platzhalter-Text. Die
+> eidesstattliche Erklärung wird erst in der finalen, nicht-öffentlichen Abgabe
+> mit **Ort, Datum und Unterschrift** ausgefüllt. Im öffentlichen Repository
+> stehen nur generische Platzhalter.
+
+Hiermit versichert die/der Studierende `[Vorname Nachname]`, dass die
+vorliegende Arbeit selbstständig und ohne unzulässige fremde Hilfe angefertigt
+wurde. Alle Stellen, die wörtlich oder sinngemäß aus Quellen übernommen wurden,
+sind als solche kenntlich gemacht. Die Arbeit wurde in gleicher oder ähnlicher
+Form noch keiner anderen Prüfungsbehörde vorgelegt.
+
+Ort, Datum: `[Ort]`, `[Datum]`
+
+Unterschrift: `[Unterschrift]`
+
+> **Turnitin-Hinweis:** Die finale Abgabe durchläuft eine Plagiats- und
+> Eigenständigkeitsprüfung (Turnitin). Ein vollständiges, korrekt nach APA
+> formatiertes Quellenverzeichnis und eine nachvollziehbare Zitation sind daher
+> zwingend erforderlich.
