@@ -491,7 +491,7 @@ function projektUmfrage() {
 
   return page("Umfrage", "Teil von Deliverable 2 – Umfragebogen & Befragungskonzept") +
     docPanel("Umfrage ist live", "Status: die Umfrage sammelt aktuell anonyme Antworten.",
-      `<div class="doc-content"><p><a class="button button-primary" href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">Zur Umfrage (Microsoft Forms)</a></p><p>Direktlink: <a href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">forms.cloud.microsoft/e/PKc4b2K17L</a></p></div>`) +
+      `<div class="doc-content"><p><a class="button button-primary" href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">Zur Umfrage (Microsoft Forms)</a> <a class="button" href="https://forms.cloud.microsoft/Pages/AnalysisPage.aspx?AnalyzerToken=Nmch3F6oOjp7X7PQ1vWBAuY97cVG70fD&id=_skZ9LD3h02-6OjfshkMqwEzDRX6vXFIo1_ClgfPTMpURVg0RTZaME5LSkhVMFVEUEVQR01WTk1SVi4u" target="_blank" rel="noopener noreferrer">Live-Ergebnisse (Zusammenfassung)</a></p><p>Die Ergebnis-Zusammenfassung zeigt nur aggregierte, anonyme Auswertungen.</p></div>`) +
     docPanel("Befragungskonzept", "", `<ul>${konzept}</ul>`) +
     docPanel("Fragenkatalog", "7 Fragen, davon 6 Pflicht plus eine optionale offene Frage",
       `<ul class="doc-questions">${fragenliste}</ul>`) +
