@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start &middot; Digitaler Klausurplaner f&uuml;r Eltern</title>
+  <meta name="description" content="Projekt-Website zum IU-Projekt Digitaler Klausurplaner fuer Eltern (Modul Digitale Business-Modelle, DSBBWLPDBM01).">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="app">
+
+    <!-- Seitennavigation (identisch auf allen Seiten; nur Asset-/Link-Pfade
+         unterscheiden sich zwischen index.html und pages/*.html) -->
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <a class="sidebar__brand-title" href="index.html">Digitaler Klausurplaner f&uuml;r Eltern</a>
+        <span class="sidebar__brand-sub">IU &middot; Digitale Business-Modelle (DSBBWLPDBM01)</span>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        Men&uuml; <span class="nav-toggle__icon" aria-hidden="true">&#9776;</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html" aria-current="page">Start</a></li>
+          <li><a class="site-nav__link" href="pages/problem.html">Problem</a></li>
+          <li><a class="site-nav__link" href="pages/methodik-umfrage.html">Methodik &amp; Umfrage</a></li>
+          <li><a class="site-nav__link" href="pages/customer-evidence.html">Customer Evidence</a></li>
+          <li><a class="site-nav__link" href="pages/markt-wettbewerb.html">Markt &amp; Wettbewerb</a></li>
+          <li><a class="site-nav__link" href="pages/bmc.html">Business Model Canvas</a></li>
+          <li><a class="site-nav__link" href="pages/bericht-dokumente.html">Projektbericht &amp; Dokumente</a></li>
+          <li><a class="site-nav__link" href="pages/ki-nutzung.html">KI-Nutzung</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <div class="content">
+      <header class="site-header">
+        <h1>Digitaler Klausurplaner f&uuml;r Eltern</h1>
+        <p class="site-header__module">Projektarbeit im Modul Digitale Business-Modelle (DSBBWLPDBM01) &middot; IU Internationale Hochschule</p>
+      </header>
+
+      <main class="main" id="main">
+        <p class="lead">
+          Diese Website b&uuml;ndelt alle Deliverables des Projekts an einem Ort: Problemdefinition,
+          Befragungskonzept, Marktanalyse, Business Model Canvas sowie die Projekt- und
+          KI-Nutzungsdokumentation. Ziel ist es, Eltern bei der Pr&uuml;fungs- und
+          Lernorganisation ihrer Kinder zu entlasten, indem Klausurtermine, Lernumf&auml;nge
+          und &Uuml;berschneidungen zentral und &uuml;bersichtlich zusammengef&uuml;hrt werden.
+        </p>
+
+        <!-- (1) Projekt-Steckbrief -->
+        <section aria-labelledby="steckbrief">
+          <h2 id="steckbrief">Projekt-Steckbrief</h2>
+          <dl class="deflist">
+            <dt>Modul</dt>
+            <dd>Digitale Business-Modelle (DSBBWLPDBM01)</dd>
+
+            <dt>Thema</dt>
+            <dd>Digitaler Klausurplaner f&uuml;r Eltern</dd>
+
+            <dt>Zielgruppe</dt>
+            <dd>Eltern mit schulpflichtigen Kindern (insb. weiterf&uuml;hrende Schulen)</dd>
+
+            <dt>Arbeitsform</dt>
+            <dd>Einzelarbeit (Sonderregelung genehmigt)</dd>
+
+            <dt>Empirie</dt>
+            <dd>anonymer Online-Umfragebogen (Sonderregelung: Umfrage statt qualitativer Interviews)</dd>
+
+            <dt>Doku-Stack</dt>
+            <dd>Kiro CLI/IDE + GitHub Markdown Repository + PDF-Export f&uuml;r myCampus</dd>
+          </dl>
+        </section>
+
+        <!-- (2) Fortschrittsuebersicht mit Status-Pills -->
+        <section aria-labelledby="fortschritt">
+          <h2 id="fortschritt">Fortschritt der Deliverables</h2>
+          <div class="table-wrap">
+            <table>
+              <caption class="visually-hidden">Status der Projekt-Deliverables</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Deliverable</th>
+                  <th scope="col">Inhalt</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">D1 &ndash; Problem Brief</th>
+                  <td>Problemstellung &amp; Nutzungskontext (Phase I)</td>
+                  <td><span class="pill pill--done">fertig</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Umfrage-Konzept (Teil von D2)</th>
+                  <td>Fragenkatalog &amp; Befragungskonzept (Phase II)</td>
+                  <td><span class="pill pill--draft">Konzept fertig / Daten offen</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">D2 &ndash; Customer Evidence</th>
+                  <td>Auswertung der Umfrageergebnisse</td>
+                  <td><span class="pill pill--open">offen (Datenerhebung ausstehend)</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">D3 &ndash; Markt &amp; Wettbewerb</th>
+                  <td>Wettbewerbs- und Marktanalyse (Phase III)</td>
+                  <td><span class="pill pill--done">fertig</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">D4 &ndash; BMC v1.0</th>
+                  <td>Business Model Canvas, hypothesengetrieben</td>
+                  <td><span class="pill pill--draft">Entwurf (hypothesengetrieben)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- (3) Woertliches Problem Statement als Blockquote -->
+        <section aria-labelledby="problem-statement">
+          <h2 id="problem-statement">Problem Statement</h2>
+          <blockquote>
+            <p>"Eltern von Schulkinder:innen haben im Schulalltag w&auml;hrend der Pr&uuml;fungsphasen das Problem, den &Uuml;berblick &uuml;ber bevorstehende Klausurtermine, Lernumf&auml;nge und &Uuml;berschneidungen ihrer Kinder zu verlieren, weil Klausurpl&auml;ne dezentral &uuml;ber Zettel, unterschiedliche Schul-Apps (Untis, SchoolFox etc.) oder m&uuml;ndliche Informationen kommuniziert werden. Bisher wird dieses Problem durch manuelles &Uuml;bertragen in den Familienkalender, Nachfragen bei den Kindern oder Eltern-Chatgruppen gel&ouml;st. Dabei besteht insbesondere das Defizit, dass Termine kurzfristig &uuml;bersehen werden, Vorbereitungszeiten fehlen und hoher organisatorischer Stress im Familienalltag entsteht."</p>
+            <cite>Vorgegebenes Problem Statement (w&ouml;rtliche Referenzversion), Phase I</cite>
+          </blockquote>
+        </section>
+
+        <!-- (4) Navigationseinstieg als Karten -->
+        <section aria-labelledby="bereiche">
+          <h2 id="bereiche">Bereiche im &Uuml;berblick</h2>
+          <ul class="card-grid">
+            <li>
+              <a class="card card--link" href="pages/problem.html">
+                <h3>Problem</h3>
+                <p>Problemstellung, Nutzungskontext und Ausgangshypothesen (D1).</p>
+              </a>
+            </li>
+            <li>
+              <a class="card card--link" href="pages/methodik-umfrage.html">
+                <h3>Methodik &amp; Umfrage</h3>
+                <p>Befragungskonzept und vollst&auml;ndiger 27-Fragen-Katalog (Teil von D2).</p>
+              </a>
+            </li>
+            <li>
+              <a class="card card--link" href="pages/customer-evidence.html">
+                <h3>Customer Evidence</h3>
+                <p>Auswertungsger&uuml;st &ndash; Ergebnisse folgen nach der Datenerhebung.</p>
+              </a>
+            </li>
+            <li>
+              <a class="card card--link" href="pages/markt-wettbewerb.html">
+                <h3>Markt &amp; Wettbewerb</h3>
+                <p>Wettbewerberkategorien A, B und C sowie Marktlogik (D3).</p>
+              </a>
+            </li>
+            <li>
+              <a class="card card--link" href="pages/bmc.html">
+                <h3>Business Model Canvas</h3>
+                <p>9-Felder-Canvas v1.0, hypothesengetrieben.</p>
+              </a>
+            </li>
+            <li>
+              <a class="card card--link" href="pages/bericht-dokumente.html">
+                <h3>Projektbericht &amp; Dokumente</h3>
+                <p>Kapitelgliederung und Links zu den Original-Markdown-Dateien.</p>
+              </a>
+            </li>
+            <li>
+              <a class="card card--link" href="pages/ki-nutzung.html">
+                <h3>KI-Nutzung</h3>
+                <p>Transparente Dokumentation des KI-Einsatzes (IU-Pflicht).</p>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p><strong>IU Projektarbeit</strong> &middot; Modul Digitale Business-Modelle (DSBBWLPDBM01) &middot; Einzelarbeit (Sonderregelung genehmigt).</p>
+        <p>Dieses &ouml;ffentliche Repository enth&auml;lt keine echten personenbezogenen Daten (PII). Alle Angaben zu Person und Pr&uuml;fung sind generische Platzhalter (z.&nbsp;B. [Name], [Matrikelnummer]); die Umfrage wird anonym erhoben.</p>
+        <p>Projekt-Repository: <a href="https://github.com/OrhanHero/iu-dsbbwlpdbm01-klausurplaner">github.com/OrhanHero/iu-dsbbwlpdbm01-klausurplaner</a></p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

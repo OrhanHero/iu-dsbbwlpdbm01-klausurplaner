@@ -1,4 +1,4 @@
-# Deliverable 5 – Business Model Canvas v1.0 (Phase V)
+# Deliverable 4 – Business Model Canvas v1.0 (Phase V)
 
 > **Wichtiger Hinweis:** Dieser Business Model Canvas entsteht **vor der
 > Datenerhebung**. Alle Einträge sind daher als **Hypothese, noch nicht

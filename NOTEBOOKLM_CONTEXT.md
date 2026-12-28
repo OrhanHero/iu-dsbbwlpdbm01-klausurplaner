@@ -38,18 +38,18 @@ Das Projekt folgt dem Phasenmodell des Moduls:
 - **Business Model:** ein tragfähiges Geschäftsmodell entwerfen.
 - **Test / Iteration:** Annahmen prüfen und das Modell anpassen.
 
-**Deliverables 1–5:**
+**Deliverables 1–4:**
 
 1. **Deliverable 1 – Problem Brief (Phase I):** Problemstellung, Nutzungskontext,
    Zielgruppe, bestehende Lösungen, Defizite, Ausgangshypothesen.
-2. **Deliverable 2 – Umfragebogen & Befragungskonzept (Phase II):** Fragenkatalog
-   in fünf Abschnitten plus Befragungskonzept.
+2. **Deliverable 2 – Customer Evidence:** Auswertung der Umfrageergebnisse (steht
+   noch aus, da noch keine Daten erhoben wurden). Das Erhebungsinstrument ist der
+   Umfragebogen & das Befragungskonzept (Phase II, Fragenkatalog in fünf
+   Abschnitten) als Teil von Deliverable 2.
 3. **Deliverable 3 – Business Model Landscape (Phase III):** Wettbewerber,
    Substitute und Alternativen als Geschäftsmodelle analysiert; Ableitung der
    Opportunity.
-4. **Deliverable 4 – Customer Evidence:** Auswertung der Umfrageergebnisse (steht
-   noch aus, da noch keine Daten erhoben wurden).
-5. **Deliverable 5 – Business Model Canvas v1.0 (Phase V):** erstes,
+4. **Deliverable 4 – Business Model Canvas v1.0 (Phase V):** erstes,
    hypothesengetriebenes Geschäftsmodell.
 
 > **Terminologie-Hinweis:** Die Markdown-Datei `docs/04_market_landscape.md` im
@@ -97,7 +97,7 @@ Stress, dezentrale Informationen in uneinheitlichen Formaten.
 - **H5:** Es besteht Zahlungs- bzw. Nutzungsbereitschaft für eine zentrale,
   elternorientierte Lösung.
 
-### 4.2 Deliverable 2 – Umfragekonzept (Phase II)
+### 4.2 Umfragekonzept (Phase II, Teil von Deliverable 2 – Customer Evidence)
 
 Anonymer Online-Umfragebogen, Ziel 20–40 anonyme Antworten von Eltern. Keine
 personenbezogenen Daten. Likert-Skalen 1–5 in Abschnitt 3. Fünf Abschnitte:
@@ -114,7 +114,7 @@ personenbezogenen Daten. Likert-Skalen 1–5 in Abschnitt 3. Fünf Abschnitte:
 5. **Lösungsbedarf / Problem-Solution-Fit** (Nutzen einer zentralen App, wichtigste
    Funktionen, Zahlungsbereitschaft, Preismodell, offener O-Ton).
 
-### 4.3 Deliverable "Customer Evidence" – Stand der Auswertung
+### 4.3 Deliverable 2 – Customer Evidence – Stand der Auswertung
 
 **Noch keine Daten vorhanden.** Die Auswertung ist als Platzhalter-Struktur
 angelegt (Forschungsfrage, Sample-Beschreibung, Auswertung je Abschnitt,
@@ -139,7 +139,7 @@ generisch und erfordern manuelle Pflege. Substitute sind fehleranfällig und nic
 skalierbar. Die Lücke liegt also nicht darin, ob Klausurdaten digital existieren,
 sondern in der elternzentrierten, app-übergreifenden Bündelung.
 
-### 4.5 Deliverable 5 – Business Model Canvas v1.0 (Phase V)
+### 4.5 Deliverable 4 – Business Model Canvas v1.0 (Phase V)
 
 Erstellt **vor** der Datenerhebung; alle Einträge sind **Hypothesen, noch nicht
 validiert**. Kernpunkte:

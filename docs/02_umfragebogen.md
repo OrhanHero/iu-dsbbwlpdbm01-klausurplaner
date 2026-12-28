@@ -1,4 +1,4 @@
-# Deliverable 2 – Umfragebogen & Befragungskonzept (Phase II)
+# Umfragebogen & Befragungskonzept (Teil von Deliverable 2 – Customer Evidence, Phase II)
 
 > Fragenkatalog und Befragungskonzept für die empirische Erhebung. Die Umfrage
 > ersetzt (per genehmigter Sonderregelung) die qualitativen Interviews.
