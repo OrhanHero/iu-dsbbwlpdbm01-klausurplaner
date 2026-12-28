@@ -46,7 +46,7 @@ mit der Deliverable-Nummer gleichzusetzen.
   eine integrierte Projektdokumentation (Sidebar „Projektdokumentation“:
   Projekt, Problem, Umfrage, Markt, Business Model Canvas, KI-Nutzung).
 - Online-Umfrage live (Microsoft Forms): https://forms.cloud.microsoft/e/PKc4b2K17L
-  (6 Fragen: 5 Pflicht + 1 optionale offene Frage; manuelles Anlegen siehe
+  (7 Fragen: 6 Pflicht + 1 optionale offene Frage; manuelles Anlegen siehe
   `docs/forms_anleitung.md`).
 - Statische Doku-Website-Variante im Ordner `website/` (reines HTML/CSS/JS).
 

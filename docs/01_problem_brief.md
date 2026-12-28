@@ -72,4 +72,6 @@ koordinieren sind.
 - **H2:** Die dezentrale Verteilung der Informationen über mehrere Kanäle ist eine Hauptursache des Problems.
 - **H3:** Bestehende Schul- und Familien-Apps decken den elternspezifischen Klausur-Überblick nur unzureichend ab.
 - **H4:** Das Problem verursacht spürbaren organisatorischen Stress und Mehraufwand im Familienalltag.
-- **H5:** Es besteht Zahlungs- bzw. Nutzungsbereitschaft für eine zentrale, elternorientierte Lösung.
+- **H5 (Nutzungs- und Zahlungsbereitschaft):** Es besteht Bereitschaft, eine zentrale, elternorientierte Lösung zu nutzen und ggf. dafür zu zahlen.
+  - **H5a (Nutzungsbereitschaft):** Eltern würden eine zentrale Lösung nutzen – erhoben über Frage 5 (App wäre hilfreich).
+  - **H5b (Zahlungsbereitschaft):** Eltern sind grundsätzlich bereit, für solche Lösungen Geld auszugeben – verhaltensnah erhoben über Frage 6 (schon einmal für ein Organisations-Hilfsmittel bezahlt).

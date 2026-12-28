@@ -38,8 +38,8 @@ wird daraus als PDF (7–10 Seiten Hauptteil, APA-Stil) für myCampus exportiert
   Umfrage, Markt, Business Model Canvas und KI-Nutzung).
 - **Online-Umfrage (Microsoft Forms, live):**
   [forms.cloud.microsoft/e/PKc4b2K17L](https://forms.cloud.microsoft/e/PKc4b2K17L)
-  – bewusst auf **6 Fragen** verschlankt (je eine pro Abschnitt, davon 5 Pflicht
-  plus eine optionale offene Frage). Das manuelle Anlegen in Forms ist in
+  – bewusst auf **7 Fragen** verschlankt (6 Pflicht plus eine optionale offene
+  Frage). Das manuelle Anlegen in Forms ist in
   [`docs/forms_anleitung.md`](docs/forms_anleitung.md) beschrieben.
 - **Statische Doku-Variante:** Zusätzlich liegt im Repository unter
   [`website/`](website/) eine eigenständige statische Projekt-Website (reines

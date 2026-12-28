@@ -1,11 +1,12 @@
 # So legst du die Umfrage in Microsoft Forms an
 
 > Der Datei-Schnellimport von Forms ist für diese Umfrage ungeeignet (er zerlegt
-> Anleitungstext und Antwortoptionen fälschlich in eigene Fragen). Lege die 6
+> Anleitungstext und Antwortoptionen fälschlich in eigene Fragen). Lege die 7
 > Fragen stattdessen manuell an – das dauert ca. 5 Minuten und ist fehlerfrei.
 >
 > Diese Anleitung ist inhaltlich konsistent zu `02_umfragebogen.md`. Lege genau
-> 6 Fragen an: F1–F5 sind Pflicht, F6 ist optional.
+> 7 Fragen an (6 Pflicht + 1 optionale offene Frage): F1–F6 sind Pflicht, F7 ist
+> optional.
 
 ## 1. Formular anlegen
 
@@ -24,11 +25,11 @@
    > Ihnen noch von Ihren Kindern. Es gibt keine richtigen oder falschen
    > Antworten.
 
-## 2. Die 6 Fragen anlegen
+## 2. Die 7 Fragen anlegen
 
 Lege die Fragen über **"+ Neu hinzufügen"** nacheinander an. Wähle pro Frage den
-angegebenen Fragetyp und schalte bei F1–F5 unten den Schalter **"Erforderlich"**
-ein. F6 bleibt optional.
+angegebenen Fragetyp und schalte bei F1–F6 unten den Schalter **"Erforderlich"**
+ein. F7 bleibt optional.
 
 ### Frage 1 – Screening
 
@@ -125,14 +126,31 @@ ein. F6 bleibt optional.
   höchster Wert **"trifft voll zu"** (1 = trifft gar nicht zu, 5 = trifft voll
   zu). Alternativ wie bei Frage 3 als "Auswahl" mit 5 beschrifteten Optionen.
 
-### Frage 6 – Offene Rückmeldung (optional)
+### Frage 6 – Zahlungsbereitschaft (verhaltensnah)
+
+- **Fragetyp:** Auswahl
+- **Erforderlich:** ja
+- **Fragetext:**
+
+  > Haben Sie schon einmal Geld für eine App oder ein Hilfsmittel zur Familien-
+  > oder Lernorganisation ausgegeben?
+
+- **Antwortoptionen:**
+  - Ja
+  - Nein
+  - Weiß nicht / keine Angabe
+- **Hinweis:** Die Frage erhebt bewusst **tatsächliches früheres
+  Zahlungsverhalten** (nicht eine hypothetische Preisbereitschaft) und ist damit
+  methodisch zuverlässiger. Keine zusätzliche abstrakte "Würden Sie zahlen?"-Frage
+  anlegen.
+
+### Frage 7 – Offene Rückmeldung (optional)
 
 - **Fragetyp:** Text (lange Antwort)
 - **Erforderlich:** nein (optional)
 - **Fragetext:**
 
-  > Gibt es etwas, das Ihnen den Familienalltag rund um Klausurtermine spürbar
-  > erleichtern würde? (optional)
+  > Was müsste eine ideale Lösung leisten? (optional)
 
 ## 3. Vor dem Versenden: kurzer Pretest
 
@@ -147,5 +165,5 @@ Umfrageende bei F1 = "Nein"?
 2. Wenn genügend Antworten vorliegen, die Ergebnisse in Forms als **Excel-Datei
    exportieren**.
 3. Die Antworten anschließend in `data/survey_responses.csv` übertragen. Die
-   Spalten heißen `q1`…`q6`; das vollständige Mapping (Frage → CSV-Spalte →
+   Spalten heißen `q1`…`q7`; das vollständige Mapping (Frage → CSV-Spalte →
    Fragetyp → Zweck) steht in `02_umfragebogen.md`.
