@@ -1,2 +1,2 @@
-respondent_id,zeitstempel,q1_schulkind,q2_kanaele,q3_stress_1_5,q4_heutige_loesung,q5_app_hilfreich_1_5,q6_ideale_loesung_offen
-R001,[ZEITSTEMPEL-PLATZHALTER - KEINE ECHTEN DATEN],[Ja/Nein],[Mehrfachauswahl],[1-5],[Mehrfachauswahl],[1-5],[Beispiel]
+respondent_id,zeitstempel,q1_schulkind,q2_kanaele,q3_stress_1_5,q4_heutige_loesung,q5_app_hilfreich_1_5,q6_schon_bezahlt,q7_ideale_loesung_offen
+R001,[ZEITSTEMPEL-PLATZHALTER - KEINE ECHTEN DATEN],[Ja/Nein],[Mehrfachauswahl],[1-5],[Mehrfachauswahl],[1-5],[Ja/Nein/Weiß nicht],[Beispiel]

@@ -94,15 +94,21 @@ Stress, dezentrale Informationen in uneinheitlichen Formaten.
   Klausur-Überblick nur unzureichend ab.
 - **H4:** Das Problem verursacht spürbaren organisatorischen Stress und Mehraufwand
   im Familienalltag.
-- **H5:** Es besteht Zahlungs- bzw. Nutzungsbereitschaft für eine zentrale,
-  elternorientierte Lösung.
+- **H5 (Nutzungs- und Zahlungsbereitschaft):** Es besteht Bereitschaft, eine
+  zentrale, elternorientierte Lösung zu nutzen und ggf. dafür zu zahlen.
+  - **H5a (Nutzungsbereitschaft):** Eltern würden eine zentrale Lösung nutzen –
+    erhoben über Frage 5 (App wäre hilfreich).
+  - **H5b (Zahlungsbereitschaft):** Eltern sind grundsätzlich bereit, für solche
+    Lösungen Geld auszugeben – verhaltensnah erhoben über Frage 6 (schon einmal
+    für ein Organisations-Hilfsmittel bezahlt).
 
 ### 4.2 Umfragekonzept (Phase II, Teil von Deliverable 2 – Customer Evidence)
 
 Anonymer Online-Fragebogen über Microsoft Forms, Ziel 20–40 anonyme Antworten
 von Eltern, Dauer ca. 2 Minuten. Keine personenbezogenen Daten. Bewusst
-verschlankt auf **genau eine Frage pro Abschnitt**: 6 Fragen (1 Screening-Frage
-+ 5 inhaltliche, je eine pro Abschnitt), davon 5 Pflichtfragen plus eine
+verschlankt auf wenige, gezielte Fragen: **7 Fragen (6 Pflicht + 1 optionale
+offene Frage)** – eine Screening-Frage plus fünf inhaltliche Pflichtfragen
+(Abschnitt 5 adressiert sowohl Nutzungs- als auch Zahlungsbereitschaft) und eine
 optionale offene Abschlussfrage. Zustimmungsfragen als 5-stufige Bewertungsskala
 (1 = niedrig, 5 = hoch). Fünf Abschnitte:
 
@@ -115,10 +121,14 @@ optionale offene Abschlussfrage. Zustimmungsfragen als 5-stufige Bewertungsskala
 4. **Bisherige Ausweichlösungen & Defizite** – F4: heutiges Vorgehen, um Termine
    im Blick zu behalten (Mehrfachauswahl).
 5. **Lösungsbedarf / Problem-Solution-Fit** – F5: Nutzen einer zentralen App
-   (Likert 1–5); F6 (optional, offen): ideale Lösung / O-Ton.
+   (Likert 1–5, H5a); F6 (Pflicht, Auswahl): schon einmal Geld für ein Familien-
+   oder Lernorganisations-Hilfsmittel ausgegeben? (Ja/Nein/Weiß nicht, H5b);
+   F7 (optional, offen): ideale Lösung / O-Ton.
 
-Die **Zahlungsbereitschaft** (H5-Preis) wird in der Kurzumfrage bewusst nicht
-erhoben, sondern erst in einer späteren Testphase (Phase VI) geprüft.
+Die **Zahlungsbereitschaft** (H5b) wird in der Kurzumfrage **verhaltensnah** über
+F6 erhoben (tatsächliches früheres Zahlungsverhalten statt hypothetischer
+Preisfrage). Eine konkrete Preis- bzw. Produkttest-Erhebung bleibt einer späteren
+Testphase (Phase VI) vorbehalten.
 
 ### 4.3 Deliverable 2 – Customer Evidence – Stand der Auswertung
 

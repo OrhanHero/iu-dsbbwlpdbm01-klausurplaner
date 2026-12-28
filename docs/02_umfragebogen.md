@@ -23,12 +23,13 @@
 ### Warum nur eine Frage pro Abschnitt?
 
 Die ursprüngliche Fassung umfasste 27 Fragen. Für die tatsächliche Erhebung wird
-der Fragebogen bewusst auf **genau eine passende Frage pro Abschnitt** (5
-inhaltliche Abschnitte) plus eine Screening-Frage und eine optionale offene
-Abschlussfrage verschlankt. Das hält die Bearbeitungsdauer bei rund zwei Minuten
-und senkt die Abbruchquote. Jede Frage bedient genau einen Abschnitt und einen
-klar definierten Zweck. Dies folgt der Kursregel, dass ein guter Fragebogen
-**nicht möglichst viele, sondern gezielte Fragen** enthält.
+der Fragebogen bewusst auf **wenige, gezielte Fragen** verschlankt: eine
+Screening-Frage, fünf inhaltliche Pflichtfragen (Abschnitt 5 adressiert sowohl
+Nutzungs- als auch Zahlungsbereitschaft) und eine optionale offene
+Abschlussfrage. Das ergibt **7 Fragen (6 Pflicht + 1 optionale offene Frage)**
+und hält die Bearbeitungsdauer bei rund zwei Minuten, was die Abbruchquote senkt.
+Jede Frage bedient einen klar definierten Zweck. Dies folgt der Kursregel, dass
+ein guter Fragebogen **nicht möglichst viele, sondern gezielte Fragen** enthält.
 
 ### Methodische Leitlinien (aus den Kursfolien)
 
@@ -48,7 +49,7 @@ klar definierten Zweck. Dies folgt der Kursregel, dass ein guter Fragebogen
 
 Der **Datei-Schnellimport** von Microsoft Forms ist für diese Umfrage
 ungeeignet: Er zerlegt Anleitungstext und Antwortoptionen fälschlich in eigene
-Fragen. Die 6 Fragen werden deshalb **manuell** in Forms angelegt. Die
+Fragen. Die 7 Fragen werden deshalb **manuell** in Forms angelegt. Die
 vollständige Schritt-für-Schritt-Anleitung (inklusive Fragetypen, Verzweigung
 und Teilen-Link) steht in `forms_anleitung.md`.
 
@@ -64,9 +65,10 @@ und Teilen-Link) steht in `forms_anleitung.md`.
 
 ---
 
-## Die 6 Fragen
+## Die 7 Fragen
 
-> **Pflichtfragen:** F1–F5 (eine pro Abschnitt). **Optional:** F6 (offene Frage).
+> **Pflichtfragen:** F1–F6. **Optional:** F7 (offene Frage). Insgesamt **7 Fragen
+> (6 Pflicht + 1 optionale offene Frage)**.
 > Die Likert-Fragen (F3, F5) werden beim manuellen Anlegen in Forms als
 > **5-stufige Bewertung** umgesetzt (alternativ als 5-stufige Auswahl),
 > Skalenrichtung 1 = niedrig/negativ bis 5 = hoch/positiv.
@@ -132,12 +134,24 @@ Klausurtermine meiner Kinder an einem Ort bündelt, wäre für mich hilfreich."
 
 - Skala 1–5, 1 = stimme gar nicht zu, 5 = stimme voll zu
 
-_Zweck: H3/H5 (Lösungsbedarf). Skalenrichtung konsistent zu F3._
+_Zweck: H5a (Nutzungsbereitschaft/Problem-Solution-Fit). Skalenrichtung
+konsistent zu F3._
+
+**F6 (Pflicht, Auswahl):** "Haben Sie schon einmal Geld für eine App oder ein
+Hilfsmittel zur Familien- oder Lernorganisation ausgegeben?"
+
+- Ja
+- Nein
+- Weiß nicht / keine Angabe
+
+_Zweck: H5b (Zahlungsbereitschaft). Die Frage erhebt **tatsächliches früheres
+Zahlungsverhalten** statt hypothetischer Absicht und ist damit methodisch
+zuverlässiger als eine abstrakte Preisfrage._
 
 ### Abschnitt 5 – optionaler O-Ton
 
-**F6 (optional, Text lange Antwort):** "Gibt es etwas, das Ihnen den
-Familienalltag rund um Klausurtermine spürbar erleichtern würde? (optional)"
+**F7 (optional, Text lange Antwort):** "Was müsste eine ideale Lösung leisten?
+(optional)"
 
 _Zweck: qualitativer O-Ton zur Anreicherung der quantitativen Ergebnisse._
 
@@ -151,27 +165,32 @@ _Zweck: qualitativer O-Ton zur Anreicherung der quantitativen Ergebnisse._
 | F2 – Informationskanäle | `q2_kanaele` | Auswahl, Mehrfachauswahl | ja | H2 (dezentrale Kanäle) |
 | F3 – Stress Organisation | `q3_stress_1_5` | Bewertung 1–5 | ja | H1/H4 (Problem & Belastung) |
 | F4 – heutiges Vorgehen | `q4_heutige_loesung` | Auswahl, Mehrfachauswahl | ja | bestehende Lösung / Defizit |
-| F5 – App wäre hilfreich | `q5_app_hilfreich_1_5` | Bewertung 1–5 | ja | H3/H5 (Lösungsbedarf) |
-| F6 – ideale Lösung (O-Ton) | `q6_ideale_loesung_offen` | Text (lange Antwort) | nein | qualitativer O-Ton |
+| F5 – App wäre hilfreich | `q5_app_hilfreich_1_5` | Bewertung 1–5 | ja | H5a (Nutzungsbereitschaft) |
+| F6 – schon einmal bezahlt | `q6_schon_bezahlt` | Auswahl (Ja/Nein/Weiß nicht) | ja | H5b (Zahlungsbereitschaft, verhaltensnah) |
+| F7 – ideale Lösung (O-Ton) | `q7_ideale_loesung_offen` | Text (lange Antwort) | nein | qualitativer O-Ton |
 
 > Die Spalten `respondent_id` und `zeitstempel` in `data/survey_responses.csv`
 > sind technische Felder (laufende ID, Antwortzeitpunkt) und keine Fragen.
 
 ---
 
-## Bewusst nicht erhoben: Zahlungsbereitschaft (H5-Preis)
+## Hinweis zur Zahlungsbereitschaft (H5b)
 
-Die **Zahlungsbereitschaft** (ehemalige Preisfragen zu H5, z. B. "Ich wäre
-bereit, zu zahlen" und das präferierte Preismodell) wird in dieser Kurzumfrage
-**bewusst nicht** erhoben. Begründung:
+Die **Zahlungsbereitschaft** wird in dieser Kurzumfrage **verhaltensnah** über F6
+erhoben: Gefragt wird nach **tatsächlichem früherem Zahlungsverhalten** ("Haben
+Sie schon einmal Geld für eine App oder ein Hilfsmittel zur Familien- oder
+Lernorganisation ausgegeben?") statt nach einer hypothetischen Preisbereitschaft.
+Begründung:
 
-- Eine isolierte, abstrakte Preisfrage ohne erlebbaren Produktnutzen liefert
-  erfahrungsgemäß unzuverlässige Angaben.
-- Die Kurzumfrage fokussiert auf Problemrelevanz und Lösungsbedarf; H5 wird hier
-  nur über den **Nutzen** (F5) adressiert.
-- Die eigentliche Zahlungsbereitschaft wird gezielt in einer **späteren
-  Testphase (Phase VI)** geprüft, wenn ein konkreter Lösungsentwurf bzw. Prototyp
-  vorliegt.
+- Eine isolierte, abstrakte Preisfrage ohne erlebbaren Produktnutzen ("Würden Sie
+  dafür zahlen?") liefert erfahrungsgemäß unzuverlässige Angaben. Vergangenes
+  Verhalten ist der robustere Indikator und wird daher bewusst bevorzugt.
+- F5 adressiert die **Nutzungsbereitschaft** (H5a), F6 die grundsätzliche
+  **Zahlungsbereitschaft** (H5b). Eine abstrakte "Würden Sie zahlen?"-Frage wird
+  bewusst **nicht** eingeführt.
+- Eine konkrete **Preis- bzw. Produkttest-Erhebung** (z. B. Fake-Door-Test oder
+  Preisexperiment) bleibt gezielt einer **späteren Testphase (Phase VI)**
+  vorbehalten, wenn ein konkreter Lösungsentwurf bzw. Prototyp vorliegt.
 
 ---
 

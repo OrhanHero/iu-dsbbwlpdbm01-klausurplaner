@@ -31,8 +31,8 @@
   KI-Nutzung). Zusätzlich liegt im Repository unter `website/` eine statische
   Doku-Website-Variante (reines HTML/CSS/JS).
 - **Umfrage live (Microsoft Forms):**
-  <https://forms.cloud.microsoft/e/PKc4b2K17L> – verschlankt auf 6 Fragen
-  (5 Pflicht + 1 optionale offene Frage); manuelles Anlegen siehe
+  <https://forms.cloud.microsoft/e/PKc4b2K17L> – verschlankt auf 7 Fragen
+  (6 Pflicht + 1 optionale offene Frage); manuelles Anlegen siehe
   `docs/forms_anleitung.md`.
 - **Noch keine echten Umfragedaten ausgewertet.** D2 (Customer Evidence,
   `docs/03_customer_evidence.md`) = Umfrage läuft/sammelt Antworten, Auswertung
