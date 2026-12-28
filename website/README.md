@@ -40,7 +40,7 @@ Die Website ist reines HTML/CSS/JS **ohne Build-Schritt**:
 | --- | --- | --- |
 | Start | `index.html` | Projekt-Steckbrief, Deliverable-Fortschritt, wörtliches Problem Statement, Navigationseinstieg |
 | Problem | `pages/problem.html` | Problemstellung, Nutzungskontext, Zielgruppe, Defizite, Hypothesen H1–H5 (D1) |
-| Methodik & Umfrage | `pages/methodik-umfrage.html` | Befragungskonzept und vollständiger 27-Fragen-Katalog in 5 Abschnitten (Teil von D2) |
+| Methodik & Umfrage | `pages/methodik-umfrage.html` | Befragungskonzept und schlanker Fragenkatalog: 6 Pflichtfragen (je eine pro Abschnitt) plus eine optionale offene Frage (Teil von D2) |
 | Customer Evidence | `pages/customer-evidence.html` | Auswertungsgerüst mit Platzhaltern (D2, Ergebnisse folgen nach der Datenerhebung) |
 | Markt & Wettbewerb | `pages/markt-wettbewerb.html` | Wettbewerberkategorien A/B/C, Marktlogik, Value-Proposition-Vergleich, Opportunity (D3) |
 | Business Model Canvas | `pages/bmc.html` | 9-Felder-Canvas v1.0 (hypothesengetrieben) mit Erläuterung (D4) |
