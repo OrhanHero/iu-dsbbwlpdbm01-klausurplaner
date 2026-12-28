@@ -21,27 +21,46 @@
 
 - **Phase I (Problemdefinition) abgeschlossen.** Problem Statement und
   Nutzungskontext liegen vor (siehe `PROJECT_CONTEXT.md` und
-  `docs/01_problem_brief.md`).
-- **Repository-Grundgerüst aufgesetzt** und als **Pull Request #1**
-  (Branch `setup/projekt-grundgeruest` → `main`) veröffentlicht.
-- **Noch keine echten Umfragedaten erhoben.** Alle empirieabhängigen Dateien
-  enthalten bis zur tatsächlichen Erhebung Platzhalter bzw. als Hypothese
-  gekennzeichnete Annahmen.
+  `docs/01_problem_brief.md`). **D1 fertig.**
+- **Phase III (Marktanalyse) abgeschlossen.** **D3 (Business Model Landscape,
+  `docs/04_market_landscape.md`) fertig** – mit recherchierten Wettbewerberdaten.
+- **Website live (GitHub Pages, Branch `gh-pages`):**
+  <https://orhanhero.github.io/iu-dsbbwlpdbm01-klausurplaner/> – die lauffähige
+  Klausurplaner-App mit **integrierter Projektdokumentation** (Sidebar
+  „Projektdokumentation“: Projekt, Problem, Umfrage, Markt, Business Model Canvas,
+  KI-Nutzung). Zusätzlich liegt im Repository unter `website/` eine statische
+  Doku-Website-Variante (reines HTML/CSS/JS).
+- **Umfrage live (Microsoft Forms):**
+  <https://forms.cloud.microsoft/e/PKc4b2K17L> – verschlankt auf 6 Fragen
+  (5 Pflicht + 1 optionale offene Frage); manuelles Anlegen siehe
+  `docs/forms_anleitung.md`.
+- **Noch keine echten Umfragedaten ausgewertet.** D2 (Customer Evidence,
+  `docs/03_customer_evidence.md`) = Umfrage läuft/sammelt Antworten, Auswertung
+  steht noch aus. Alle empirieabhängigen Dateien enthalten bis zur Auswertung
+  Platzhalter bzw. als Hypothese gekennzeichnete Annahmen; **D4 BMC v1.0** ist ein
+  hypothesengetriebener Entwurf.
 
 ## 3. Repository-Struktur und Status
+
+Deliverable-Nummern: D1 = `docs/01`, D2 = `docs/03` (Customer Evidence; der
+Umfragebogen `docs/02` ist das Erhebungsinstrument und Teil von D2), D3 =
+`docs/04`, D4 = `docs/05`. Die Dateinummern folgen der Ordnersortierung.
 
 | Datei | Inhalt | Status |
 | --- | --- | --- |
 | [`README.md`](README.md) | Projekt-Hauptübersicht, Rahmendaten und aktueller Status | Aktuell |
 | [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) | Autoritativer Kontext-Prompt, Problem Statement und Terminologie | Aktuell |
 | [`AI_USAGE_LOG.md`](AI_USAGE_LOG.md) | Transparente Dokumentation des KI-Einsatzes (IU-Pflicht) | Fortlaufend gepflegt |
-| [`docs/01_problem_brief.md`](docs/01_problem_brief.md) | Deliverable 1: Problemstellung und Nutzungskontext (Phase I) | Abgeschlossen |
-| [`docs/02_umfragebogen.md`](docs/02_umfragebogen.md) | Fragenkatalog und Befragungskonzept (Phase II) | Entwurf, bereit zum Ausrollen |
-| [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse | Gerüst/Platzhalter (bis echte Erhebung) |
-| [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Wettbewerbs- und Marktanalyse (Phase III) | Entwurf, Annahmen als Hypothese gekennzeichnet |
-| [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) | v1.0, unvalidierte Hypothesen |
+| [`NOTEBOOKLM_CONTEXT.md`](NOTEBOOKLM_CONTEXT.md) | Konsolidierter Projektkontext als Einzeldatei für NotebookLM | Aktuell (Stand Phase III) |
+| **D1** – [`docs/01_problem_brief.md`](docs/01_problem_brief.md) | Problemstellung und Nutzungskontext (Phase I) | Fertig |
+| D2-Instrument – [`docs/02_umfragebogen.md`](docs/02_umfragebogen.md) | Fragenkatalog und Befragungskonzept (Teil von D2) | Umfrage live |
+| **D2** – [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse (Customer Evidence) | Läuft (Auswertung ausstehend) |
+| **D3** – [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Business Model Landscape / Wettbewerbsanalyse (Phase III) | Fertig |
+| **D4** – [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) | Entwurf, unvalidierte Hypothesen |
+| [`docs/forms_anleitung.md`](docs/forms_anleitung.md) | Anleitung: Umfrage manuell in Microsoft Forms anlegen | Aktuell |
 | [`data/survey_responses.csv`](data/survey_responses.csv) | Anonymisierte Rohdaten der Befragung | Leere Vorlage |
 | [`report/projektbericht.md`](report/projektbericht.md) | Entwurf finaler Projektbericht (7–10 Seiten) | Gliederung/Entwurf |
+| [`website/`](website/) | Statische Projekt-Doku-Website (HTML/CSS/JS, ohne Build) | Aktuell |
 
 ## 4. Verbindliche Arbeitskonventionen und Leitplanken
 
@@ -62,16 +81,22 @@
 
 ## 5. Empfohlene nächste Schritte (IU-Phasenmodell)
 
-1. **Online-Umfrage finalisieren und ausrollen** auf Basis von
-   `docs/02_umfragebogen.md` (Ziel: 20–40 anonyme Elternantworten).
-2. **Rohdaten erfassen** in `data/survey_responses.csv` (anonymisiert).
-3. **Auswertung** in `docs/03_customer_evidence.md`: mindestens 5 zentrale
-   Erkenntnisse sowie bestätigte und widerlegte Annahmen herausarbeiten.
-4. **Reality Check / Decision Log** auf Basis der Evidenz durchführen.
-5. **Marktanalyse vertiefen** in `docs/04_market_landscape.md`.
-6. **Business Model Canvas iterieren** (`docs/05_bmc_v1.md`) auf Basis der
-   gesammelten Evidenz.
-7. **Finalen Projektbericht ausarbeiten** in `report/projektbericht.md`
+Die Umfrage ist bereits live (Microsoft Forms) und D3 ist fertig. Offene Schritte:
+
+1. **D2 Customer Evidence auswerten:** Rohdaten aus Forms in
+   `data/survey_responses.csv` übertragen (anonymisiert) und in
+   `docs/03_customer_evidence.md` auswerten – mindestens 5 zentrale Erkenntnisse
+   sowie bestätigte und widerlegte Annahmen herausarbeiten.
+2. **Decision Log 1 (Reality Check I)** auf Basis der Evidenz erstellen.
+3. **Value Proposition (Phase IV)** ausarbeiten, inkl. der vom Tutor geforderten
+   **zwei alternativen Value Propositions**.
+4. **D4 finalisieren:** Business Model Canvas (`docs/05_bmc_v1.md`) nach der
+   Empirie validieren und aktualisieren.
+5. **Critical Assumptions** festhalten („Kill Your Business Model“).
+6. **D5 Experiment Card (Phase VI)** entwerfen.
+7. **Decision Log 2 + Business Model v2.0** ableiten.
+8. **Business Model Stress Test** durchführen.
+9. **Finalen Projektbericht ausarbeiten** in `report/projektbericht.md`
    (7–10 Seiten Hauptteil, APA-Stil) und als PDF für myCampus exportieren.
 
 ## 6. Verweise und Quellen

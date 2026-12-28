@@ -32,19 +32,53 @@
 
 ## 5. Meilensteine & Repository-Struktur
 
+**Deliverable-Nummerierung (verbindlich, über alle Dateien konsistent):**
+D1 = Problem Brief (`docs/01`), D2 = Customer Evidence (`docs/03`) – der
+Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**,
+D3 = Business Model Landscape (`docs/04`), D4 = Business Model Canvas v1.0
+(`docs/05`). Die Dateinummern (01–05) folgen der Ordnersortierung und sind nicht
+mit der Deliverable-Nummer gleichzusetzen.
+
+**Live-Artefakte:**
+
+- Live-App auf GitHub Pages (Branch `gh-pages`):
+  https://orhanhero.github.io/iu-dsbbwlpdbm01-klausurplaner/ – enthält zusätzlich
+  eine integrierte Projektdokumentation (Sidebar „Projektdokumentation“:
+  Projekt, Problem, Umfrage, Markt, Business Model Canvas, KI-Nutzung).
+- Online-Umfrage live (Microsoft Forms): https://forms.cloud.microsoft/e/PKc4b2K17L
+  (6 Fragen: 5 Pflicht + 1 optionale offene Frage; manuelles Anlegen siehe
+  `docs/forms_anleitung.md`).
+- Statische Doku-Website-Variante im Ordner `website/` (reines HTML/CSS/JS).
+
+**Status der Deliverables:** D1 fertig; D3 fertig (Website live); D2 Customer
+Evidence = Umfrage läuft, Auswertung ausstehend (`docs/03` ist Platzhaltergerüst);
+D4 BMC v1.0 = hypothesengetriebener Entwurf, nach Empirie zu validieren. Noch
+ausstehend/geplant: Decision Log 1, Value Proposition (inkl. 2 Alternativen),
+D4-Finalisierung, Critical Assumptions, D5 Experiment Card, Decision Log 2 +
+Business Model v2.0, Stress Test, finaler Projektbericht/PDF.
+
 ```text
 iu-dsbbwlpdbm01-klausurplaner/
-├── README.md                 # Projekt-Hauptübersicht & Status
-├── PROJECT_CONTEXT.md         # Dieser Kontext-Prompt für Kiro / LLMs
-├── AI_USAGE_LOG.md            # Transparente KI-Dokumentation (IU-Pflicht)
+├── README.md                    # Projekt-Hauptübersicht & Status
+├── PROJECT_CONTEXT.md           # Dieser Kontext-Prompt für Kiro / LLMs
+├── AI_USAGE_LOG.md              # Transparente KI-Dokumentation (IU-Pflicht)
+├── HANDOVER.md                  # Übergabe-/Kontextdokument für weiterführende Agenten
+├── NOTEBOOKLM_CONTEXT.md        # Konsolidierter Projektkontext als Einzeldatei für NotebookLM
 ├── docs/
-│   ├── 01_problem_brief.md      # Deliverable 1: Problemstellung & Kontext
-│   ├── 02_umfragebogen.md       # Fragenkatalog & Befragungskonzept
-│   ├── 03_customer_evidence.md  # Auswertung der Umfrageergebnisse
-│   ├── 04_market_landscape.md   # Wettbewerbsanalyse (Untis, SchoolFox etc.)
-│   └── 05_bmc_v1.md             # Business Model Canvas v1.0
+│   ├── 01_problem_brief.md       # D1: Problemstellung & Kontext
+│   ├── 02_umfragebogen.md        # Fragenkatalog & Befragungskonzept (Teil von D2)
+│   ├── 03_customer_evidence.md   # D2: Auswertung der Umfrageergebnisse (Platzhalter)
+│   ├── 04_market_landscape.md    # D3: Business Model Landscape / Wettbewerbsanalyse
+│   ├── 05_bmc_v1.md              # D4: Business Model Canvas v1.0
+│   └── forms_anleitung.md        # Anleitung: Umfrage manuell in Microsoft Forms anlegen
 ├── data/
-│   └── survey_responses.csv     # Anonymisierte Rohdaten der Befragung
-└── report/
-    └── projektbericht.md        # Entwurf finaler Projektbericht (7–10 S.)
+│   └── survey_responses.csv      # Anonymisierte Rohdaten der Befragung
+├── report/
+│   └── projektbericht.md         # Entwurf finaler Projektbericht (7–10 S.)
+└── website/                      # Statische Projekt-Doku-Website (HTML/CSS/JS)
+    ├── index.html
+    ├── README.md
+    ├── assets/ (style.css, app.js)
+    └── pages/ (problem, methodik-umfrage, customer-evidence,
+        markt-wettbewerb, bmc, bericht-dokumente, ki-nutzung)
 ```

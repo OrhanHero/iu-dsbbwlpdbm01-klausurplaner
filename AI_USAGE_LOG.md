@@ -10,9 +10,14 @@
 | Arbeitsschritt | KI-Werkzeug | Wofür eingesetzt? | Übernommen / verändert / verworfen |
 | --- | --- | --- | --- |
 | Erstellen des Repository-Grundgerüsts (README, PROJECT_CONTEXT, AI_USAGE_LOG, docs/01–05) | Kiro (CLI/IDE) | Anlegen der Verzeichnis- und Dateistruktur sowie Erstentwürfe der Markdown-Deliverables auf Basis des vorgegebenen Projektkontexts | Verändert: Entwürfe wurden inhaltlich geprüft, an die vorgegebene Terminologie und das wörtliche Problem Statement angepasst; keine erfundenen empirischen Daten übernommen |
+| Ausarbeitung Deliverable 3 (Business Model Landscape) inkl. Recherche öffentlich zugänglicher Wettbewerber-Websites (Sdui, Schulmanager Online, SchoolFox, TimeTree) | Kiro | Strukturierung der Wettbewerbs-/Marktanalyse und Zusammentragen öffentlich zugänglicher Anbieterangaben als Faktenbasis | Verändert: Ergebnisse geprüft; belegte Angaben übernommen, unsichere oder nicht verifizierbare Angaben ausdrücklich als Annahme/Hypothese gekennzeichnet; keine erfundenen Zahlen übernommen |
+| Erstellung der Kontextdatei NOTEBOOKLM_CONTEXT.md | Kiro | Konsolidierung des gesamten Projektkontexts in einer einzigen, in sich geschlossenen Datei als alleinige Quelle für Google NotebookLM | Verändert: Inhalt gegen die Repository-Dateien abgeglichen und auf Konsistenz (Terminologie, Deliverable-Nummern) geprüft; keine PII, Annahmen als Hypothese markiert |
+| Erstellung der Projektdokumentations-Website (`website/`) und additive Integration der Doku in die Live-App (gh-pages) | Kiro | Aufbau einer statischen HTML/CSS/JS-Doku-Website sowie ergänzende Einbindung der Projektdoku in die bestehende Klausurplaner-App, ohne deren Funktionalität zu verändern | Verändert/übernommen: Inhalte aus den Deliverables übernommen und redaktionell geprüft; nur additive Ergänzungen, keine externen Abhängigkeiten, keine PII |
+| Verschlankung der Umfrage auf 6 Fragen und Erstellung der Microsoft-Forms-Anleitung (`docs/forms_anleitung.md`) | Kiro | Reduktion des Fragenkatalogs auf je eine Frage pro Abschnitt (5 Pflicht + 1 optionale offene Frage) und Erstellung einer manuellen Anlege-Anleitung | Verändert; zuvor erzeugter, untauglicher Datei-Schnellimport wurde verworfen und durch die manuelle Anleitung ersetzt |
+| Aktualisierung der Repo-Dokumentation (README, AI_USAGE_LOG, PROJECT_CONTEXT, HANDOVER) | Kiro | Abgleich von Repository-Struktur, Deliverable-Nummerierung, Live-Links und Statusangaben mit dem tatsächlichen Projektstand | Verändert: Angaben gegen `git ls-files` und den realen Stand geprüft; keine inhaltlichen Aussagen verfälscht, keine PII, keine erfundenen Primärdaten |
 
 > Weitere Einträge werden fortlaufend ergänzt (z. B. Umfrageauswertung,
-> Marktanalyse, Business Model Canvas, Berichtserstellung).
+> Business Model Canvas v2.0, Berichtserstellung).
 
 ## Grundsätze des KI-Einsatzes in diesem Projekt
 

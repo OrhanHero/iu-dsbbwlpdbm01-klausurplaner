@@ -28,47 +28,104 @@ wird daraus als PDF (7–10 Seiten Hauptteil, APA-Stil) für myCampus exportiert
 - **Dokumentations-Stack:** Kiro CLI/IDE + GitHub Markdown Repository + finaler
   PDF-Export für myCampus.
 
+## Live-Website & Umfrage
+
+- **Live-App (GitHub Pages):**
+  [orhanhero.github.io/iu-dsbbwlpdbm01-klausurplaner](https://orhanhero.github.io/iu-dsbbwlpdbm01-klausurplaner/)
+  – die lauffähige Klausurplaner-App, veröffentlicht aus dem Branch `gh-pages`.
+  Sie enthält seit kurzem zusätzlich eine **integrierte Projektdokumentation**
+  (Sidebar-Bereich „Projektdokumentation“ mit den Ansichten Projekt, Problem,
+  Umfrage, Markt, Business Model Canvas und KI-Nutzung).
+- **Online-Umfrage (Microsoft Forms, live):**
+  [forms.cloud.microsoft/e/PKc4b2K17L](https://forms.cloud.microsoft/e/PKc4b2K17L)
+  – bewusst auf **6 Fragen** verschlankt (je eine pro Abschnitt, davon 5 Pflicht
+  plus eine optionale offene Frage). Das manuelle Anlegen in Forms ist in
+  [`docs/forms_anleitung.md`](docs/forms_anleitung.md) beschrieben.
+- **Statische Doku-Variante:** Zusätzlich liegt im Repository unter
+  [`website/`](website/) eine eigenständige statische Projekt-Website (reines
+  HTML/CSS/JS, ohne Build-Schritt), die dieselben Deliverables bündelt.
+
 ## Repository-Struktur
 
 ```text
 iu-dsbbwlpdbm01-klausurplaner/
-├── README.md                 # Projekt-Hauptübersicht & Status (diese Datei)
-├── PROJECT_CONTEXT.md         # Autoritativer Kontext-Prompt für Kiro / LLMs
-├── AI_USAGE_LOG.md            # Transparente KI-Dokumentation (IU-Pflicht)
+├── README.md                    # Projekt-Hauptübersicht & Status (diese Datei)
+├── PROJECT_CONTEXT.md           # Autoritativer Kontext-Prompt für Kiro / LLMs
+├── AI_USAGE_LOG.md              # Transparente KI-Dokumentation (IU-Pflicht)
+├── HANDOVER.md                  # Übergabe-/Kontextdokument für weiterführende Agenten
+├── NOTEBOOKLM_CONTEXT.md        # Konsolidierter Projektkontext als Einzeldatei für NotebookLM
 ├── docs/
-│   ├── 01_problem_brief.md      # Deliverable 1: Problemstellung & Kontext
-│   ├── 02_umfragebogen.md       # Fragenkatalog & Befragungskonzept
-│   ├── 03_customer_evidence.md  # Auswertung der Umfrageergebnisse
-│   ├── 04_market_landscape.md   # Wettbewerbsanalyse (Untis, SchoolFox etc.)
-│   └── 05_bmc_v1.md             # Business Model Canvas v1.0
+│   ├── 01_problem_brief.md       # D1: Problemstellung & Nutzungskontext (Phase I)
+│   ├── 02_umfragebogen.md        # Fragenkatalog & Befragungskonzept (Erhebungsinstrument, Teil von D2)
+│   ├── 03_customer_evidence.md   # D2: Auswertung der Umfrageergebnisse (Gerüst/Platzhalter)
+│   ├── 04_market_landscape.md    # D3: Business Model Landscape / Wettbewerbsanalyse (Phase III)
+│   ├── 05_bmc_v1.md              # D4: Business Model Canvas v1.0 (Phase V)
+│   └── forms_anleitung.md        # Anleitung: Umfrage manuell in Microsoft Forms anlegen
 ├── data/
-│   └── survey_responses.csv     # Anonymisierte Rohdaten der Befragung
-└── report/
-    └── projektbericht.md        # Entwurf finaler Projektbericht (7–10 S.)
+│   └── survey_responses.csv      # Anonymisierte Rohdaten-Vorlage der Befragung
+├── report/
+│   └── projektbericht.md         # Entwurf finaler Projektbericht (7–10 S., APA)
+└── website/                      # Statische Projekt-Doku-Website (HTML/CSS/JS, ohne Build)
+    ├── index.html                # Startseite: Steckbrief, Fortschritt, Problem Statement
+    ├── README.md                 # Hinweise zum Öffnen/Veröffentlichen der Website
+    ├── assets/
+    │   ├── style.css             # Stylesheet (responsiv, Print-CSS, keine externen Fonts)
+    │   └── app.js                # Kleine UI-Logik (Navigation, ohne externe Abhängigkeiten)
+    └── pages/
+        ├── problem.html          # Problem, Zielgruppe, Defizite, Hypothesen H1–H5 (D1)
+        ├── methodik-umfrage.html # Befragungskonzept & schlanker Fragenkatalog (Teil von D2)
+        ├── customer-evidence.html# Auswertungsgerüst mit Platzhaltern (D2)
+        ├── markt-wettbewerb.html # Wettbewerberkategorien A/B/C & Opportunity (D3)
+        ├── bmc.html              # 9-Felder Business Model Canvas v1.0 (D4)
+        ├── bericht-dokumente.html# Formale Vorgaben, Gliederung, Links zu den Markdown-Dateien
+        └── ki-nutzung.html       # Einsatzprotokoll, Grundsätze, Reflexion (IU-Pflicht)
 ```
 
 ## Deliverables im Überblick
 
-| Datei | Inhalt |
-| --- | --- |
-| [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) | Autoritativer Projektkontext, Problem Statement und Terminologie |
-| [`AI_USAGE_LOG.md`](AI_USAGE_LOG.md) | Transparente Dokumentation des KI-Einsatzes (IU-Pflicht) |
-| [`docs/01_problem_brief.md`](docs/01_problem_brief.md) | Problemstellung & Nutzungskontext (Phase I) |
-| [`docs/02_umfragebogen.md`](docs/02_umfragebogen.md) | Fragenkatalog & Befragungskonzept (Phase II) |
-| [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse (Platzhalter bis Datenerhebung) |
-| [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Wettbewerbs- und Marktanalyse (Phase III) |
-| [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) |
+Die Deliverable-Nummern (D1–D4) folgen dem Modul; die Dateinummern (01–05) folgen
+der Sortierung im Ordner `docs/` und sind damit nicht deckungsgleich. Der
+Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**.
+
+| Deliverable / Datei | Inhalt | Status |
+| --- | --- | --- |
+| [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) | Autoritativer Projektkontext, Problem Statement, Terminologie | Fortlaufend gepflegt |
+| [`AI_USAGE_LOG.md`](AI_USAGE_LOG.md) | Transparente Dokumentation des KI-Einsatzes (IU-Pflicht) | Fortlaufend gepflegt |
+| [`HANDOVER.md`](HANDOVER.md) | Übergabe-/Kontextdokument für weiterführende Agenten | Fortlaufend gepflegt |
+| [`NOTEBOOKLM_CONTEXT.md`](NOTEBOOKLM_CONTEXT.md) | Konsolidierter Projektkontext als Einzeldatei für NotebookLM | Aktuell (Stand Phase III) |
+| **D1** – [`docs/01_problem_brief.md`](docs/01_problem_brief.md) | Problemstellung & Nutzungskontext (Phase I) | Fertig |
+| D2-Instrument – [`docs/02_umfragebogen.md`](docs/02_umfragebogen.md) | Fragenkatalog & Befragungskonzept (Teil von D2) | Umfrage live |
+| **D2** – [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse (Customer Evidence) | Läuft (Auswertung ausstehend) |
+| **D3** – [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Business Model Landscape / Wettbewerbsanalyse (Phase III) | Fertig |
+| **D4** – [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) | Entwurf (Hypothesen) |
+| [`docs/forms_anleitung.md`](docs/forms_anleitung.md) | Anleitung: Umfrage manuell in Microsoft Forms anlegen | Aktuell |
+| [`data/survey_responses.csv`](data/survey_responses.csv) | Anonymisierte Rohdaten-Vorlage der Befragung | Leere Vorlage |
+| [`report/projektbericht.md`](report/projektbericht.md) | Entwurf finaler Projektbericht (7–10 S.) | Gliederung/Entwurf |
+| [`website/`](website/) | Statische Projekt-Doku-Website (HTML/CSS/JS) | Aktuell |
 
 ## Aktueller Status
 
-- **Phase:** Phase I (Problemdefinition) abgeschlossen; Repository-Grundgerüst
-  aufgesetzt.
-- **Nächste Schritte:** Durchführung der Online-Umfrage, Erhebung der
-  Primärdaten (`data/survey_responses.csv`) und Auswertung in
-  `docs/03_customer_evidence.md`.
-- **Hinweis:** Die Dateien `docs/03_customer_evidence.md`,
-  `docs/04_market_landscape.md` und `docs/05_bmc_v1.md` enthalten vor der
-  Datenerhebung noch Platzhalter bzw. als Hypothese gekennzeichnete Annahmen.
+- **Phase I (Problemdefinition) abgeschlossen** – D1 Problem Brief fertig.
+- **Phase III (Marktanalyse) abgeschlossen** – D3 Business Model Landscape fertig
+  (mit recherchierten Wettbewerberdaten; Website live).
+- **Phase II (Empirie) läuft** – die Online-Umfrage ist live und sammelt
+  Antworten; die D2-Auswertung in `docs/03_customer_evidence.md` steht noch aus
+  (Datei bleibt bis zur Erhebung ein Platzhaltergerüst).
+- **D4 Business Model Canvas v1.0** liegt als **hypothesengetriebener Entwurf**
+  vor und ist nach der Empirie zu validieren.
+
+**Noch ausstehende Schritte (geplant, noch nicht erstellt):**
+
+1. D2 Customer Evidence auswerten (Umfragedaten erfassen und analysieren).
+2. Decision Log 1 (Reality Check I) auf Basis der Evidenz.
+3. Value Proposition (Phase IV), inkl. der geforderten zwei alternativen Value
+   Propositions.
+4. Finalisierung von D4 (Business Model Canvas) nach der Empirie.
+5. Critical Assumptions („Kill Your Business Model“).
+6. D5 Experiment Card (Phase VI).
+7. Decision Log 2 + Business Model v2.0.
+8. Business Model Stress Test.
+9. Finaler Projektbericht (7–10 Seiten, APA) und PDF-Export für myCampus.
 
 ## Hinweise zu Daten und Datenschutz
 
