@@ -162,9 +162,9 @@ _Zweck: qualitativer O-Ton zur Anreicherung der quantitativen Ergebnisse._
 | Frage | CSV-Spalte | Fragetyp | Pflicht | Zweck / Hypothese |
 | --- | --- | --- | --- | --- |
 | F1 – schulpflichtiges Kind (Screening) | `q1_schulkind` | Auswahl (Ja/Nein) | ja | Screening der Zielgruppe |
-| F2 – Informationskanäle | `q2_kanaele` | Auswahl, Mehrfachauswahl | ja | H2 (dezentrale Kanäle) |
+| F2 – Informationskanäle | `q2_kanaele` | Auswahl, Mehrfachauswahl | ja | H2 (dezentrale Kanäle); H3 (keine zentrale Lösung im Einsatz) |
 | F3 – Stress Organisation | `q3_stress_1_5` | Bewertung 1–5 | ja | H1/H4 (Problem & Belastung) |
-| F4 – heutiges Vorgehen | `q4_heutige_loesung` | Auswahl, Mehrfachauswahl | ja | bestehende Lösung / Defizit |
+| F4 – heutiges Vorgehen | `q4_heutige_loesung` | Auswahl, Mehrfachauswahl | ja | bestehende Lösung / Defizit; H3 (keine zentrale Lösung im Einsatz) |
 | F5 – App wäre hilfreich | `q5_app_hilfreich_1_5` | Bewertung 1–5 | ja | H5a (Nutzungsbereitschaft) |
 | F6 – schon einmal bezahlt | `q6_schon_bezahlt` | Auswahl (Ja/Nein/Weiß nicht) | ja | H5b (Zahlungsbereitschaft, verhaltensnah) |
 | F7 – ideale Lösung (O-Ton) | `q7_ideale_loesung_offen` | Text (lange Antwort) | nein | qualitativer O-Ton |

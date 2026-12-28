@@ -70,7 +70,7 @@ koordinieren sind.
 
 - **H1:** Eltern verlieren während der Prüfungsphasen regelmäßig den Überblick über Klausurtermine ihrer Kinder.
 - **H2:** Die dezentrale Verteilung der Informationen über mehrere Kanäle ist eine Hauptursache des Problems.
-- **H3:** Bestehende Schul- und Familien-Apps decken den elternspezifischen Klausur-Überblick nur unzureichend ab.
+- **H3:** Eltern nutzen für den Klausur-Überblick überwiegend **keine spezialisierte, zentrale Lösung**, sondern verteilte oder manuelle Behelfe (z. B. Schul-Apps mit eingeschränkter Elternsicht, Nachfragen bei den Kindern, Eltern-Chatgruppen, Zettel) – erhoben über Frage 2 (Informationskanäle) und Frage 4 (heutiges Vorgehen). _Die Qualitätsbewertung bestehender Apps erfolgt nicht über die Elternumfrage, sondern in der Marktanalyse (`04_market_landscape.md`)._
 - **H4:** Das Problem verursacht spürbaren organisatorischen Stress und Mehraufwand im Familienalltag.
 - **H5 (Nutzungs- und Zahlungsbereitschaft):** Es besteht Bereitschaft, eine zentrale, elternorientierte Lösung zu nutzen und ggf. dafür zu zahlen.
   - **H5a (Nutzungsbereitschaft):** Eltern würden eine zentrale Lösung nutzen – erhoben über Frage 5 (App wäre hilfreich).
