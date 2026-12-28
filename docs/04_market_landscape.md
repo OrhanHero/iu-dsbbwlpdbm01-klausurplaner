@@ -1,97 +1,355 @@
-# Deliverable 4 – Markt- & Wettbewerbslandschaft (Phase III)
+# Deliverable 3 – Business Model Landscape (Phase III)
 
-> Wettbewerbsanalyse entlang der drei Kategorien aus dem Projektkontext. Analyse
-> pro Kategorie entlang der Phase-III-Kriterien. **Aussagen, die über den
-> gelieferten Projektkontext hinausgehen, sind als _Annahme (Hypothese, noch
-> nicht validiert)_ gekennzeichnet.** Es werden keine Fakten erfunden.
+> Analyse der relevanten Wettbewerber, Substitute und alternativen Lösungen als
+> **Geschäftsmodelle** (nicht nur als Produkte), entlang eines einheitlichen
+> Analyserasters. Ziel ist die Beantwortung der Leitfrage: **"Welche relevante
+> Opportunity bleibt trotz der bereits vorhandenen Lösungen bestehen?"**
 
-## Analyseraster (Phase-III-Kriterien)
+## 1. Einleitung
 
-Jede Kategorie wird betrachtet nach:
+### Zweck (Deliverable 3)
 
-1. **Zielgruppen & Value Proposition**
-2. **Kanäle & Kundenbeziehungen**
-3. **Erlös- & Kostenlogik**
-4. **Partner & Ressourcen**
-5. **Digitale Skalierung / Daten / Netzwerkeffekte**
+Dieses Deliverable ordnet den geplanten **Digitalen Klausurplaner für Eltern** in
+die bestehende Marktlandschaft ein. Betrachtet werden mindestens drei relevante
+Analyseobjekte (hier in drei Kategorien gebündelt), die jeweils als
+**Geschäftsmodell** untersucht werden: Wer ist Kunde, wie entsteht Wert, wie wird
+dieser monetarisiert, worauf stützt sich das Modell und wie skaliert es digital.
+Aus dem Vergleich wird die verbleibende Marktlücke (Opportunity) abgeleitet.
 
----
+### Analyseraster (die fünf Phase-III-Kriterien)
 
-## Kategorie A – Direkte B2B Schul-Apps
+Jedes Analyseobjekt wird nach denselben fünf Kriterien betrachtet:
 
-**Beispiele:** WebUntis, SchoolFox, Sdui, Schulmanager Online.
+1. **Zielgruppen & Value Proposition** – Wer ist zahlender Kunde, wer ist Nutzer,
+   welches Nutzenversprechen steht im Zentrum?
+2. **Kanäle & Kundenbeziehungen** – Über welche Kanäle wird vertrieben, wie wird
+   die Beziehung zum Kunden gestaltet?
+3. **Erlös- & Kostenlogik** – Wie wird Geld verdient (Revenue), welche
+   Kostentreiber bestehen?
+4. **Partner & Ressourcen** – Auf welche Schlüsselpartner und -ressourcen stützt
+   sich das Modell?
+5. **Digitale Skalierung / Daten / Plattform- oder Netzwerkeffekte** – Wie
+   skaliert das Modell digital, welche Rolle spielen Daten und Netzwerkeffekte?
 
-**Bekanntes Defizit (aus Projektkontext):** Schulzentriert; Eltern-Ansichten oft
-passiv/eingeschränkt; Klausur-Module lizenzabhängig von Schulen oft gar nicht
-freigeschaltet.
+### Methodik: Quellen und Annahmen-Kennzeichnung
 
-1. **Zielgruppen & Value Proposition:** Primär Schulen/Lehrkräfte als Kunden;
-   Eltern sind Endnutzer, aber nicht der zahlende Kunde. _Annahme (Hypothese,
-   noch nicht validiert): Die Value Proposition ist auf Schulverwaltung
-   ausgerichtet, nicht auf elternseitige Klausur-Planung._
-2. **Kanäle & Kundenbeziehungen:** Vertrieb über Schulen/Schulträger (B2B);
-   Elternzugang nur, wenn die Schule das Modul lizenziert/freischaltet.
-3. **Erlös- & Kostenlogik:** _Annahme (Hypothese, noch nicht validiert):
-   Lizenz-/Abo-Modelle gegenüber Schulen bzw. Schulträgern._
-4. **Partner & Ressourcen:** Schulträger, Kultusbehörden, IT-Dienstleister der
-   Schulen. _Annahme (Hypothese, noch nicht validiert)._
-5. **Digitale Skalierung / Daten / Netzwerkeffekte:** Skalierung über
-   Schulverträge; Daten liegen im Schulkontext. _Annahme (Hypothese, noch nicht
-   validiert): Begrenzte Netzwerkeffekte auf Elternseite._
-
----
-
-## Kategorie B – Indirekte B2C Familien-Apps
-
-**Beispiele:** TimeTree, Google Familienkalender, Apple Familienkalender.
-
-**Bekanntes Defizit (aus Projektkontext):** Generisch; hoher manueller
-Übertragungsaufwand; keine schul- oder lernspezifischen Funktionen.
-
-1. **Zielgruppen & Value Proposition:** Breite B2C-Zielgruppe (Familien,
-   Haushalte); generische Terminkoordination ohne Schulbezug.
-2. **Kanäle & Kundenbeziehungen:** App-Stores, Plattform-Ökosysteme (z. B.
-   Google/Apple-Konten). _Annahme (Hypothese, noch nicht validiert)._
-3. **Erlös- & Kostenlogik:** _Annahme (Hypothese, noch nicht validiert):
-   Freemium/Abo bzw. Teil des Plattform-Ökosystems._
-4. **Partner & Ressourcen:** Plattform-Anbieter, App-Stores. _Annahme
-   (Hypothese, noch nicht validiert)._
-5. **Digitale Skalierung / Daten / Netzwerkeffekte:** Hohe Skalierbarkeit und
-   Netzwerkeffekte durch geteilte Kalender; jedoch **ohne** schul-/lernspezifische
-   Daten.
+Die Analyse stützt sich auf öffentlich zugängliche Anbieter-Websites, die im
+Projektverlauf abgerufen wurden. Solche belegten Angaben sind mit dem Hinweis
+_"Quelle: Anbieter-Website, abgerufen im Projektverlauf"_ gekennzeichnet. Alle
+Aussagen, die über belegte Fakten hinausgehen (insbesondere konkrete Preis- und
+Lizenzmodelle, soweit nicht öffentlich belegt), sind ausdrücklich als
+**_Annahme (Hypothese, noch nicht validiert)_** markiert. Es werden **keine**
+Nutzerzahlen, Preise oder Marktanteile erfunden. Umfrageergebnisse liegen noch
+nicht vor und fließen hier nicht ein.
 
 ---
 
-## Kategorie C – Substitute (analog & informell)
+## 2. Kategorie A – Direkte B2B-Schul-Apps
 
-**Beispiele:** analoge Wandkalender, Hausaufgabenhefte, WhatsApp-Elterngruppen,
+**Analyseobjekte:** WebUntis, SchoolFox, Sdui, Schulmanager Online.
+
+Gemeinsames Muster: Die Schule (bzw. der Schulträger, die Kommune oder das
+Ministerium) ist der **zahlende Kunde**; Eltern sind Endnutzer, aber nicht der
+Vertragspartner. Das Nutzenversprechen zielt auf **Schulverwaltung und
+Schulkommunikation**, nicht auf eine elternzentrierte, schul- und
+app-übergreifende Klausurbündelung.
+
+### 2.1 Zielgruppen & Value Proposition
+
+- **Schulmanager Online** (schulmanager-online.de): Modulare Plattform für
+  Schulen mit nach eigenen Angaben über **4.000 Schulen** und **33 Modulen**, aus
+  denen jede Schule ein individuelles Paket zusammenstellt; alle Module sind
+  kostenlos testbar. Relevante Module sind u. a. "Klassenarbeiten – Alle
+  Klassenarbeiten auf einen Blick", "Kalender" als zentraler Ort für alle
+  schulischen Termine, Stundenplan/Vertretungsplanung, ein "Nachrichten"-Messenger
+  für Lehrkräfte, Schüler und Eltern, Krankmeldung/Beurlaubung durch Eltern sowie
+  "Zahlungen". _Quelle: Anbieter-Website, abgerufen im Projektverlauf._
+- **Sdui** (sdui.de): ursprünglich Schul-/Kita-App, heute Teil von "Seven
+  Education", positioniert als **vernetzte Bildungsplattform** für Verwaltung,
+  Organisation und Kommunikation. Das Angebot ist in drei Suites gegliedert
+  (Schulverwaltung; Kommunikation inkl. Chat, Videotelefonie, digitalem
+  Klassenbuch und Cloud; Lernmanagement inkl. Notenbuch und Unterrichtsplaner);
+  es verbindet Lehrkräfte, Eltern und Schüler und ist DSGVO-konform. _Quelle:
+  Anbieter-Website, abgerufen im Projektverlauf._
+- **SchoolFox** (foxeducation.com/schoolfox, Marke "fox education"):
+  **Schulkommunikations-App**, die Schulchats, digitale Mitteilungen mit
+  Lesebestätigung, ein digitales Klassenbuch, Sprechtags- und
+  Abwesenheitsorganisation, Videokonferenzen sowie DSGVO-konformen Cloud-Speicher
+  bündelt; integrierte Übersetzung in über 46 Sprachen, App in 26 Systemsprachen.
+  Schwesterprodukt KidsFox adressiert Kitas. _Quelle: Anbieter-Website, abgerufen
+  im Projektverlauf._
+- **WebUntis / Untis**: schulzentrierte Stundenplan- und Klassenbuch-Software mit
+  Eltern-Ansichten, die oft passiv oder eingeschränkt sind; Klausur-Module sind
+  lizenzabhängig häufig nicht freigeschaltet. _Hinweis: Die Anbieter-Website war
+  während der Recherche nicht erreichbar. Alle darüber hinausgehenden Aussagen
+  (konkretes Preis-/Lizenzmodell) sind daher als **Annahme (Hypothese, noch nicht
+  validiert – Quelle nicht verifiziert)** zu verstehen._
+
+Die Value Proposition dieser Kategorie ist durchweg **schul- bzw.
+institutionszentriert**: Verwaltung, Kommunikation und Organisation auf
+Schulebene. Eine kindübergreifende, schul- und app-übergreifende Elternsicht ist
+nicht das zentrale Nutzenversprechen.
+
+### 2.2 Kanäle & Kundenbeziehungen
+
+- Vertrieb erfolgt **B2B** über Schulen, Schulträger, Kommunen und Ministerien.
+  Belegte Beispiele: Das Bildungsministerium des Saarlandes stellt einen
+  OSS-Messenger auf Sdui-Basis für Grund- und Förderschulen bereit; die Stadt
+  Solingen empfiehlt Sdui als Standard. _Quelle: Anbieter-Website, abgerufen im
+  Projektverlauf._
+- **Schulmanager Online** beschreibt ein B2B-Onboarding über die Schulleitung
+  (Vorstellungstermin per Bildschirmübertragung, gemeinsamer Datenimport, Support)
+  inkl. Import aus bestehender Schulverwaltungssoftware. _Quelle: Anbieter-Website,
+  abgerufen im Projektverlauf._
+- **SchoolFox** vertreibt B2B über Schulen und Städte und bietet eine kostenlose
+  Produktdemo bzw. ein Beratungsgespräch an. _Quelle: Anbieter-Website, abgerufen
+  im Projektverlauf._
+- Elternzugang entsteht nur, wenn die Schule das jeweilige Modul lizenziert und
+  freischaltet. Die Kundenbeziehung ist damit **institutionell vermittelt**: Der
+  Anbieter pflegt die Beziehung zur Schule, nicht primär zum einzelnen Elternteil.
+
+### 2.3 Erlös- & Kostenlogik
+
+- Belegt ist, dass **Schulmanager Online** modular aufgebaut und je Modul
+  kostenlos testbar ist. _Quelle: Anbieter-Website, abgerufen im Projektverlauf._
+- Konkrete Preis- und Lizenzhöhen sind nicht öffentlich belegt. _Annahme
+  (Hypothese, noch nicht validiert): B2B-Lizenz- bzw. SaaS-Abo-Modelle gegenüber
+  Schulen, Schulträgern oder Ministerien; Kostentreiber sind Entwicklung, Betrieb,
+  Support und Datenschutz-Compliance._
+- Kostentreiber auf Anbieterseite sind typischerweise Plattformbetrieb, Support
+  und Datenschutz-Compliance (DSGVO). _Annahme (Hypothese, noch nicht validiert)._
+
+### 2.4 Partner & Ressourcen
+
+- **Schlüsselpartner:** Schulträger, Kommunen und Kultus-/Bildungsministerien
+  (belegt für Sdui über die Beispiele Saarland und Solingen). _Quelle:
+  Anbieter-Website, abgerufen im Projektverlauf._
+- **Schlüsselressourcen:** die Plattform selbst, DSGVO-konforme
+  Dateninfrastruktur sowie die Integrationsfähigkeit zu bestehender
+  Schulverwaltungssoftware (bei Schulmanager Online belegt). _Quelle:
+  Anbieter-Website, abgerufen im Projektverlauf._
+
+### 2.5 Digitale Skalierung / Daten / Plattform- oder Netzwerkeffekte
+
+- Skalierung erfolgt über **Schulverträge**: Mit jeder Schule kommen deren
+  Lehrkräfte, Schüler und Eltern als Nutzer hinzu. Innerhalb einer Schule besteht
+  ein **Lock-in**-Effekt, sobald Kommunikation und Verwaltung über eine Plattform
+  laufen.
+- Die Daten liegen im **Schulkontext** und sind je Schule/Lizenz getrennt. Eine
+  kindübergreifende Bündelung über **mehrere Schulen oder Apps hinweg** findet
+  nicht statt. _Annahme (Hypothese, noch nicht validiert): Die Netzwerkeffekte auf
+  reiner Elternseite sind dadurch begrenzt._
+
+> **Für die Opportunity-Argumentation wichtig:** Bei Schulmanager Online existiert
+> bereits ein Klausur-/Klassenarbeiten-Modul auf Schulseite. Die Opportunity liegt
+> also **nicht** in der Frage, ob Klausurdaten überhaupt digital existieren,
+> sondern in der **elternzentrierten, schul- und app-übergreifenden Bündelung über
+> mehrere Kinder und Schulen hinweg**. Die genannten Module sind pro Schule bzw.
+> Lizenz organisiert und bieten keinen kindübergreifenden Elternfokus.
+
+---
+
+## 3. Kategorie B – Indirekte B2C-Familien-Apps
+
+**Analyseobjekte:** TimeTree, Google Familienkalender, Apple Familienkalender.
+
+Gemeinsames Muster: Der **Endnutzer (die Familie)** ist unmittelbar Kunde; das
+Nutzenversprechen ist **generische Terminkoordination** ohne Schul- oder
+Lernbezug.
+
+### 3.1 Zielgruppen & Value Proposition
+
+- **TimeTree** (timetreeapp.com): geteilter Kalender für Familien und Gruppen;
+  Value Proposition ist die gemeinsame Termin- und Aufgabenkoordination. _Quelle:
+  Anbieter-Website, abgerufen im Projektverlauf._
+- **Google/Apple Familienkalender**: Teil der jeweiligen Plattform-Ökosysteme
+  (Google Kalender bzw. Apple Kalender mit Familienfreigabe); Value Proposition
+  ist die nahtlose, geräteübergreifende Termin- und Freigabeverwaltung innerhalb
+  des Ökosystems.
+- Keines dieser Angebote bietet schul- oder lernspezifische Funktionen; Eltern
+  müssen Klausurtermine **manuell übertragen**.
+
+### 3.2 Kanäle & Kundenbeziehungen
+
+- Vertrieb über **App-Stores** und die jeweiligen **Plattform-Ökosysteme**
+  (Google-/Apple-Konten).
+- Die Kundenbeziehung ist **Self-Service** und direkt zum Endnutzer; bei
+  Google/Apple ist sie an die Gerätebindung und das Konto geknüpft.
+
+### 3.3 Erlös- & Kostenlogik
+
+- **TimeTree** nutzt ein **Freemium-Modell**: Die kostenlose Version ist
+  werbefinanziert; **TimeTree Premium** kostet **4,49 USD/Monat** bzw.
+  **44,99 USD/Jahr** (erster Monat gratis) und bietet werbefreie Nutzung,
+  Dateianhänge, Event-Priorisierung, vertikale Ansicht und dedizierten Support;
+  die Preise sind regionsabhängig. _Quelle: Anbieter-Website, abgerufen im
+  Projektverlauf._
+- **Google/Apple Familienkalender** sind für Endnutzer kostenlos; die
+  Monetarisierung erfolgt **indirekt** über das Plattform-Ökosystem und die
+  Gerätebindung (Hidden Revenue). _Diese Einordnung ist branchenüblich bekannt;
+  wo die konkrete Mechanik unklar ist, gilt sie als Annahme (Hypothese, noch nicht
+  validiert)._
+
+### 3.4 Partner & Ressourcen
+
+- **Schlüsselpartner:** Plattform-Anbieter und App-Stores.
+- **Schlüsselressourcen:** die Kalender-/Cloud-Infrastruktur und – bei TimeTree –
+  das Werbe- bzw. Abo-System. _Teilweise Annahme (Hypothese, noch nicht
+  validiert)._
+
+### 3.5 Digitale Skalierung / Daten / Plattform- oder Netzwerkeffekte
+
+- Hohe Skalierbarkeit durch rein digitale Distribution; **Netzwerkeffekte**
+  entstehen über geteilte Kalender (je mehr Familienmitglieder teilnehmen, desto
+  nützlicher). Bei Google/Apple verstärkt das Ökosystem den Lock-in.
+- Es fehlen jedoch **schul- und lernspezifische Daten**; die Apps "wissen" nichts
+  über Klausuren, Lernumfänge oder Überschneidungen.
+
+---
+
+## 4. Kategorie C – Substitute (analog & informell)
+
+**Analyseobjekte:** analoge Wandkalender, Hausaufgabenhefte, WhatsApp-Elterngruppen,
 Kühlschranknotizen.
 
-1. **Zielgruppen & Value Proposition:** Einzelne Familien/Haushalte; niedrige
-   Einstiegshürde, vertraute Routinen; keine spezialisierte Value Proposition.
-2. **Kanäle & Kundenbeziehungen:** Kein Produktkanal im engeren Sinn; informelle
-   Weitergabe (Papier, Messenger).
-3. **Erlös- & Kostenlogik:** In der Regel kostenlos bzw. minimaler Sachaufwand.
-4. **Partner & Ressourcen:** Keine; abhängig von individueller Disziplin.
-   _Annahme (Hypothese, noch nicht validiert)._
-5. **Digitale Skalierung / Daten / Netzwerkeffekte:** Kaum digitale Skalierung;
-   keine strukturierten Daten; fehleranfällig und kurzfristig.
+Gemeinsames Muster: **kein eigentliches Geschäftsmodell**, sondern etablierte
+Verhaltensweisen und Werkzeuge, die dieselbe "Aufgabe" (den Überblick behalten)
+behelfsmäßig erfüllen.
+
+### 4.1 Zielgruppen & Value Proposition
+
+- Einzelne Familien und Haushalte; niedrige Einstiegshürde, vertraute Routinen.
+  Es gibt keine spezialisierte Value Proposition, sondern allgemeine
+  Notiz-/Kommunikationsfunktionen.
+
+### 4.2 Kanäle & Kundenbeziehungen
+
+- Kein Produktkanal im engeren Sinn; informelle Weitergabe über Papier, Pinnwand,
+  Kühlschrank oder Messenger (WhatsApp-Elterngruppen).
+
+### 4.3 Erlös- & Kostenlogik
+
+- In der Regel kostenlos bzw. minimaler Sachaufwand (Papier, Stift). WhatsApp ist
+  für Endnutzer kostenlos; die Monetarisierung liegt beim Plattformbetreiber und
+  ist für diesen Anwendungsfall nicht relevant.
+
+### 4.4 Partner & Ressourcen
+
+- Keine spezifischen Partner; das Funktionieren hängt von **individueller
+  Disziplin** und der Zuverlässigkeit der informellen Weitergabe ab. _Annahme
+  (Hypothese, noch nicht validiert)._
+
+### 4.5 Digitale Skalierung / Daten / Plattform- oder Netzwerkeffekte
+
+- Kaum digitale Skalierung; keine strukturierten Daten; fehleranfällig und
+  kurzfristig. WhatsApp-Gruppen erzeugen zwar Kommunikations-Netzwerkeffekte,
+  bündeln Termine aber **nicht strukturiert**, sodass Informationen leicht
+  untergehen.
 
 ---
 
-## Opportunity / Marktlücke
+## 5. Digitale Business-Model-Typen & Marktlogik
 
-Aus der Analyse ergibt sich die folgende **Opportunity** (als Arbeitsthese zu
-verstehen und über die Empirie zu validieren):
+Die untersuchten Angebote lassen sich den aus dem Kurs bekannten
+Geschäftsmodell-Mustern (St. Galler Business Model Navigator, BMC-/DVC-Logik)
+zuordnen. Die folgende Übersicht ordnet jedes Analyseobjekt dem dominierenden
+Muster und seinem Monetarisierungsort ("Capture") zu.
 
-- Direkte B2B-Apps sind **schulzentriert** und für Eltern oft nicht nutzbar
-  (Lizenz-/Freischaltungsabhängigkeit).
-- Indirekte B2C-Apps sind **generisch** und erfordern **manuellen
-  Übertragungsaufwand** ohne Schul-/Lernbezug.
-- Substitute sind **fehleranfällig** und nicht skalierbar.
+| Analyseobjekt | Dominierendes Geschäftsmodell-Muster | Marktlogik / Monetarisierung (Capture) |
+| --- | --- | --- |
+| WebUntis / Untis | B2B-Lizenz / SaaS-Abo, Lock-in | Lizenz-/Abo-Erlöse von Schulen (konkret: _Annahme, noch nicht validiert_) |
+| SchoolFox | B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay) | Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement (Bargeld/Überweisung wird Schüler:innen zugeordnet) |
+| Sdui | B2B-SaaS-Plattform, Lock-in | Lizenz-/Vertragsmodelle mit Schulen, Kommunen, Ministerien |
+| Schulmanager Online | B2B-SaaS, modular (Baukasten), Lock-in | Lizenz je Schule; modular zubuchbar, kostenlos testbar |
+| TimeTree | Freemium + werbefinanziert | Werbung (Gratis-Version) + Premium-Abo (4,49 USD/Monat bzw. 44,99 USD/Jahr) |
+| Google/Apple Familienkalender | Plattform / Ökosystem, Hidden Revenue, Lock-in | Indirekt über Gerätebindung und Ökosystem (für Endnutzer kostenlos) |
+| Substitute (analog/informell) | Kein Geschäftsmodell | Keine Monetarisierung |
 
-> **Opportunity-Hypothese (noch nicht validiert):** Es besteht eine Lücke für
-> eine **elternorientierte, zentrale Klausur-/Lernübersicht**, die Termine
-> mehrerer Kinder und Kanäle bündelt, Überschneidungen erkennt und proaktiv an
+**Einordnung der Kursmuster:**
+
+- **Subscription (Abo):** wiederkehrende Erlöse für laufende Nutzung – prägend für
+  die B2B-SaaS-Anbieter (Kategorie A) und für TimeTree Premium.
+- **Freemium:** kostenlose Basisversion, zahlende Premium-Nutzer – belegt bei
+  TimeTree.
+- **Werbefinanzierung / Hidden Revenue:** der Nutzer zahlt nicht direkt, der Wert
+  wird über Werbung oder das Ökosystem abgeschöpft – TimeTree (Gratis-Version)
+  sowie Google/Apple-Familienkalender.
+- **Razor & Blade:** günstiger/kostenloser Einstieg, Erlös über Folgeprodukte –
+  bei den untersuchten Objekten **nicht** prägend (keine belegte Ausprägung).
+- **Long Tail:** Erlös aus einer breiten Vielzahl von Nischen statt weniger
+  Bestseller – im modularen Baukasten von Schulmanager Online **teilweise**
+  erkennbar (33 Module decken viele Nischenbedarfe ab). _Annahme (Hypothese, noch
+  nicht validiert) hinsichtlich der Erlösverteilung._
+- **Lock-in:** Wechselkosten binden Kunden – ausgeprägt in Kategorie A (Schule und
+  Eltern an die Schulplattform gebunden) und in den Plattform-Ökosystemen
+  (Google/Apple).
+- **Hidden Revenue:** Monetarisierung abseits der eigentlichen Nutzer –
+  Google/Apple-Familienkalender (Ökosystem/Gerätebindung), TimeTree-Werbung.
+
+**DVC-Logik (Design – Value – Capture):** Das DVC-Framework trennt drei Fragen –
+wie ein Angebot gestaltet ist (**Design**), welchen Wert es für wen schafft
+(**Value**) und wie der Anbieter einen Teil dieses Werts abschöpft (**Capture**).
+Für die untersuchten Modelle gilt:
+
+- **Kategorie A** erzielt **Capture** auf der **Schulseite** (Lizenz/Abo), obwohl
+  ein großer Teil des Werts bei Eltern und Schülern als Endnutzern anfällt. Wert
+  und Monetarisierung fallen also auseinander (die Zahlenden sind nicht die
+  primären Alltags-Nutzer der Klausuransicht).
+- **Kategorie B** erzielt **Capture** entweder direkt beim Endnutzer (TimeTree
+  Premium) oder indirekt über Werbung und Ökosystem (Google/Apple, TimeTree
+  Gratis).
+- **Kategorie C** erzielt gar kein **Capture** (kein Geschäftsmodell).
+
+Für den geplanten Klausurplaner folgt daraus die zentrale Design-Entscheidung, den
+**Value** elternzentriert zu bündeln und das **Capture** (Hypothese: Freemium mit
+Abo, siehe `05_bmc_v1.md`) dort anzusetzen, wo bisher kein Anbieter zahlungsnah am
+Elternbedarf monetarisiert.
+
+---
+
+## 6. Value Proposition im Vergleich
+
+| Angebot | Zentrale Value Proposition | Elternzentriert? | Schul-/Lernbezug? | Kindübergreifend / app-übergreifend? |
+| --- | --- | --- | --- | --- |
+| Kategorie A (B2B-Schul-Apps) | Schulverwaltung & -kommunikation | Nein (Schule ist Kunde) | Ja | Nein (pro Schule/Lizenz) |
+| Kategorie B (B2C-Familien-Apps) | Generische Terminkoordination | Ja | Nein | Nein (manuelle Pflege) |
+| Kategorie C (Substitute) | Behelfsmäßiger Überblick | Ja | Teilweise | Nein (unstrukturiert) |
+| **Geplante Lösung (Klausurplaner)** | **Elternzentrierte, zentrale Klausur-/Lernübersicht über mehrere Kinder, Schulen und Kanäle** | **Ja** | **Ja** | **Ja (Bündelung als Kernnutzen)** |
+
+Kein bestehendes Angebot verbindet alle vier Merkmale gleichzeitig:
+**elternzentriert**, **schul-/lernspezifisch**, **kindübergreifend** und **schul-
+bzw. app-übergreifend bündelnd**. Kategorie A hat den Schul-/Lernbezug, aber keine
+elternzentrierte, app-übergreifende Sicht; Kategorie B ist elternnah, aber
+generisch; Kategorie C ist weder strukturiert noch skalierbar.
+
+---
+
+## 7. Opportunity – Antwort auf die Leitfrage
+
+> **Leitfrage:** "Welche relevante Opportunity bleibt trotz der bereits
+> vorhandenen Lösungen bestehen?"
+
+**Antwort:** Die relevante Opportunity liegt in einer **elternzentrierten,
+schul- und app-übergreifenden Bündelung der Klausur- und Lerntermine über mehrere
+Kinder hinweg** – inklusive Erkennung von Überschneidungen und proaktiver
+Erinnerung an Vorbereitungszeiten.
+
+Begründung aus der Geschäftsmodell-Analyse:
+
+- **Direkte B2B-Schul-Apps** (Kategorie A) sind schulzentriert. Dass bei
+  Schulmanager Online bereits ein Klausur-/Klassenarbeiten-Modul existiert, zeigt:
+  Die Lücke liegt **nicht** darin, ob Klausurdaten digital vorliegen, sondern dass
+  diese Module **pro Schule/Lizenz** organisiert sind und **keinen
+  kindübergreifenden, app-übergreifenden Elternfokus** bieten. Nutzen (bei Eltern)
+  und Monetarisierung (bei der Schule) fallen auseinander.
+- **Indirekte B2C-Familien-Apps** (Kategorie B) sind elternnah, aber **generisch**
+  und erfordern **manuellen Übertragungsaufwand** ohne Schul-/Lernbezug.
+- **Substitute** (Kategorie C) sind **fehleranfällig**, unstrukturiert und nicht
+  skalierbar.
+
+> **Opportunity-Hypothese (noch nicht validiert):** Es besteht eine Lücke für eine
+> **elternorientierte, zentrale Klausur-/Lernübersicht**, die Termine mehrerer
+> Kinder und mehrerer Kanäle bündelt, Überschneidungen erkennt und proaktiv an
 > Vorbereitungszeiten erinnert. Diese These wird in `03_customer_evidence.md`
-> anhand der Umfrageergebnisse geprüft.
+> anhand der Umfrageergebnisse geprüft und fließt in den Business Model Canvas
+> (`05_bmc_v1.md`) ein.
