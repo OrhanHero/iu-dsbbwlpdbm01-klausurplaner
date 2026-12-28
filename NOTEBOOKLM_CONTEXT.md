@@ -90,8 +90,11 @@ Stress, dezentrale Informationen in uneinheitlichen Formaten.
   über Klausurtermine ihrer Kinder.
 - **H2:** Die dezentrale Verteilung der Informationen über mehrere Kanäle ist eine
   Hauptursache des Problems.
-- **H3:** Bestehende Schul- und Familien-Apps decken den elternspezifischen
-  Klausur-Überblick nur unzureichend ab.
+- **H3:** Eltern nutzen für den Klausur-Überblick überwiegend keine
+  spezialisierte, zentrale Lösung, sondern verteilte oder manuelle Behelfe
+  (Schul-Apps mit eingeschränkter Elternsicht, Nachfragen, Chatgruppen, Zettel) –
+  erhoben über Frage 2 und Frage 4. Die Qualitätsbewertung bestehender Apps
+  erfolgt in der Marktanalyse, nicht über die Elternumfrage.
 - **H4:** Das Problem verursacht spürbaren organisatorischen Stress und Mehraufwand
   im Familienalltag.
 - **H5 (Nutzungs- und Zahlungsbereitschaft):** Es besteht Bereitschaft, eine
