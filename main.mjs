@@ -419,6 +419,8 @@ function projektDoku() {
     `<section class="panel"><div class="doc-content">
       <div class="doc-hint"><p>Die oben erreichbare App ist der funktionsfähige Prototyp; die folgenden Seiten dokumentieren das Geschäftsmodell-Projekt dahinter.</p></div>
     </div></section>` +
+    docPanel("Für die Betreuung", "",
+      `<div class="doc-hint"><p>Der vollständige Quellcode und die Projektdateien sind öffentlich auf GitHub einsehbar: <a href="https://github.com/OrhanHero/iu-dsbbwlpdbm01-klausurplaner" target="_blank" rel="noopener">github.com/OrhanHero/iu-dsbbwlpdbm01-klausurplaner</a>.</p></div>`) +
     docPanel("Steckbrief", "", `<table class="doc-table"><tbody>${steckbrief}</tbody></table>`) +
     docPanel("IU-Phasenlogik", "", `<ol class="doc-phases">${phasen}</ol>`) +
     docPanel("Deliverable-Status", "",
@@ -604,8 +606,10 @@ function projektLiteratur() {
   const quellen = [
     "DAK. (2025). Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag). Statista.",
     "Gassmann, O., Frankenberger, K. & Choudury, M. (2021). Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator (3., überarb. u. erw. Aufl.). Hanser.",
+    "Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell (S. 79–91). Springer Gabler.",
     "Osterwalder, A. & Pigneur, Y. (2011). Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer. Campus.",
     "Osterwalder, A., Pigneur, Y., Bernarda, G. & Smith, A. (2014). Value Proposition Design: How to Create Products and Services Customers Want. Wiley.",
+    "Schwarz-Musch, A. (2016). Customer Centered Innovation: Einbeziehung von Kunden in den Innovationsprozess. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell (S. 95–105). Springer Gabler.",
     "Statista Market Insights. (2026). App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030. Statista.",
     "Steiner, E. & Benesch, M. (2021). Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung (5., aktual. u. überarb. Aufl.). facultas.",
   ].map((item) => `<li>${text(item)}</li>`).join("");
