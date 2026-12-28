@@ -96,7 +96,11 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
   (Online-)Befragung eignet sich als kostengünstige, leicht praktikable Methode
   für größere Gruppen (Steiner & Benesch, 2021, S. 47–49). Die Erhebung folgt
   einem Ex-post-facto-Design als Querschnittstudie (Steiner & Benesch, 2021,
-  S. 44).
+  S. 44). Das Vorgehen der Geschäftsmodellentwicklung verläuft dabei schrittweise
+  und validiert die getroffenen Annahmen durch Markttest und Business Model
+  Canvas (Kandolf, 2016, S. 81–89). Die Befragung dient als Primärmarktforschung,
+  die Kunden in den Innovationsprozess einbezieht und die Identifikation ihrer
+  Probleme in den Mittelpunkt stellt (Schwarz-Musch, 2016, S. 99–100).
 - **3.2 Aufbau des Umfragebogens:** 5-Abschnitte-Struktur (Screening & Demografie;
   Ist-Zustand & Informationskanäle; Schmerzpunkte & Belastung mit Likert-Skalen 1–5;
   Ausweichlösungen & Defizite; Lösungsbedarf / Problem-Solution-Fit). Die
@@ -179,8 +183,10 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
 
 - DAK. (2025). *Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag)*. Statista. https://de.statista.com/statistik/daten/studie/1489507/umfrage/taegliche-mediennutzungsdauer-unter-schulkindern-in-deutschland-nach-klassen/
 - Gassmann, O., Frankenberger, K. & Choudury, M. (2021). *Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator* (3., überarb. u. erw. Aufl.). Hanser.
+- Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 79–91). Springer Gabler.
 - Osterwalder, A. & Pigneur, Y. (2011). *Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer*. Campus.
 - Osterwalder, A., Pigneur, Y., Bernarda, G. & Smith, A. (2014). *Value Proposition Design: How to Create Products and Services Customers Want*. Wiley.
+- Schwarz-Musch, A. (2016). Customer Centered Innovation: Einbeziehung von Kunden in den Innovationsprozess. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 95–105). Springer Gabler.
 - Statista Market Insights. (2026). *App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030*. Statista. https://de.statista.com/outlook/amo/app/bildung/deutschland/
 - Steiner, E. & Benesch, M. (2021). *Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung* (5., aktual. u. überarb. Aufl.). facultas.
 

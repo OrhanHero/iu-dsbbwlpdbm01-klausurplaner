@@ -72,6 +72,8 @@
 | Ries, E. | The Lean Startup | MVP, Build-Measure-Learn, Pivot (Phase VI) | „Lean Startup Ries" | offen |
 | Blank, S. | The Four Steps to the Epiphany / Customer Development | Customer Development, „Get out of the building" (Phase II) | „Customer Development Blank" | offen |
 | Maurya, A. | Running Lean | Problem-Solution-Fit (D1, Phase IV) | „Running Lean Maurya" | offen |
+| Kandolf, T. (2016) | Geschäftsmodellentwicklung für Start-up Unternehmen | schrittweises Vorgehen, Validierung über Markttest/BMC, Kundenprofiling (Methodik Phase II) | „Geschäftsmodellentwicklung Start-up Granig Hartlieb Lingenhel" | aufgenommen |
+| Schwarz-Musch, A. (2016) | Customer Centered Innovation | Kundenproblem-Fokus, Einbeziehung von Kunden über Primärmarktforschung (Methodik Phase II) | „Customer Centered Innovation Granig Hartlieb Lingenhel" | aufgenommen |
 
 ## Säule 4 – Empirische Methodik & Marktforschung (für D2/Umfrage)
 
@@ -174,3 +176,5 @@ Fremdquelle in das Literaturverzeichnis.
 - Steiner, E. & Benesch, M. (2021). *Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung* (5., aktual. u. überarb. Aufl.). facultas. (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
 - Statista Market Insights. (2026). *App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030*. Statista. https://de.statista.com/outlook/amo/app/bildung/deutschland/ (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
 - DAK. (2025). *Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag)*. Statista. https://de.statista.com/statistik/daten/studie/1489507/umfrage/taegliche-mediennutzungsdauer-unter-schulkindern-in-deutschland-nach-klassen/ (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
+- Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 79–91). Springer Gabler.
+- Schwarz-Musch, A. (2016). Customer Centered Innovation: Einbeziehung von Kunden in den Innovationsprozess. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 95–105). Springer Gabler.
