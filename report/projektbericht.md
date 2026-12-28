@@ -92,10 +92,18 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
 > Rohdatenvorlage [`data/survey_responses.csv`](../data/survey_responses.csv).
 
 - **3.1 Methodenwahl:** anonymer Online-Umfragebogen (genehmigte Sonderregelung:
-  Umfrage statt qualitativer Interviews).
+  Umfrage statt qualitativer Interviews). Die standardisierte schriftliche
+  (Online-)Befragung eignet sich als kostengünstige, leicht praktikable Methode
+  für größere Gruppen (Steiner & Benesch, 2021, S. 47–49). Die Erhebung folgt
+  einem Ex-post-facto-Design als Querschnittstudie (Steiner & Benesch, 2021,
+  S. 44).
 - **3.2 Aufbau des Umfragebogens:** 5-Abschnitte-Struktur (Screening & Demografie;
   Ist-Zustand & Informationskanäle; Schmerzpunkte & Belastung mit Likert-Skalen 1–5;
-  Ausweichlösungen & Defizite; Lösungsbedarf / Problem-Solution-Fit).
+  Ausweichlösungen & Defizite; Lösungsbedarf / Problem-Solution-Fit). Die
+  geschlossenen Antwortformate und Ratingskalen orientieren sich an den
+  Konstruktionsempfehlungen der Methodenliteratur (Steiner & Benesch, 2021,
+  S. 55–59); die Items sind so formuliert, dass Suggestiv- und Doppelfragen
+  vermieden werden (Steiner & Benesch, 2021, S. 56).
 - **3.3 Stichprobe und Durchführung:** Ziel 20–40 anonyme Antworten; `[…]`
 - **3.4 Datenschutz und Anonymisierung:** `[…]`
 
@@ -105,6 +113,8 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
 
 - **4.1 Sample-Beschreibung:** `[wird nach Datenerhebung ausgefüllt]`
 - **4.2 Ergebnisse je Umfrage-Abschnitt:** `[wird nach Datenerhebung ausgefüllt]`
+  Die Auswertung erfolgt deskriptiv anhand von Häufigkeiten, Mittelwert und
+  Median (Steiner & Benesch, 2021, S. 88–104).
 - **4.3 Zentrale Erkenntnisse (mind. 5):** `[wird nach Datenerhebung ausgefüllt]`
 - **4.4 Bestätigte / widerlegte Annahmen (H1–H5):** `[wird nach Datenerhebung ausgefüllt]`
 
@@ -119,15 +129,39 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
 - **5.3 Substitute:** analoge Wandkalender, Hausaufgabenhefte, WhatsApp-
   Elterngruppen, Kühlschranknotizen.
 - **5.4 Marktlücke und Positionierung:** `[…]` _(als Hypothese gekennzeichnet)_
+  Der Markt für Bildungs-Apps in Deutschland wächst von rund 269 Mio. € (2025)
+  auf prognostizierte rund 651 Mio. € (2030) (Statista Market Insights, 2026).
+  Schulkinder in Deutschland nutzen digitale Medien an Schultagen durchschnittlich
+  rund 3,9 Stunden täglich (DAK, 2025). Die Einordnung der Marktlogik stützt sich
+  auf den St. Galler Business Model Navigator mit seinen 55+ Mustern
+  (Gassmann et al., 2021, S. 25), insbesondere auf die Muster Freemium
+  (Gassmann et al., 2021, S. 189–193) und Subscription (Gassmann et al., 2021,
+  S. 336–339).
 
 ## 6. Business Model Canvas v1.0 (Phase V)
 
 > Verweist auf [`docs/05_bmc_v1.md`](../docs/05_bmc_v1.md).
 
-- **6.1 Value Proposition:** `[…]`
-- **6.2 Kundensegmente, Kanäle, Kundenbeziehungen:** `[…]`
-- **6.3 Einnahmequellen und Kostenstruktur:** `[…]`
-- **6.4 Schlüsselressourcen, -aktivitäten und -partner:** `[…]`
+- **6.1 Value Proposition:** `[…]` Die Value Proposition wird mit dem Value
+  Proposition Design entwickelt, das Customer Jobs, Pains und Gains
+  systematisiert (Osterwalder et al., 2014, S. 12–17). Die Passung zwischen
+  Nutzenversprechen und Kundensegment wird über die drei Fit-Stufen
+  (Problem-Solution-Fit, Product-Market-Fit, Business-Model-Fit) geprüft
+  (Osterwalder et al., 2014, S. 48–49). Die hier vorliegende B2B-Konstellation,
+  in der die Eltern als Entscheider und Käufer vom Kind als Nutzer zu
+  unterscheiden sind, erfordert eigene Value Maps je Akteur
+  (Osterwalder et al., 2014, S. 50–51). Die Priorität liegt dabei auf Evidenz
+  vor Lösung, also auf der Validierung der Kundenannahmen vor der Ausarbeitung
+  des Angebots (Osterwalder et al., 2014, S. 190–191).
+- **6.2 Kundensegmente, Kanäle, Kundenbeziehungen:** `[…]` Die Darstellung folgt
+  den neun Bausteinen des Business Model Canvas (Osterwalder & Pigneur, 2011,
+  S. 20–47).
+- **6.3 Einnahmequellen und Kostenstruktur:** `[…]` Einnahmequellen und
+  Kostenstruktur werden als Bausteine des Canvas beschrieben
+  (Osterwalder & Pigneur, 2011, S. 20–47).
+- **6.4 Schlüsselressourcen, -aktivitäten und -partner:** `[…]` Auch diese
+  Bausteine folgen der Canvas-Systematik (Osterwalder & Pigneur, 2011,
+  S. 20–47).
 - **6.5 Annahmen und offene Risiken:** `[…]` _(explizit als Hypothesen gekennzeichnet)_
 
 ## 7. Fazit und Ausblick
@@ -143,7 +177,12 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
 
 > **APA-Stil (7th Edition).** _wird im Laufe der Ausarbeitung ergänzt._
 
-- `[…]`
+- DAK. (2025). *Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag)*. Statista. https://de.statista.com/statistik/daten/studie/1489507/umfrage/taegliche-mediennutzungsdauer-unter-schulkindern-in-deutschland-nach-klassen/
+- Gassmann, O., Frankenberger, K. & Choudury, M. (2021). *Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator* (3., überarb. u. erw. Aufl.). Hanser.
+- Osterwalder, A. & Pigneur, Y. (2011). *Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer*. Campus.
+- Osterwalder, A., Pigneur, Y., Bernarda, G. & Smith, A. (2014). *Value Proposition Design: How to Create Products and Services Customers Want*. Wiley.
+- Statista Market Insights. (2026). *App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030*. Statista. https://de.statista.com/outlook/amo/app/bildung/deutschland/
+- Steiner, E. & Benesch, M. (2021). *Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung* (5., aktual. u. überarb. Aufl.). facultas.
 
 ## Anhang
 
