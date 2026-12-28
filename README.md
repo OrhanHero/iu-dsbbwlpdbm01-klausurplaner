@@ -97,12 +97,13 @@ Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**.
 | [`NOTEBOOKLM_CONTEXT.md`](NOTEBOOKLM_CONTEXT.md) | Konsolidierter Projektkontext als Einzeldatei für NotebookLM | Aktuell (Stand Phase III) |
 | **D1** – [`docs/01_problem_brief.md`](docs/01_problem_brief.md) | Problemstellung & Nutzungskontext (Phase I) | Fertig |
 | D2-Instrument – [`docs/02_umfragebogen.md`](docs/02_umfragebogen.md) | Fragenkatalog & Befragungskonzept (Teil von D2) | Umfrage live |
-| **D2** – [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse (Customer Evidence) | Läuft (Auswertung ausstehend) |
+| **D2** – [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse (Customer Evidence) | Erste Auswertung vorhanden (n=22, Zwischenstand; Erhebung läuft weiter, Ziel ≥ 40) |
 | **D3** – [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Business Model Landscape / Wettbewerbsanalyse (Phase III) | Fertig |
 | **D4** – [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) | Entwurf (Hypothesen) |
 | [`docs/datenspeicherung.md`](docs/datenspeicherung.md) | Laienverständliche Doku: Wie die App Daten lokal im Browser speichert (lokaler Speicher, Sicherung, Übertragung) | Aktuell |
 | [`docs/forms_anleitung.md`](docs/forms_anleitung.md) | Anleitung: Umfrage manuell in Microsoft Forms anlegen | Aktuell |
-| [`data/survey_responses.csv`](data/survey_responses.csv) | Anonymisierte Rohdaten-Vorlage der Befragung | Leere Vorlage |
+| [`data/survey_responses.csv`](data/survey_responses.csv) | Schema-/Datenschutzreferenz der Befragung (keine Einzeldatensätze) | Aggregatverweis |
+| [`data/survey_results_aggregated.csv`](data/survey_results_aggregated.csv) | Aggregierte Umfrageergebnisse je Frage (n=22, Zwischenstand) | Aktuell |
 | [`report/projektbericht.md`](report/projektbericht.md) | Entwurf finaler Projektbericht (7–10 S.) | Gliederung/Entwurf |
 | [`website/`](website/) | Statische Projekt-Doku-Website (HTML/CSS/JS) | Aktuell |
 
@@ -111,15 +112,18 @@ Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**.
 - **Phase I (Problemdefinition) abgeschlossen** – D1 Problem Brief fertig.
 - **Phase III (Marktanalyse) abgeschlossen** – D3 Business Model Landscape fertig
   (mit recherchierten Wettbewerberdaten; Website live).
-- **Phase II (Empirie) läuft** – die Online-Umfrage ist live und sammelt
-  Antworten; die D2-Auswertung in `docs/03_customer_evidence.md` steht noch aus
-  (Datei bleibt bis zur Erhebung ein Platzhaltergerüst).
+- **Phase II (Empirie) läuft** – die Online-Umfrage ist live; es liegen **erste
+  echte Ergebnisse** vor und sind ausgewertet (n=22, Gelegenheitsstichprobe über
+  WhatsApp-Status; Stand 28.12.2026). Die Auswertung in
+  `docs/03_customer_evidence.md` ist ein belastbarer **Zwischenstand**; die
+  Erhebung läuft weiter (Ziel mindestens 40 auswertbare Antworten).
 - **D4 Business Model Canvas v1.0** liegt als **hypothesengetriebener Entwurf**
   vor und ist nach der Empirie zu validieren.
 
 **Noch ausstehende Schritte (geplant, noch nicht erstellt):**
 
-1. D2 Customer Evidence auswerten (Umfragedaten erfassen und analysieren).
+1. D2 Customer Evidence finalisieren (Erhebung bis mindestens 40 Antworten
+   fortsetzen, Zwischenauswertung n=22 danach aktualisieren).
 2. Decision Log 1 (Reality Check I) auf Basis der Evidenz.
 3. Value Proposition (Phase IV), inkl. der geforderten zwei alternativen Value
    Propositions.

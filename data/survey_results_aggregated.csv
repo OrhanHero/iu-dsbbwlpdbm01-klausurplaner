@@ -1,0 +1,25 @@
+# Aggregierte Umfrageergebnisse Digitaler Klausurplaner fuer Eltern (Stand 28.12.2026, Zwischenstand n=22).
+# Echte, anonyme Aggregatdaten aus Microsoft Forms. KEINE erfundenen Einzeldatensaetze.
+# Basis: 25 Antworten gesamt, 3 ausgescreent (kein schulpflichtiges Kind), 22 auswertbar. F6 spaeter ergaenzt -> Basis 20.
+# Mehrfachauswahl (F2, F4): Summe der Nennungen > Basis moeglich. Erhebung laeuft weiter (Ziel >= 40). Details: docs/03_customer_evidence.md
+frage,antwortoption,anzahl,basis_n
+F1_schulkind,Ja,22,25
+F1_schulkind,Nein,3,25
+F2_kanaele,Eltern-Chatgruppe,13,22
+F2_kanaele,Muendlich vom Kind,12,22
+F2_kanaele,E-Mail der Schule,9,22
+F2_kanaele,Zettel & Hefte,7,22
+F2_kanaele,Schul-App (z. B. Untis SchoolFox),3,22
+F2_kanaele,Sonstiges,1,22
+F3_stress_1_5,Mittelwert,3.45,22
+F4_heutige_loesung,Nachfragen bei den Kindern,14,22
+F4_heutige_loesung,In den Familienkalender uebertragen,12,22
+F4_heutige_loesung,Eltern-Chatgruppen,10,22
+F4_heutige_loesung,Gar nicht,4,22
+F4_heutige_loesung,Schul-App,1,22
+F4_heutige_loesung,Sonstiges,0,22
+F5_app_hilfreich_1_5,Mittelwert,4.5,22
+F6_schon_bezahlt,Nein,12,20
+F6_schon_bezahlt,Ja,5,20
+F6_schon_bezahlt,Weiss nicht / keine Angabe,3,20
+F7_ideale_loesung_offen,Anzahl offener Antworten,1,22

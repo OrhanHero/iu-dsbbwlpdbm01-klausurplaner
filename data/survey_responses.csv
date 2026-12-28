@@ -1,2 +1,8 @@
+# Diese Datei dokumentiert das Rohdaten-Schema der Befragung (Spaltenreferenz, siehe Header unten).
+# Die Rohdaten liegen anonym in Microsoft Forms vor. Aus Datenschutz- und Aggregationsgruenden
+# werden hier BEWUSST KEINE Einzeldatensaetze gefuehrt: Uns liegen die Aggregate je Frage vor,
+# nicht die exakte Kreuztabelle jeder Person. Erfundene Einzelzeilen waeren Datenfaelschung und
+# sind daher ausgeschlossen.
+# Die realen, anonymen Ergebnisse stehen aggregiert in data/survey_results_aggregated.csv
+# und sind ausgewertet in docs/03_customer_evidence.md (Stand 28.12.2026, Zwischenstand n=22).
 respondent_id,zeitstempel,q1_schulkind,q2_kanaele,q3_stress_1_5,q4_heutige_loesung,q5_app_hilfreich_1_5,q6_schon_bezahlt,q7_ideale_loesung_offen
-R001,[ZEITSTEMPEL-PLATZHALTER - KEINE ECHTEN DATEN],[Ja/Nein],[Mehrfachauswahl],[1-5],[Mehrfachauswahl],[1-5],[Ja/Nein/Weiß nicht],[Beispiel]

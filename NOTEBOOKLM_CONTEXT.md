@@ -42,8 +42,10 @@ Das Projekt folgt dem Phasenmodell des Moduls:
 
 1. **Deliverable 1 – Problem Brief (Phase I):** Problemstellung, Nutzungskontext,
    Zielgruppe, bestehende Lösungen, Defizite, Ausgangshypothesen.
-2. **Deliverable 2 – Customer Evidence:** Auswertung der Umfrageergebnisse (steht
-   noch aus, da noch keine Daten erhoben wurden). Das Erhebungsinstrument ist der
+2. **Deliverable 2 – Customer Evidence:** Auswertung der Umfrageergebnisse; es
+   liegen erste echte Ergebnisse vor und sind ausgewertet (n=22,
+   Gelegenheitsstichprobe, Zwischenstand; Erhebung läuft weiter, Ziel ≥ 40). Das
+   Erhebungsinstrument ist der
    Umfragebogen & das Befragungskonzept (Phase II, Fragenkatalog in fünf
    Abschnitten) als Teil von Deliverable 2.
 3. **Deliverable 3 – Business Model Landscape (Phase III):** Wettbewerber,
@@ -135,10 +137,18 @@ Testphase (Phase VI) vorbehalten.
 
 ### 4.3 Deliverable 2 – Customer Evidence – Stand der Auswertung
 
-**Noch keine Daten vorhanden.** Die Auswertung ist als Platzhalter-Struktur
-angelegt (Forschungsfrage, Sample-Beschreibung, Auswertung je Abschnitt,
-mindestens fünf zentrale Erkenntnisse, bestätigte/widerlegte Annahmen). Es gibt
-**keine** erfundenen Ergebnisse, Zahlen oder Zitate.
+**Erste echte Ergebnisse ausgewertet (Stand 28.12.2026, Zwischenstand n=22).** Die
+Auswertung in `docs/03_customer_evidence.md` umfasst Forschungsfrage,
+Sample-Beschreibung (25 Antworten, 3 ausgescreent, 22 auswertbar), Auswertung je
+Frage (F2–F7), sechs zentrale Erkenntnisse im Format Beobachtung → Interpretation
+→ Konsequenz sowie den Hypothesen-Abgleich (H1–H5b). Kernbefunde: dezentrale,
+überwiegend informelle Kanäle (H2/H3 gestützt), sehr hohe Zustimmung zur zentralen
+App-Idee (F5 Ø 4,5; H5a stark gestützt), mittlere Belastung (F3 Ø 3,45; H4
+teilweise) und ein **kritischer** Zahlungsbereitschafts-Befund (F6: nur 5/20 „Ja“;
+H5b eher nicht gestützt). Es handelt sich um eine kleine, nicht repräsentative
+Gelegenheitsstichprobe (Verbreitung über WhatsApp-Status); die Erhebung läuft
+weiter (Ziel mindestens 40 Antworten). Es gibt **keine** erfundenen
+Einzeldatensätze; aggregierte Werte in `data/survey_results_aggregated.csv`.
 
 ### 4.4 Deliverable 3 – Business Model Landscape (Phase III)
 
@@ -251,8 +261,11 @@ hier setzt die elternzentrierte Opportunity an.
   personenbezogenen Daten verwendet, nur generische Platzhalter. Die Umfrage ist
   anonym.
 - **IU-KI-Regel:** Empirische Primärdaten dürfen **nicht synthetisch erzeugt** und
-  als echt ausgegeben werden. Solange keine Umfragedaten vorliegen, enthalten die
-  Auswertung und die Rohdaten-CSV nur Strukturen und Platzhalter.
+  als echt ausgegeben werden. Die vorliegenden echten Umfrageergebnisse werden
+  daher **nur aggregiert** dokumentiert (`data/survey_results_aggregated.csv` und
+  `docs/03_customer_evidence.md`); da die exakte Kreuztabelle je Person nicht
+  vorliegt, werden **keine erfundenen Einzeldatensätze** in
+  `data/survey_responses.csv` geführt.
 - **Annahmen kennzeichnen:** Alle Aussagen über belegte Fakten hinaus sind als
   "Annahme (Hypothese, noch nicht validiert)" zu markieren; BMC-Einträge gelten
   vor der Datenerhebung als Hypothesen.
