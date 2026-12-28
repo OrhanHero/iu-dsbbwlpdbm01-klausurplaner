@@ -61,8 +61,7 @@ iu-dsbbwlpdbm01-klausurplaner/
 │   ├── 04_market_landscape.md    # D3: Business Model Landscape / Wettbewerbsanalyse (Phase III)
 │   ├── 05_bmc_v1.md              # D4: Business Model Canvas v1.0 (Phase V)
 │   ├── datenspeicherung.md       # Laienverständliche Doku: Wie die App Daten lokal speichert
-│   ├── forms_anleitung.md        # Anleitung: Umfrage manuell in Microsoft Forms anlegen
-│   └── webseiten_nutzung.md      # Logbuch: Website-Aufrufe (GitHub Traffic), Verbreitung & Umfrage-Rücklauf
+│   └── forms_anleitung.md        # Anleitung: Umfrage manuell in Microsoft Forms anlegen
 ├── data/
 │   └── survey_responses.csv      # Anonymisierte Rohdaten-Vorlage der Befragung
 ├── report/
@@ -102,7 +101,6 @@ Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**.
 | **D3** – [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Business Model Landscape / Wettbewerbsanalyse (Phase III) | Fertig |
 | **D4** – [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) | Entwurf (Hypothesen) |
 | [`docs/datenspeicherung.md`](docs/datenspeicherung.md) | Laienverständliche Doku: Wie die App Daten lokal im Browser speichert (lokaler Speicher, Sicherung, Übertragung) | Aktuell |
-| [`docs/webseiten_nutzung.md`](docs/webseiten_nutzung.md) | Logbuch für Website-Aufrufe (GitHub Traffic), Verbreitung der Umfrage und Rücklauf – Datengrundlage für D2 & Abschlussbericht | Vorlage (laufend auszufüllen) |
 | [`docs/forms_anleitung.md`](docs/forms_anleitung.md) | Anleitung: Umfrage manuell in Microsoft Forms anlegen | Aktuell |
 | [`data/survey_responses.csv`](data/survey_responses.csv) | Anonymisierte Rohdaten-Vorlage der Befragung | Leere Vorlage |
 | [`report/projektbericht.md`](report/projektbericht.md) | Entwurf finaler Projektbericht (7–10 S.) | Gliederung/Entwurf |
