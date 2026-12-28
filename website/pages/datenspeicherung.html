@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daten &amp; Speicherung &middot; Digitaler Klausurplaner f&uuml;r Eltern</title>
+  <meta name="description" content="Laienverstaendliche Erklaerung, wie die Klausurplaner-App Daten lokal im Browser speichert, wie man sie sichert und auf ein anderes Geraet uebertraegt.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <a class="sidebar__brand-title" href="../index.html">Digitaler Klausurplaner f&uuml;r Eltern</a>
+        <span class="sidebar__brand-sub">IU &middot; Digitale Business-Modelle (DSBBWLPDBM01)</span>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        Men&uuml; <span class="nav-toggle__icon" aria-hidden="true">&#9776;</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../index.html">Start</a></li>
+          <li><a class="site-nav__link" href="problem.html">Problem</a></li>
+          <li><a class="site-nav__link" href="methodik-umfrage.html">Methodik &amp; Umfrage</a></li>
+          <li><a class="site-nav__link" href="customer-evidence.html">Customer Evidence</a></li>
+          <li><a class="site-nav__link" href="markt-wettbewerb.html">Markt &amp; Wettbewerb</a></li>
+          <li><a class="site-nav__link" href="bmc.html">Business Model Canvas</a></li>
+          <li><a class="site-nav__link" href="bericht-dokumente.html">Projektbericht &amp; Dokumente</a></li>
+          <li><a class="site-nav__link" href="datenspeicherung.html" aria-current="page">Daten &amp; Speicherung</a></li>
+          <li><a class="site-nav__link" href="ki-nutzung.html">KI-Nutzung</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <div class="content">
+      <header class="site-header">
+        <h1>Wo bleiben meine Daten?</h1>
+        <p class="site-header__module">Datenspeicherung einfach erkl&auml;rt &middot; Digitaler Klausurplaner f&uuml;r Eltern</p>
+      </header>
+
+      <main class="main" id="main">
+        <p class="lead">
+          <strong>Kurz gesagt: Ihre Daten bleiben auf Ihrem Ger&auml;t.</strong> Alles, was Sie im
+          Klausurplaner eintragen (Kinder, Klausuren, Lernzeiten, Einstellungen), wird nur in dem
+          Ger&auml;t und dem Browser gespeichert, mit dem Sie die Seite gerade ge&ouml;ffnet haben.
+          Die Daten werden <strong>nicht</strong> ins Internet hochgeladen und <strong>nicht</strong>
+          an andere weitergegeben. Diese Seite erkl&auml;rt in einfachen Worten, was das f&uuml;r Sie
+          bedeutet, wie Sie Ihre Daten sichern und wie Sie sie auf ein anderes Ger&auml;t bekommen.
+        </p>
+
+        <section aria-labelledby="wo">
+          <h2 id="wo">Wo werden meine Daten gespeichert?</h2>
+          <p>
+            Die App speichert Ihre Eingaben im <strong>lokalen Speicher des Browsers</strong>. Das ist
+            ein kleiner Datenspeicher, den jeder Browser (z.&nbsp;B. Chrome, Safari, Firefox, Edge)
+            direkt auf Ihrem Ger&auml;t hat. Man kann sich das wie ein Notizbuch vorstellen, das in
+            Ihrem Browser liegt und das Ger&auml;t nie verl&auml;sst.
+          </p>
+          <ul>
+            <li>Gespeichert wird unter dem Namen <code>klausurplaner.v1</code> (das ist einfach die
+              &bdquo;Schublade", in der die App ihre Daten ablegt).</li>
+            <li>Das Format ist <strong>JSON</strong>. JSON ist nur eine geordnete Textform, in der
+              Computer Daten &uuml;bersichtlich aufschreiben. Sie m&uuml;ssen davon nichts verstehen.</li>
+          </ul>
+          <p>Ganz wichtig:</p>
+          <ul>
+            <li>Es gibt <strong>keinen Server</strong> und <strong>keine Cloud</strong>, auf die Ihre
+              Daten kopiert werden.</li>
+            <li>Es gibt <strong>kein Benutzerkonto</strong> und <strong>keine Anmeldung</strong>. Sie
+              m&uuml;ssen sich nirgends registrieren oder einloggen.</li>
+            <li>Nichts wird ins Internet hochgeladen oder an Dritte gesendet.</li>
+          </ul>
+          <p>
+            Die Daten sind an genau diese drei Dinge gebunden: an <strong>Ihr Ger&auml;t</strong>, an
+            <strong>den Browser bzw. das Browserprofil</strong>, mit dem Sie die Seite ge&ouml;ffnet
+            haben, und an die <strong>Webadresse der App</strong>.
+          </p>
+        </section>
+
+        <section aria-labelledby="bedeutung">
+          <h2 id="bedeutung">Was bedeutet das f&uuml;r mich?</h2>
+          <p>Weil die Daten nur auf einem Ger&auml;t und in einem Browser liegen, gilt:</p>
+          <ul>
+            <li><strong>Nur dieses eine Ger&auml;t und dieser eine Browser sehen Ihren Plan.</strong>
+              &Ouml;ffnen Sie die App auf einem anderen Ger&auml;t, in einem anderen Browser oder in
+              einem anderen Benutzerprofil, ist der Plan dort <strong>zun&auml;chst leer</strong>.</li>
+            <li><strong>Beispiel:</strong> Sie tragen am Computer im Browser alle Klausuren ein.
+              &Ouml;ffnen Sie die App danach am Handy, sehen Sie dort <strong>nichts von diesen
+              Eingaben</strong> &ndash; das Handy ist ein anderes Ger&auml;t mit einem eigenen
+              Speicher. Das ist kein Fehler, sondern die Folge davon, dass alles nur lokal liegt.</li>
+            <li><strong>Weil es keine Anmeldung gibt, gibt es auch keinen automatischen Abgleich.</strong>
+              Damit Ihr Plan auf einem zweiten Ger&auml;t erscheint, m&uuml;ssen Sie ihn selbst
+              &uuml;bertragen (siehe n&auml;chster Abschnitt). Es reicht nicht, sich &bdquo;einzuloggen"
+              &ndash; ein Login existiert nicht.</li>
+            <li><strong>Daten k&ouml;nnen verloren gehen</strong>, wenn Sie den Browserverlauf bzw. die
+              &bdquo;Websitedaten" oder &bdquo;Cookies und Websitedaten" l&ouml;schen.</li>
+            <li>Im <strong>privaten Modus / Inkognito-Modus</strong> werden die Daten
+              <strong>nicht dauerhaft</strong> gespeichert. Sie sind meist weg, sobald Sie das Fenster
+              schlie&szlig;en.</li>
+          </ul>
+          <div class="notice">
+            <p>
+              <strong>Merksatz:</strong> Solange Sie denselben Browser auf demselben Ger&auml;t
+              benutzen, bleibt Ihr Plan erhalten. Wollen Sie den Browser oder das Ger&auml;t wechseln,
+              m&uuml;ssen Sie Ihre Daten vorher sichern und auf dem neuen Ger&auml;t wieder laden.
+            </p>
+          </div>
+        </section>
+
+        <section aria-labelledby="sichern">
+          <h2 id="sichern">Wie sichere ich meine Daten oder bringe sie auf ein anderes Ger&auml;t?</h2>
+          <p>
+            Daf&uuml;r gibt es in den <strong>Einstellungen</strong> der App zwei Funktionen:
+            <strong>&bdquo;JSON sichern"</strong> und <strong>&bdquo;JSON laden"</strong>. Damit
+            erstellen Sie eine Sicherungsdatei und spielen sie bei Bedarf wieder ein.
+          </p>
+
+          <h3>Schritt 1: Daten sichern (Sicherungsdatei erstellen)</h3>
+          <ol>
+            <li>&Ouml;ffnen Sie in der App die <strong>Einstellungen</strong>.</li>
+            <li>Klicken bzw. tippen Sie auf <strong>&bdquo;JSON sichern"</strong>.</li>
+            <li>Die App l&auml;dt eine Sicherungsdatei herunter. Der Dateiname sieht etwa so aus:
+              <code>klausurplaner-2026-05-14.json</code> (also <code>klausurplaner-Jahr-Monat-Tag.json</code>).</li>
+            <li>Bewahren Sie diese Datei gut auf. Sie ist Ihre pers&ouml;nliche Sicherung des Plans.</li>
+          </ol>
+
+          <h3>Schritt 2: Daten auf ein anderes Ger&auml;t &uuml;bertragen oder wiederherstellen</h3>
+          <ol>
+            <li>Bringen Sie die Sicherungsdatei auf das andere Ger&auml;t (z.&nbsp;B. per E-Mail an
+              sich selbst, &uuml;ber einen USB-Stick oder einen Cloud-Ordner Ihrer Wahl).</li>
+            <li>&Ouml;ffnen Sie die App auf dem neuen Ger&auml;t bzw. im neuen Browser und gehen Sie in
+              die <strong>Einstellungen</strong>.</li>
+            <li>Klicken bzw. tippen Sie auf <strong>&bdquo;JSON laden"</strong> und w&auml;hlen Sie die
+              Sicherungsdatei aus.</li>
+            <li>Best&auml;tigen Sie den Vorgang. Der aktuelle Plan auf diesem Ger&auml;t wird dabei
+              durch die Daten aus der Datei <strong>ersetzt</strong>.</li>
+          </ol>
+          <p>
+            So ist dieselbe Planung auf dem zweiten Ger&auml;t verf&uuml;gbar. Wiederholen Sie die
+            Sicherung von Zeit zu Zeit, damit Sie bei Bedarf eine aktuelle Fassung haben.
+          </p>
+        </section>
+
+        <section aria-labelledby="ics">
+          <h2 id="ics">Termine mit anderen Kalendern austauschen</h2>
+          <p>
+            Wenn Sie einzelne Termine mit anderen Kalender-Programmen teilen m&ouml;chten, gibt es in
+            den Einstellungen <strong>&bdquo;ICS exportieren"</strong> und
+            <strong>&bdquo;ICS importieren"</strong>. ICS ist ein g&auml;ngiges Dateiformat f&uuml;r
+            Kalendertermine, das viele Kalender-Apps verstehen.
+          </p>
+          <ul>
+            <li><strong>&bdquo;ICS exportieren"</strong> erzeugt eine Kalenderdatei (<code>.ics</code>),
+              die Sie in einem anderen Kalender &ouml;ffnen oder einlesen k&ouml;nnen.</li>
+            <li><strong>&bdquo;ICS importieren"</strong> liest Termine aus einer solchen Kalenderdatei ein.</li>
+          </ul>
+          <p>Bitte beachten Sie beim Importieren:</p>
+          <ul>
+            <li>Es werden nur <strong>einzelne Termine</strong> &uuml;bernommen.</li>
+            <li><strong>Terminserien</strong> (sich wiederholende Termine) und
+              <strong>mehrt&auml;gige Termine</strong> werden <strong>&uuml;bersprungen</strong>.</li>
+            <li>Importierte Termine erscheinen in der App als <strong>Klausuren</strong>.</li>
+          </ul>
+          <div class="notice">
+            <p>
+              <strong>Hinweis:</strong> ICS ist f&uuml;r einzelne Termine gedacht. F&uuml;r eine
+              <strong>vollst&auml;ndige</strong> Sicherung Ihres kompletten Plans nutzen Sie bitte
+              &bdquo;JSON sichern" (siehe oben).
+            </p>
+          </div>
+        </section>
+
+        <section aria-labelledby="zuruecksetzen">
+          <h2 id="zuruecksetzen">Plan zur&uuml;cksetzen und Beispielmodus</h2>
+          <ul>
+            <li><strong>&bdquo;Plan zur&uuml;cksetzen"</strong> l&ouml;scht den lokal gespeicherten
+              Plan. Bitte <strong>vorsichtig</strong> verwenden: Dieser Schritt l&auml;sst sich
+              <strong>nicht r&uuml;ckg&auml;ngig</strong> machen, wenn Sie vorher keine Sicherung
+              (&bdquo;JSON sichern") erstellt haben.</li>
+            <li><strong>&bdquo;Beispiel &ouml;ffnen"</strong> (Demo) zeigt erfundene Beispieldaten,
+              damit Sie die App ausprobieren k&ouml;nnen. Ihr echter Plan wird dabei
+              <strong>nicht ver&auml;ndert</strong>.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="schiefgeht">
+          <h2 id="schiefgeht">Was ist, wenn etwas schiefgeht?</h2>
+          <p>
+            Manchmal kann die App den lokalen Speicher nicht lesen oder die gespeicherten Daten sind
+            besch&auml;digt. In diesem Fall zeigt die App einen <strong>Hinweis</strong> an und
+            verweist auf die <strong>Einstellungen</strong>. Dort k&ouml;nnen Sie:
+          </p>
+          <ul>
+            <li>eine zuvor erstellte Sicherung &uuml;ber <strong>&bdquo;JSON laden"</strong> wieder
+              einspielen, oder</li>
+            <li>&uuml;ber <strong>&bdquo;Plan zur&uuml;cksetzen"</strong> neu anfangen.</li>
+          </ul>
+          <p>
+            Ein m&ouml;glicher Grund f&uuml;r solche Probleme ist ein <strong>voller oder gesperrter
+            Browserspeicher</strong>. Eine aktuelle Sicherung (&bdquo;JSON sichern") hilft, in solchen
+            F&auml;llen nichts zu verlieren.
+          </p>
+        </section>
+
+        <section aria-labelledby="faq">
+          <h2 id="faq">H&auml;ufige Fragen (FAQ)</h2>
+          <dl class="deflist">
+            <dt>Sind meine Daten in der Cloud?</dt>
+            <dd>Nein. Es gibt keine Cloud und keinen Server. Alles bleibt auf Ihrem Ger&auml;t.</dd>
+
+            <dt>Muss ich mich anmelden oder ein Konto anlegen?</dt>
+            <dd>Nein. Es gibt keine Anmeldung und kein Benutzerkonto.</dd>
+
+            <dt>Warum ist mein Plan auf dem Handy leer, obwohl ich alles am Computer eingetragen habe?</dt>
+            <dd>Weil Handy und Computer getrennte Ger&auml;te mit getrenntem Speicher sind. Die App
+              gleicht nichts automatisch ab, weil es keine Anmeldung gibt. Nutzen Sie dasselbe
+              Ger&auml;t und denselben Browser wie bei der Eingabe &ndash; oder &uuml;bertragen Sie den
+              Plan mit &bdquo;JSON sichern" und &bdquo;JSON laden" auf das andere Ger&auml;t.</dd>
+
+            <dt>Ich m&ouml;chte den Browser oder das Ger&auml;t wechseln. Was muss ich tun?</dt>
+            <dd>Sichern Sie Ihren Plan vorher mit &bdquo;JSON sichern" und laden Sie die Datei auf dem
+              neuen Ger&auml;t bzw. im neuen Browser mit &bdquo;JSON laden" wieder ein. Ein Login,
+              &uuml;ber den die Daten von selbst mitk&auml;men, gibt es nicht.</dd>
+
+            <dt>Gehen meine Daten verloren, wenn ich den Verlauf oder die Websitedaten l&ouml;sche?</dt>
+            <dd>Ja, das kann passieren. Erstellen Sie vorher eine Sicherung mit &bdquo;JSON sichern".</dd>
+
+            <dt>Funktioniert der Plan im privaten Modus / Inkognito-Modus?</dt>
+            <dd>W&auml;hrend der Sitzung ja, aber die Daten werden dort in der Regel nicht dauerhaft
+              gespeichert und sind nach dem Schlie&szlig;en des Fensters meist weg.</dd>
+
+            <dt>Sehen andere Personen meine Eingaben?</dt>
+            <dd>Nein. Die Daten verlassen Ihr Ger&auml;t nicht und werden an niemanden gesendet.</dd>
+          </dl>
+        </section>
+
+        <section aria-labelledby="datenschutz">
+          <h2 id="datenschutz">Datenschutz in einem Satz</h2>
+          <div class="notice">
+            <p>
+              Weil alles nur lokal auf Ihrem Ger&auml;t bleibt und nichts gesendet wird, werden
+              <strong>keine personenbezogenen Daten an einen Server oder an Dritte &uuml;bertragen</strong>
+              &ndash; die Verantwortung f&uuml;r die Sicherung (das Backup) liegt allein bei Ihnen.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p><strong>IU Projektarbeit</strong> &middot; Modul Digitale Business-Modelle (DSBBWLPDBM01) &middot; Einzelarbeit (Sonderregelung genehmigt).</p>
+        <p>Dieses &ouml;ffentliche Repository enth&auml;lt keine echten personenbezogenen Daten (PII). Alle Angaben zu Person und Pr&uuml;fung sind generische Platzhalter (z.&nbsp;B. [Name], [Matrikelnummer]); die Umfrage wird anonym erhoben.</p>
+        <p>Projekt-Repository: <a href="https://github.com/OrhanHero/iu-dsbbwlpdbm01-klausurplaner">github.com/OrhanHero/iu-dsbbwlpdbm01-klausurplaner</a></p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

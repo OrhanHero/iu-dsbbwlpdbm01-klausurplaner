@@ -60,6 +60,7 @@ iu-dsbbwlpdbm01-klausurplaner/
 │   ├── 03_customer_evidence.md   # D2: Auswertung der Umfrageergebnisse (Gerüst/Platzhalter)
 │   ├── 04_market_landscape.md    # D3: Business Model Landscape / Wettbewerbsanalyse (Phase III)
 │   ├── 05_bmc_v1.md              # D4: Business Model Canvas v1.0 (Phase V)
+│   ├── datenspeicherung.md       # Laienverständliche Doku: Wie die App Daten lokal speichert
 │   └── forms_anleitung.md        # Anleitung: Umfrage manuell in Microsoft Forms anlegen
 ├── data/
 │   └── survey_responses.csv      # Anonymisierte Rohdaten-Vorlage der Befragung
@@ -78,6 +79,7 @@ iu-dsbbwlpdbm01-klausurplaner/
         ├── markt-wettbewerb.html # Wettbewerberkategorien A/B/C & Opportunity (D3)
         ├── bmc.html              # 9-Felder Business Model Canvas v1.0 (D4)
         ├── bericht-dokumente.html# Formale Vorgaben, Gliederung, Links zu den Markdown-Dateien
+        ├── datenspeicherung.html # Laienverständliche Doku zur lokalen Datenspeicherung der App
         └── ki-nutzung.html       # Einsatzprotokoll, Grundsätze, Reflexion (IU-Pflicht)
 ```
 
@@ -98,6 +100,7 @@ Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**.
 | **D2** – [`docs/03_customer_evidence.md`](docs/03_customer_evidence.md) | Auswertung der Umfrageergebnisse (Customer Evidence) | Läuft (Auswertung ausstehend) |
 | **D3** – [`docs/04_market_landscape.md`](docs/04_market_landscape.md) | Business Model Landscape / Wettbewerbsanalyse (Phase III) | Fertig |
 | **D4** – [`docs/05_bmc_v1.md`](docs/05_bmc_v1.md) | Business Model Canvas v1.0 (Phase V) | Entwurf (Hypothesen) |
+| [`docs/datenspeicherung.md`](docs/datenspeicherung.md) | Laienverständliche Doku: Wie die App Daten lokal im Browser speichert (lokaler Speicher, Sicherung, Übertragung) | Aktuell |
 | [`docs/forms_anleitung.md`](docs/forms_anleitung.md) | Anleitung: Umfrage manuell in Microsoft Forms anlegen | Aktuell |
 | [`data/survey_responses.csv`](data/survey_responses.csv) | Anonymisierte Rohdaten-Vorlage der Befragung | Leere Vorlage |
 | [`report/projektbericht.md`](report/projektbericht.md) | Entwurf finaler Projektbericht (7–10 S.) | Gliederung/Entwurf |
