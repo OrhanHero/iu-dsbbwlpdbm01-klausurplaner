@@ -488,6 +488,8 @@ function projektUmfrage() {
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
   return page("Umfrage", "Teil von Deliverable 2 – Umfragebogen & Befragungskonzept") +
+    docPanel("Umfrage ist live", "Status: die Umfrage sammelt aktuell anonyme Antworten.",
+      `<div class="doc-content"><p><a class="button button-primary" href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">Zur Umfrage (Microsoft Forms)</a></p><p>Direktlink: <a href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">forms.cloud.microsoft/e/PKc4b2K17L</a></p></div>`) +
     docPanel("Befragungskonzept", "", `<ul>${konzept}</ul>`) +
     docPanel("Fragenkatalog", "6 Fragen – je eine pro Abschnitt, davon 5 Pflicht plus eine optionale offene Frage",
       `<ul class="doc-questions">${fragenliste}</ul>`) +
