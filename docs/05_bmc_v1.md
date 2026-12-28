@@ -46,7 +46,7 @@
 
 - Erlösmodell (Hypothese): Freemium mit Abo (monatlich/jährlich) für Zusatzfunktionen.
 - Kostenlogik (Hypothese): Entwicklung & Betrieb (Hosting), Support, Datenschutz-Compliance.
-- Zahlungsbereitschaft wird in der Umfrage (Abschnitt 5) erhoben.
+- Zahlungsbereitschaft wird in der Kurzumfrage bewusst nicht erhoben, sondern erst in einer späteren Testphase (Phase VI) mit konkretem Lösungsentwurf geprüft (siehe `02_umfragebogen.md`).
 
 ## Block 6 – Resources & Partners
 

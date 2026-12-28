@@ -99,20 +99,26 @@ Stress, dezentrale Informationen in uneinheitlichen Formaten.
 
 ### 4.2 Umfragekonzept (Phase II, Teil von Deliverable 2 – Customer Evidence)
 
-Anonymer Online-Umfragebogen, Ziel 20–40 anonyme Antworten von Eltern. Keine
-personenbezogenen Daten. Likert-Skalen 1–5 in Abschnitt 3. Fünf Abschnitte:
+Anonymer Online-Fragebogen über Microsoft Forms, Ziel 20–40 anonyme Antworten
+von Eltern, Dauer ca. 2 Minuten. Keine personenbezogenen Daten. Bewusst
+verschlankt auf **genau eine Frage pro Abschnitt**: 6 Pflichtfragen (1 Screening
++ 5 inhaltliche, je eine pro Abschnitt) plus eine optionale offene
+Abschlussfrage. Likert durchgängig als 5-stufige Einfachauswahl (1 = niedrig,
+5 = hoch). Fünf Abschnitte:
 
-1. **Screening & Demografie** (schulpflichtige Kinder, weiterführende Schule,
-   Anzahl Kinder, Jahrgangsstufe, Rolle, berufliche Auslastung).
-2. **Ist-Zustand & Informationskanäle** (genutzte Kanäle und Werkzeuge, Anzahl
-   paralleler Kanäle, aktuelle Zusammenführung der Termine).
-3. **Schmerzpunkte & Belastung** (Likert-Aussagen zu Überblicksverlust,
-   übersehenen Terminen, fehlender Vorbereitungszeit, Stress, Kanalzersplitterung,
-   Überschneidungen; plus offene O-Ton-Fragen).
-4. **Bisherige Ausweichlösungen & Defizite** (aktuelle Lösung, Zufriedenheit,
-   Nachteile, am stärksten fehlende Funktion).
-5. **Lösungsbedarf / Problem-Solution-Fit** (Nutzen einer zentralen App, wichtigste
-   Funktionen, Zahlungsbereitschaft, Preismodell, offener O-Ton).
+1. **Screening & Demografie** – F1: mindestens ein schulpflichtiges Kind?
+   (Ja/Nein; bei "Nein" Umfrageende).
+2. **Ist-Zustand & Informationskanäle** – F2: Kanäle für Klausurtermine
+   (Mehrfachauswahl).
+3. **Schmerzpunkte & Belastung** – F3: Stress durch Organisation der
+   Prüfungsphasen (Likert 1–5).
+4. **Bisherige Ausweichlösungen & Defizite** – F4: heutiges Vorgehen, um Termine
+   im Blick zu behalten (Mehrfachauswahl).
+5. **Lösungsbedarf / Problem-Solution-Fit** – F5: Nutzen einer zentralen App
+   (Likert 1–5); F6 (optional, offen): ideale Lösung / O-Ton.
+
+Die **Zahlungsbereitschaft** (H5-Preis) wird in der Kurzumfrage bewusst nicht
+erhoben, sondern erst in einer späteren Testphase (Phase VI) geprüft.
 
 ### 4.3 Deliverable 2 – Customer Evidence – Stand der Auswertung
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Methodik &amp; Umfrage &middot; Digitaler Klausurplaner f&uuml;r Eltern</title>
-  <meta name="description" content="Befragungskonzept und vollstaendiger 27-Fragen-Katalog in fuenf Abschnitten (Teil von Deliverable 2).">
+  <meta name="description" content="Befragungskonzept und schlanker Fragenkatalog: 6 Pflichtfragen - je eine pro Abschnitt - plus eine optionale offene Frage (Teil von Deliverable 2).">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -43,8 +43,10 @@
 
       <main class="main" id="main">
         <p class="lead">
-          Fragenkatalog und Befragungskonzept f&uuml;r die empirische Erhebung. Die Umfrage
-          ersetzt (per genehmigter Sonderregelung) die qualitativen Interviews.
+          Befragungskonzept und schlanker Fragenkatalog f&uuml;r die empirische Erhebung:
+          <strong>6 Pflichtfragen &ndash; je eine pro Abschnitt &ndash; plus eine optionale offene
+          Frage</strong>. Die Umfrage ersetzt (per genehmigter Sonderregelung) die qualitativen
+          Interviews.
         </p>
 
         <section aria-labelledby="konzept">
@@ -54,77 +56,77 @@
             <dd>20&ndash;40 <strong>anonyme</strong> Antworten von Eltern mit schulpflichtigen Kindern (insb. weiterf&uuml;hrende Schulen).</dd>
 
             <dt>Methode</dt>
-            <dd>anonymer Online-Umfragebogen.</dd>
+            <dd>anonymer Online-Fragebogen &uuml;ber Microsoft Forms.</dd>
+
+            <dt>Dauer</dt>
+            <dd>ca. <strong>2 Minuten</strong> (bewusst kurz gehalten).</dd>
 
             <dt>Zweck</dt>
-            <dd>Validierung der Ausgangshypothesen aus dem Problem Brief, insbesondere Problemrelevanz, Ursachen, bestehende Ausweichl&ouml;sungen, Defizite und L&ouml;sungsbedarf (Problem-Solution-Fit).</dd>
+            <dd>Validierung der Ausgangshypothesen H1&ndash;H5 aus dem Problem Brief, insbesondere Problemrelevanz, Ursachen, bestehende Ausweichl&ouml;sungen, Defizite und L&ouml;sungsbedarf (Problem-Solution-Fit).</dd>
 
             <dt>Anonymit&auml;t &amp; Datenschutz</dt>
-            <dd>Es werden <strong>keine personenbezogenen Daten</strong> (Name, Adresse, Geburtsdatum, Namen/Schulen realer Kinder) erhoben. Die Teilnahme ist freiwillig; die Antworten werden ausschlie&szlig;lich aggregiert f&uuml;r diese Projektarbeit ausgewertet. Rohdaten werden anonymisiert unter <code>data/survey_responses.csv</code> gespeichert.</dd>
+            <dd>Es werden <strong>keine personenbezogenen Daten</strong> erhoben &ndash; keine Namen, Adressen oder Geburtsdaten der Teilnehmenden und keine Namen/Schulen der Kinder. Die Teilnahme ist freiwillig; die Antworten werden ausschlie&szlig;lich aggregiert f&uuml;r diese Projektarbeit ausgewertet. Rohdaten werden anonymisiert unter <code>data/survey_responses.csv</code> gespeichert.</dd>
 
             <dt>Skalen</dt>
-            <dd>In Abschnitt 3 werden <strong>Likert-Skalen von 1 bis 5</strong> verwendet (1 = trifft &uuml;berhaupt nicht zu / sehr gering, 5 = trifft voll zu / sehr hoch).</dd>
+            <dd>Likert-Fragen werden als <strong>5-stufige Einfachauswahl</strong> umgesetzt; die Skalenrichtung ist durchg&auml;ngig konsistent (1 = trifft &uuml;berhaupt nicht zu, 5 = trifft voll zu).</dd>
           </dl>
+          <p>
+            Der Fragebogen wurde bewusst von 27 auf <strong>genau eine Frage pro Abschnitt</strong>
+            verschlankt. Das h&auml;lt die Bearbeitungsdauer kurz und senkt die Abbruchquote: Ein guter
+            Fragebogen enth&auml;lt nicht m&ouml;glichst viele, sondern gezielte Fragen.
+          </p>
         </section>
 
         <section aria-labelledby="abschnitt-1">
           <h2 id="abschnitt-1">Abschnitt 1 &ndash; Screening &amp; Demografie</h2>
           <ol>
-            <li>Haben Sie mindestens ein schulpflichtiges Kind? (Ja / Nein) <em>[Screening: bei "Nein" Umfrageende]</em></li>
-            <li>Besucht mindestens eines Ihrer Kinder eine weiterf&uuml;hrende Schule? (Ja / Nein)</li>
-            <li>Wie viele schulpflichtige Kinder leben in Ihrem Haushalt? (1 / 2 / 3 / 4 oder mehr)</li>
-            <li>In welcher Jahrgangsstufe befindet sich Ihr &auml;ltestes schulpflichtiges Kind? (Mehrfachauswahl / Bereich)</li>
-            <li>Welche Rolle beschreibt Sie am ehesten? (Elternteil / Erziehungsberechtigte Person / Sonstige)</li>
-            <li>Wie w&uuml;rden Sie Ihre berufliche Auslastung einsch&auml;tzen? (Vollzeit / Teilzeit / nicht berufst&auml;tig / Sonstiges)</li>
+            <li><strong>F1 (Pflicht, Einfachauswahl):</strong> &bdquo;Haben Sie mindestens ein schulpflichtiges Kind?&ldquo; &ndash; Ja / Nein. <em>[Screening: bei &bdquo;Nein&ldquo; Umfrageende; Verzweigung in Forms manuell setzen.]</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-2">
           <h2 id="abschnitt-2">Abschnitt 2 &ndash; Ist-Zustand &amp; Informationskan&auml;le</h2>
-          <ol start="7">
-            <li>&Uuml;ber welche Kan&auml;le erfahren Sie von Klausur-/Pr&uuml;fungsterminen Ihrer Kinder? (Mehrfachauswahl: Schul-App z.&nbsp;B. Untis/SchoolFox / Zettel &amp; Hefte / m&uuml;ndlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Sonstiges)</li>
-            <li>Welche App(s) oder Werkzeuge nutzen Sie aktuell f&uuml;r die Familien-/Schulorganisation? (offene Antwort oder Auswahlliste)</li>
-            <li>Wie viele unterschiedliche Kan&auml;le m&uuml;ssen Sie typischerweise im Blick behalten? (1 / 2 / 3 / 4 oder mehr)</li>
-            <li>Wie werden die Termine aktuell in Ihrer Familie zusammengef&uuml;hrt? (gar nicht / Familienkalender / Kalender-App / Papier / im Kopf / Sonstiges)</li>
+          <ol start="2">
+            <li><strong>F2 (Pflicht, Mehrfachauswahl):</strong> &bdquo;&Uuml;ber welche Kan&auml;le erfahren Sie von Klausur-/Pr&uuml;fungsterminen Ihrer Kinder? (Mehrfachauswahl m&ouml;glich)&ldquo; &ndash; Schul-App (z.&nbsp;B. Untis, SchoolFox) / Zettel &amp; Hefte / m&uuml;ndlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Anderes, und zwar: ___. <em>(Zweck: H2 &ndash; dezentrale Kan&auml;le.)</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-3">
           <h2 id="abschnitt-3">Abschnitt 3 &ndash; Schmerzpunkte &amp; Belastung</h2>
           <div class="notice">
-            <p><strong>Likert-Skala 1&ndash;5</strong> (1 = trifft &uuml;berhaupt nicht zu, 5 = trifft voll zu).</p>
+            <p><strong>Likert als 5-stufige Einfachauswahl</strong> (1 = trifft &uuml;berhaupt nicht zu, 5 = trifft voll zu).</p>
           </div>
-          <ol start="11">
-            <li>"Ich verliere w&auml;hrend der Pr&uuml;fungsphasen den &Uuml;berblick &uuml;ber Klausurtermine meiner Kinder." (1&ndash;5)</li>
-            <li>"Es kommt vor, dass Klausurtermine kurzfristig &uuml;bersehen werden." (1&ndash;5)</li>
-            <li>"Mir fehlt ausreichend Vorbereitungszeit, weil ich zu sp&auml;t von Terminen erfahre." (1&ndash;5)</li>
-            <li>"Die Organisation der Pr&uuml;fungsphasen verursacht bei mir Stress." (1&ndash;5)</li>
-            <li>"Die Informationen sind &uuml;ber zu viele Kan&auml;le verteilt." (1&ndash;5)</li>
-            <li>"Termin&uuml;berschneidungen zwischen F&auml;chern/Kindern sind schwer zu erkennen." (1&ndash;5)</li>
-            <li><strong>O-Ton (offen):</strong> Beschreiben Sie eine konkrete Situation, in der die Organisation von Klausurterminen besonders schwierig war.</li>
-            <li><strong>O-Ton (offen):</strong> Was ist f&uuml;r Sie der gr&ouml;&szlig;te Stressfaktor rund um die Pr&uuml;fungsphasen Ihrer Kinder?</li>
+          <ol start="3">
+            <li><strong>F3 (Pflicht, Einfachauswahl, Likert 1&ndash;5):</strong> &bdquo;Die Organisation der Pr&uuml;fungsphasen Ihrer Kinder verursacht bei mir Stress.&ldquo; &ndash; 1 trifft &uuml;berhaupt nicht zu / 2 trifft eher nicht zu / 3 teils/teils / 4 trifft eher zu / 5 trifft voll zu. <em>(Zweck: H1/H4.)</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-4">
           <h2 id="abschnitt-4">Abschnitt 4 &ndash; Bisherige Ausweichl&ouml;sungen &amp; Defizite</h2>
-          <ol start="19">
-            <li>Wie l&ouml;sen Sie das Problem heute? (Mehrfachauswahl: manuelles &Uuml;bertragen in den Familienkalender / Nachfragen bei den Kindern / Eltern-Chatgruppen / Schul-App / gar nicht / Sonstiges)</li>
-            <li>Wie zufrieden sind Sie mit Ihrer aktuellen L&ouml;sung? (Likert 1&ndash;5: 1 = sehr unzufrieden, 5 = sehr zufrieden)</li>
-            <li>Welche Nachteile hat Ihre aktuelle L&ouml;sung? (offene Antwort)</li>
-            <li>Welche Funktion fehlt Ihnen heute am meisten? (offene Antwort)</li>
+          <ol start="4">
+            <li><strong>F4 (Pflicht, Mehrfachauswahl):</strong> &bdquo;Wie behalten Sie die Klausurtermine heute im Blick? (Mehrfachauswahl m&ouml;glich)&ldquo; &ndash; manuelles &Uuml;bertragen in den Familienkalender / Nachfragen bei den Kindern / Eltern-Chatgruppen / Schul-App / gar nicht / Anderes, und zwar: ___. <em>(Hinweis: &bdquo;gar nicht&ldquo; nicht mit anderen Optionen kombinierbar. Zweck: bestehende L&ouml;sung / Defizit.)</em></li>
           </ol>
         </section>
 
         <section aria-labelledby="abschnitt-5">
           <h2 id="abschnitt-5">Abschnitt 5 &ndash; L&ouml;sungsbedarf (Problem-Solution-Fit)</h2>
-          <ol start="23">
-            <li>"Eine App, die alle Klausurtermine meiner Kinder zentral b&uuml;ndelt, w&auml;re f&uuml;r mich hilfreich." (Likert 1&ndash;5)</li>
-            <li>Welche Funktionen w&auml;ren Ihnen am wichtigsten? (Mehrfachauswahl: zentrale Termin&uuml;bersicht / automatische Erinnerungen / Erkennung von &Uuml;berschneidungen / Lernzeit-Planung / Mehr-Kinder-Ansicht / Import aus Schul-Apps / Sonstiges)</li>
-            <li>"Ich w&auml;re bereit, f&uuml;r eine solche L&ouml;sung zu zahlen." (Likert 1&ndash;5)</li>
-            <li>Falls zahlungsbereit: Welches Preismodell f&auml;nden Sie angemessen? (einmalig / Abo monatlich / Abo j&auml;hrlich / kostenlos mit Zusatzfunktionen / wei&szlig; nicht)</li>
-            <li><strong>O-Ton (offen):</strong> Was m&uuml;sste eine ideale L&ouml;sung leisten, damit sie Ihren Alltag sp&uuml;rbar erleichtert?</li>
+          <ol start="5">
+            <li><strong>F5 (Pflicht, Einfachauswahl, Likert 1&ndash;5):</strong> &bdquo;Eine App, die alle Klausurtermine Ihrer Kinder zentral b&uuml;ndelt, w&auml;re f&uuml;r mich hilfreich.&ldquo; &ndash; 1 trifft &uuml;berhaupt nicht zu &hellip; 5 trifft voll zu. <em>(Zweck: H3/H5.)</em></li>
+            <li><strong>F6 (optional, offene Antwort):</strong> &bdquo;Was m&uuml;sste eine ideale L&ouml;sung leisten, damit sie Ihren Alltag sp&uuml;rbar erleichtert? (optional)&ldquo; <em>(Zweck: qualitativer O-Ton.)</em></li>
           </ol>
+        </section>
+
+        <section aria-labelledby="nicht-erhoben">
+          <h2 id="nicht-erhoben">Bewusst nicht erhoben: Zahlungsbereitschaft</h2>
+          <div class="notice">
+            <p>
+              Die <strong>Zahlungsbereitschaft</strong> (ehemalige H5-Preisfrage) wird in dieser
+              Kurzumfrage <strong>bewusst nicht</strong> erhoben. Eine abstrakte Preisfrage ohne
+              erlebbaren Produktnutzen liefert unzuverl&auml;ssige Angaben. Die Zahlungsbereitschaft
+              wird stattdessen gezielt in einer sp&auml;teren <strong>Testphase (Phase VI)</strong>
+              gepr&uuml;ft, sobald ein konkreter L&ouml;sungsentwurf vorliegt.
+            </p>
+          </div>
         </section>
 
         <section aria-labelledby="hinweis">
@@ -132,7 +134,8 @@
           <div class="notice">
             <p>
               Alle Fragen sind generisch formuliert und erheben keine echten personenbezogenen
-              Daten. Die Auswertung erfolgt unter
+              Daten. Vor dem Ausrollen erfolgt ein kurzer Pretest (1&ndash;2 Testpersonen:
+              Verst&auml;ndlichkeit, Dauer, fehlende Optionen). Die Auswertung erfolgt unter
               <a href="customer-evidence.html">Customer Evidence</a>.
             </p>
           </div>
