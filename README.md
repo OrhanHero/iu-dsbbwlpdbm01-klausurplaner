@@ -105,6 +105,7 @@ Umfragebogen (`docs/02`) ist das Erhebungsinstrument und **Teil von D2**.
 | [`data/survey_responses.csv`](data/survey_responses.csv) | Schema-/Datenschutzreferenz der Befragung (keine Einzeldatensätze) | Aggregatverweis |
 | [`data/survey_results_aggregated.csv`](data/survey_results_aggregated.csv) | Aggregierte Umfrageergebnisse je Frage (n=22, Zwischenstand) | Aktuell |
 | [`report/projektbericht.md`](report/projektbericht.md) | Entwurf finaler Projektbericht (7–10 S.) | Gliederung/Entwurf |
+| [`report/literatur.md`](report/literatur.md) | Literatur-Rechercheplan (6 Säulen, Campus-Suchbegriffe, Status) – Vorbereitung für das APA-Literaturverzeichnis | In Bearbeitung |
 | [`website/`](website/) | Statische Projekt-Doku-Website (HTML/CSS/JS) | Aktuell |
 
 ## Aktueller Status
