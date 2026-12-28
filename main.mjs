@@ -377,6 +377,7 @@ function settingsView() {
           <div class="storage-metric"><dt>Termine</dt><dd>${state.events.length}</dd></div>
         </dl>
         <p>Der Familienplan wird beim Speichern als JSON im Webspeicher des Browsers abgelegt. Er ist an dieses Browserprofil und diese Webadresse gebunden. Mit einer JSON-Sicherung kannst du ihn auf ein anderes Gerät übertragen.</p>
+        <div class="doc-hint"><p><strong>Einfach erklärt:</strong> Deine Daten bleiben nur auf diesem Gerät in diesem Browser. Es gibt kein Konto und kein Login. Öffnest du die App auf einem anderen Gerät (z. B. am Handy statt am Computer), ist der Plan dort zunächst leer. Zum Wechseln des Geräts oder Browsers: hier „JSON sichern“, die Datei auf das andere Gerät bringen und dort „JSON laden“. Löschst du die Browserdaten oder nutzt den privaten/Inkognito-Modus, können die Daten verloren gehen – vorher sichern.</p></div>
         <div class="actions">${button("JSON sichern", "backup", { small: true })}${button("JSON laden", "restore", { small: true })}</div>
       </section>
       <section class="panel">${panelHeader("Beispiele und Neustart")}
