@@ -101,10 +101,10 @@ Stress, dezentrale Informationen in uneinheitlichen Formaten.
 
 Anonymer Online-Fragebogen über Microsoft Forms, Ziel 20–40 anonyme Antworten
 von Eltern, Dauer ca. 2 Minuten. Keine personenbezogenen Daten. Bewusst
-verschlankt auf **genau eine Frage pro Abschnitt**: 6 Pflichtfragen (1 Screening
-+ 5 inhaltliche, je eine pro Abschnitt) plus eine optionale offene
-Abschlussfrage. Likert durchgängig als 5-stufige Einfachauswahl (1 = niedrig,
-5 = hoch). Fünf Abschnitte:
+verschlankt auf **genau eine Frage pro Abschnitt**: 6 Fragen (1 Screening-Frage
++ 5 inhaltliche, je eine pro Abschnitt), davon 5 Pflichtfragen plus eine
+optionale offene Abschlussfrage. Zustimmungsfragen als 5-stufige Bewertungsskala
+(1 = niedrig, 5 = hoch). Fünf Abschnitte:
 
 1. **Screening & Demografie** – F1: mindestens ein schulpflichtiges Kind?
    (Ja/Nein; bei "Nein" Umfrageende).

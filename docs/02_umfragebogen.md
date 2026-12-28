@@ -34,106 +34,108 @@ klar definierten Zweck. Dies folgt der Kursregel, dass ein guter Fragebogen
 - **Keine Doppelfragen** – je Frage genau ein Sachverhalt.
 - **Skalen eindeutig beschriftet**; Skalenrichtung über alle Likert-Fragen
   konsistent (1 = niedrig/negativ, 5 = hoch/positiv).
-- **"Anderes, und zwar:"**-Felder, um nicht vorgedachte Antworten zu erfassen.
+- **"Sonstiges"**-Optionen, um nicht vorgedachte Antworten zu erfassen.
 - Nach **konkretem Verhalten** fragen (F4 erhebt das tatsächliche heutige Vorgehen).
 - **Kurze Dauer** (~2 Minuten).
+- **Elterngerechte, einfache Sprache** – warm und verständlich statt akademisch,
+  durchgängig in der "Sie"-Form.
+
+---
+
+## So wird die Umfrage angelegt
+
+Der **Datei-Schnellimport** von Microsoft Forms ist für diese Umfrage
+ungeeignet: Er zerlegt Anleitungstext und Antwortoptionen fälschlich in eigene
+Fragen. Die 6 Fragen werden deshalb **manuell** in Forms angelegt. Die
+vollständige Schritt-für-Schritt-Anleitung (inklusive Fragetypen, Verzweigung
+und Teilen-Link) steht in `forms_anleitung.md`.
 
 ---
 
 ## Einleitungstext für Microsoft Forms (zum Kopieren)
 
-> Vielen Dank, dass Sie sich etwa zwei Minuten Zeit nehmen. Diese Umfrage ist Teil
-> einer studentischen Projektarbeit an der IU und untersucht, wie Eltern den
-> Überblick über Klausur- und Prüfungstermine ihrer Kinder behalten. Die Teilnahme
-> ist freiwillig und vollständig anonym: Es werden keine Namen, Adressen oder
-> sonstigen personenbezogenen Daten erhoben, weder von Ihnen noch von Ihren
-> Kindern. Ihre Antworten werden ausschließlich zusammengefasst ausgewertet. Es
-> gibt keine richtigen oder falschen Antworten – uns interessiert Ihre ehrliche
-> Einschätzung.
+> Vielen Dank, dass Sie sich rund zwei Minuten Zeit nehmen. Diese kurze, anonyme
+> Umfrage gehört zu einer Projektarbeit an der IU. Es geht darum, wie Eltern im
+> Schulalltag den Überblick über Klausur- und Prüfungstermine ihrer Kinder
+> behalten. Es werden keine persönlichen Daten erfasst – weder von Ihnen noch von
+> Ihren Kindern. Es gibt keine richtigen oder falschen Antworten.
 
 ---
 
-## Die 7 Fragen
+## Die 6 Fragen
 
 > **Pflichtfragen:** F1–F5 (eine pro Abschnitt). **Optional:** F6 (offene Frage).
-> Likert wird durchgängig als **5-stufige Einfachauswahl** umgesetzt
-> (Variante A), Skalenrichtung 1 = niedrig/negativ bis 5 = hoch/positiv.
+> Die Likert-Fragen (F3, F5) werden beim manuellen Anlegen in Forms als
+> **5-stufige Bewertung** umgesetzt (alternativ als 5-stufige Auswahl),
+> Skalenrichtung 1 = niedrig/negativ bis 5 = hoch/positiv.
 
 ### Abschnitt 1 – Screening & Demografie
 
-**F1 (Pflicht, Einfachauswahl):** "Haben Sie mindestens ein schulpflichtiges Kind?"
+**F1 (Pflicht, Auswahl):** "Haben Sie mindestens ein schulpflichtiges Kind?"
 
 - Ja
 - Nein
 
 _Screening-Hinweis: Bei Auswahl **"Nein"** endet die Umfrage. Diese Verzweigung
-muss in Forms nach dem Import **manuell** gesetzt werden ("Verzweigung
-hinzufügen" → bei "Nein" → "Ende des Formulars")._
+wird beim manuellen Anlegen in Forms gesetzt ("Verzweigung hinzufügen" → bei
+"Nein" → "Ende des Formulars"); siehe `forms_anleitung.md`._
 
 ### Abschnitt 2 – Ist-Zustand & Informationskanäle
 
-**F2 (Pflicht, Mehrfachauswahl):** "Über welche Kanäle erfahren Sie von
-Klausur-/Prüfungsterminen Ihrer Kinder? (Mehrfachauswahl möglich)"
+**F2 (Pflicht, Auswahl mit Mehrfachauswahl):** "Wie erfahren Sie normalerweise
+von Klausur- und Prüfungsterminen Ihrer Kinder? (Mehrfachauswahl möglich)"
 
-- Schul-App (z. B. Untis, SchoolFox)
-- Zettel & Hefte
-- mündlich vom Kind
-- Eltern-Chatgruppe
-- E-Mail der Schule
-- Anderes, und zwar: ___
+- Über eine Schul-App (z. B. Untis, SchoolFox)
+- Über Zettel oder Hefte
+- Mündlich vom Kind
+- Über eine Eltern-Chatgruppe
+- Per E-Mail von der Schule
+- Sonstiges
 
-_Zweck: H2 – dezentrale Informationskanäle._
+_Für die freie Angabe die integrierte Forms-Funktion "Option 'Sonstige'
+hinzufügen" nutzen. Zweck: H2 – dezentrale Informationskanäle._
 
 ### Abschnitt 3 – Schmerzpunkte & Belastung
 
-**F3 (Pflicht, Einfachauswahl, Likert 1–5):** "Die Organisation der Prüfungsphasen
-Ihrer Kinder verursacht bei mir Stress."
+**F3 (Pflicht, Bewertung 1–5):** "Wie sehr stimmen Sie zu: Die Organisation der
+Prüfungsphasen meiner Kinder stresst mich."
 
-- 1 – trifft überhaupt nicht zu
-- 2 – trifft eher nicht zu
-- 3 – teils/teils
-- 4 – trifft eher zu
-- 5 – trifft voll zu
+- Skala 1–5, 1 = stimme gar nicht zu, 5 = stimme voll zu
 
 _Zweck: H1/H4._
 
 ### Abschnitt 4 – Bisherige Ausweichlösungen & Defizite
 
-**F4 (Pflicht, Mehrfachauswahl):** "Wie behalten Sie die Klausurtermine heute im
-Blick? (Mehrfachauswahl möglich)"
+**F4 (Pflicht, Auswahl mit Mehrfachauswahl):** "Wie behalten Sie die
+Klausurtermine Ihrer Kinder aktuell im Blick? (Mehrfachauswahl möglich)"
 
-- manuelles Übertragen in den Familienkalender
-- Nachfragen bei den Kindern
-- Eltern-Chatgruppen
-- Schul-App
-- gar nicht
-- Anderes, und zwar: ___
+- Ich übertrage sie in den Familienkalender
+- Ich frage bei meinen Kindern nach
+- Über Eltern-Chatgruppen
+- Über eine Schul-App
+- Gar nicht
+- Sonstiges
 
-_Kombinationshinweis: Die Option **"gar nicht"** ist logisch nicht mit anderen
-Optionen kombinierbar. Forms erlaubt technisch keine automatische Ausschluss-
-regel bei Mehrfachauswahl; der Hinweis wird daher im Fragetext bzw. als
-Unterzeile ergänzt. Bei der Auswertung werden widersprüchliche Kombinationen
-(„gar nicht" + weitere) bereinigt._
-
-_Zweck: bestehende Lösung / Defizit (konkretes heutiges Verhalten)._
+_Für die freie Angabe die integrierte Forms-Funktion "Option 'Sonstige'
+hinzufügen" nutzen. Kombinationshinweis: Die Option **"Gar nicht"** ist logisch
+nicht mit anderen Optionen kombinierbar. Forms kennt dafür keine technische
+Ausschlussregel; der Hinweis dient nur der Auswertung, bei der widersprüchliche
+Kombinationen ("Gar nicht" + weitere) bereinigt werden. Zweck: bestehende Lösung
+/ Defizit (konkretes heutiges Verhalten)._
 
 ### Abschnitt 5 – Lösungsbedarf (Problem-Solution-Fit)
 
-**F5 (Pflicht, Einfachauswahl, Likert 1–5):** "Eine App, die alle Klausurtermine
-Ihrer Kinder zentral bündelt, wäre für mich hilfreich."
+**F5 (Pflicht, Bewertung 1–5):** "Wie sehr stimmen Sie zu: Eine App, die alle
+Klausurtermine meiner Kinder an einem Ort bündelt, wäre für mich hilfreich."
 
-- 1 – trifft überhaupt nicht zu
-- 2 – trifft eher nicht zu
-- 3 – teils/teils
-- 4 – trifft eher zu
-- 5 – trifft voll zu
+- Skala 1–5, 1 = stimme gar nicht zu, 5 = stimme voll zu
 
 _Zweck: H3/H5 (Lösungsbedarf). Skalenrichtung konsistent zu F3._
 
 ### Abschnitt 5 – optionaler O-Ton
 
-**F6 (optional, offene Antwort / Text lang):** "Was müsste eine ideale Lösung
-leisten, damit sie Ihren Alltag spürbar erleichtert? (optional)"
+**F6 (optional, Text lange Antwort):** "Gibt es etwas, das Ihnen den
+Familienalltag rund um Klausurtermine spürbar erleichtern würde? (optional)"
 
 _Zweck: qualitativer O-Ton zur Anreicherung der quantitativen Ergebnisse._
 
@@ -143,12 +145,12 @@ _Zweck: qualitativer O-Ton zur Anreicherung der quantitativen Ergebnisse._
 
 | Frage | CSV-Spalte | Fragetyp | Pflicht | Zweck / Hypothese |
 | --- | --- | --- | --- | --- |
-| F1 – schulpflichtiges Kind (Screening) | `q1_schulkind` | Einfachauswahl (Ja/Nein) | ja | Screening der Zielgruppe |
-| F2 – Informationskanäle | `q2_kanaele` | Mehrfachauswahl | ja | H2 (dezentrale Kanäle) |
-| F3 – Stress Organisation | `q3_stress_1_5` | Einfachauswahl, Likert 1–5 | ja | H1/H4 (Problem & Belastung) |
-| F4 – heutiges Vorgehen | `q4_heutige_loesung` | Mehrfachauswahl | ja | bestehende Lösung / Defizit |
-| F5 – App wäre hilfreich | `q5_app_hilfreich_1_5` | Einfachauswahl, Likert 1–5 | ja | H3/H5 (Lösungsbedarf) |
-| F6 – ideale Lösung (O-Ton) | `q6_ideale_loesung_offen` | offene Antwort (Text lang) | nein | qualitativer O-Ton |
+| F1 – schulpflichtiges Kind (Screening) | `q1_schulkind` | Auswahl (Ja/Nein) | ja | Screening der Zielgruppe |
+| F2 – Informationskanäle | `q2_kanaele` | Auswahl, Mehrfachauswahl | ja | H2 (dezentrale Kanäle) |
+| F3 – Stress Organisation | `q3_stress_1_5` | Bewertung 1–5 | ja | H1/H4 (Problem & Belastung) |
+| F4 – heutiges Vorgehen | `q4_heutige_loesung` | Auswahl, Mehrfachauswahl | ja | bestehende Lösung / Defizit |
+| F5 – App wäre hilfreich | `q5_app_hilfreich_1_5` | Bewertung 1–5 | ja | H3/H5 (Lösungsbedarf) |
+| F6 – ideale Lösung (O-Ton) | `q6_ideale_loesung_offen` | Text (lange Antwort) | nein | qualitativer O-Ton |
 
 > Die Spalten `respondent_id` und `zeitstempel` in `data/survey_responses.csv`
 > sind technische Felder (laufende ID, Antwortzeitpunkt) und keine Fragen.
@@ -179,7 +181,7 @@ Vor dem Ausrollen wird der Fragebogen mit **1–2 Testpersonen** geprüft:
       nicht-suggestiv?
 - [ ] **Dauer:** Bleibt die Bearbeitung bei ca. 2 Minuten?
 - [ ] **Fehlende Optionen:** Fehlt eine wichtige Antwortoption (Prüfung der
-      "Anderes, und zwar:"-Angaben)?
+      "Sonstiges"-Angaben)?
 - [ ] **Skalen:** Ist die Skalenrichtung (1–5) durchgängig verständlich?
 - [ ] **Verzweigung:** Funktioniert das Screening-Ende bei F1 = "Nein"?
 
