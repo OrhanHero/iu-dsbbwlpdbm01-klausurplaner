@@ -7,6 +7,7 @@
 
 - **Status:** Die Umfrage ist **live** und sammelt Antworten.
 - **Link zur Umfrage:** <https://forms.cloud.microsoft/e/PKc4b2K17L>
+- **Live-Ergebnisse (Zusammenfassung, nur aggregiert/anonym):** <https://forms.cloud.microsoft/Pages/AnalysisPage.aspx?AnalyzerToken=Nmch3F6oOjp7X7PQ1vWBAuY97cVG70fD&id=_skZ9LD3h02-6OjfshkMqwEzDRX6vXFIo1_ClgfPTMpURVg0RTZaME5LSkhVMFVEUEVQR01WTk1SVi4u>
 - **Ziel:** 20–40 **anonyme** Antworten von Eltern mit schulpflichtigen Kindern
   (insb. weiterführende Schulen).
 - **Methode:** anonymer Online-Fragebogen über **Microsoft Forms**.
