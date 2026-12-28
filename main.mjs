@@ -16,6 +16,7 @@ const views = {
   markt: "Markt & Wettbewerb",
   geschaeftsmodell: "Business Model Canvas",
   ki: "KI-Nutzung",
+  literatur: "Literatur",
 };
 const dateFormat = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "long", year: "numeric" });
 const headingDateFormat = new Intl.DateTimeFormat("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -475,8 +476,8 @@ function projektUmfrage() {
     "Methode: anonymer Online-Umfragebogen (Microsoft Forms), Dauer ca. 2 Minuten.",
     "Zweck: Validierung der Ausgangshypothesen H1–H5 (Problemrelevanz, Ursachen, Ausweichlösungen, Defizite, Lösungsbedarf).",
     "Anonymität & Datenschutz: Es werden keine personenbezogenen Daten (Name, Adresse, Geburtsdatum, Namen/Schulen realer Kinder) erhoben; die Antworten werden ausschließlich aggregiert ausgewertet.",
-    "Umfang: bewusst schlank gehalten – 7 Fragen (6 Pflicht plus eine optionale offene Frage). Ein guter Fragebogen enthält nicht möglichst viele, sondern gezielte Fragen und senkt so die Abbruchquote.",
-    "Skalen: Die Zustimmungsfragen nutzen eine 5-stufige Skala (1 = trifft überhaupt nicht zu, 5 = trifft voll zu).",
+    "Umfang: bewusst schlank gehalten – 7 Fragen (6 Pflicht plus eine optionale offene Frage). Ein guter Fragebogen enthält nicht möglichst viele, sondern gezielte Fragen und senkt so die Abbruchquote (vgl. Steiner & Benesch, 2021).",
+    "Skalen: Die Zustimmungsfragen nutzen eine 5-stufige Likert-Skala (1 = trifft überhaupt nicht zu, 5 = trifft voll zu) (vgl. Steiner & Benesch, 2021).",
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
   const fragenliste = [
@@ -550,7 +551,7 @@ function projektMarkt() {
     docPanel("Kategorie C – Substitute (analog & informell)", "", `<ul>${kategorieC}</ul>`) +
     docPanel("Business-Model-Typen / Marktlogik", "",
       `<table class="doc-table"><thead><tr><th scope="col">Analyseobjekt</th><th scope="col">Dominierendes Muster</th><th scope="col">Monetarisierung (Capture)</th></tr></thead><tbody>${marktlogik}</tbody></table>
-       <p class="doc-note">Kursmuster: Subscription, Freemium, Werbe-/Hidden Revenue, Long Tail und Lock-in. DVC-Hinweis: In Kategorie A fällt das Capture auf der Schulseite an, während der Wert bei Eltern und Schülern entsteht.</p>`) +
+       <p class="doc-note">Kursmuster: Subscription, Freemium, Werbe-/Hidden Revenue, Long Tail und Lock-in (vgl. Gassmann, Frankenberger &amp; Choudury, 2021). DVC-Hinweis: In Kategorie A fällt das Capture auf der Schulseite an, während der Wert bei Eltern und Schülern entsteht.</p>`) +
     docPanel("Value-Proposition-Vergleich", "",
       `<table class="doc-table"><thead><tr><th scope="col">Angebot</th><th scope="col">elternzentriert?</th><th scope="col">Schul-/Lernbezug?</th><th scope="col">kind-/app-übergreifend?</th></tr></thead><tbody>${vergleich}</tbody></table>`) +
     docPanel("Opportunity", "als Hypothese, noch nicht validiert",
@@ -560,7 +561,7 @@ function projektMarkt() {
 function projektBMC() {
   const felder = [
     ["Customer Segments", "Eltern mit schulpflichtigen Kindern (insb. weiterführende Schulen); besonders relevant: Haushalte mit mehreren Kindern und/oder berufstätige Eltern."],
-    ["Value Proposition", "Zentrale, elternorientierte Übersicht aller Klausurtermine, Lernumfänge und Überschneidungen – weniger organisatorischer Stress, rechtzeitige Vorbereitung, keine kurzfristig übersehenen Termine."],
+    ["Value Proposition", "Zentrale, elternorientierte Übersicht aller Klausurtermine, Lernumfänge und Überschneidungen – weniger organisatorischer Stress, rechtzeitige Vorbereitung, keine kurzfristig übersehenen Termine (vgl. Osterwalder, Pigneur, Bernarda & Smith, 2014)."],
     ["Channels", "App-Stores, Elternnetzwerke sowie ggf. Kooperationen mit Schulen/Elternvertretungen."],
     ["Customer Relationships", "Self-Service mit proaktiven Erinnerungen; vertrauensbasiert über Datenschutz und Anonymität."],
     ["Key Activities", "Bündelung von Terminen aus mehreren Kanälen, automatische Erinnerungen, Erkennung von Überschneidungen, Mehr-Kinder-Ansicht; Hypothese: Import/Abgleich aus bestehenden Schul-Apps (technische Machbarkeit noch zu prüfen)."],
@@ -572,7 +573,7 @@ function projektBMC() {
 
   return page("Business Model Canvas", "Deliverable 4 – BMC v1.0") +
     `<section class="panel"><div class="doc-content">
-       <div class="doc-hint"><p>Business Model Canvas v1.0 – entstanden VOR der Datenerhebung. Alle Einträge sind Hypothesen, noch nicht validiert.</p></div>
+       <div class="doc-hint"><p>Business Model Canvas v1.0 – entstanden VOR der Datenerhebung (vgl. Osterwalder &amp; Pigneur, 2011). Alle Einträge sind Hypothesen, noch nicht validiert.</p></div>
        <div class="bmc-grid">${felder}</div>
      </div></section>`;
 }
@@ -599,10 +600,27 @@ function projektKI() {
       `<div class="doc-hint"><p>Wird am Projektende ausgefüllt.</p></div>`);
 }
 
+function projektLiteratur() {
+  const quellen = [
+    "DAK. (2025). Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag). Statista.",
+    "Gassmann, O., Frankenberger, K. & Choudury, M. (2021). Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator (3., überarb. u. erw. Aufl.). Hanser.",
+    "Osterwalder, A. & Pigneur, Y. (2011). Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer. Campus.",
+    "Osterwalder, A., Pigneur, Y., Bernarda, G. & Smith, A. (2014). Value Proposition Design: How to Create Products and Services Customers Want. Wiley.",
+    "Statista Market Insights. (2026). App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030. Statista.",
+    "Steiner, E. & Benesch, M. (2021). Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung (5., aktual. u. überarb. Aufl.). facultas.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  return page("Literatur", "Grundlagen- und Marktquellen · APA (IU-Format)") +
+    docPanel("Literaturverzeichnis", "", `<ul>${quellen}</ul>`) +
+    docPanel("Hinweis zum Zitierformat", "",
+      `<div class="doc-hint"><p>Die Quellen sind nach APA im IU-Format angegeben; bei Online-Quellen wird nach IU-Vorgabe kein Abrufdatum genannt. Aufgenommen sind die Grundlagenquellen; die eigenen Umfragedaten sind Primärdaten (Anhang) und keine Fremdquelle.</p></div>`);
+}
+
 function render() {
   const pages = {
     uebersicht: dashboard, kalender: calendar, termine: appointments, kinder: childrenView, daten: settingsView,
     projekt: projektDoku, problem: projektProblem, umfrage: projektUmfrage, markt: projektMarkt, geschaeftsmodell: projektBMC, ki: projektKI,
+    literatur: projektLiteratur,
   };
   day = localDate();
   const topbarDate = document.querySelector("#topbar-date");
