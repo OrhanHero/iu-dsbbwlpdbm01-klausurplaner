@@ -16,6 +16,7 @@ const views = {
   markt: "Markt & Wettbewerb",
   geschaeftsmodell: "Business Model Canvas",
   ki: "KI-Nutzung",
+  literatur: "Literatur",
 };
 const dateFormat = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "long", year: "numeric" });
 const headingDateFormat = new Intl.DateTimeFormat("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -599,10 +600,27 @@ function projektKI() {
       `<div class="doc-hint"><p>Wird am Projektende ausgefüllt.</p></div>`);
 }
 
+function projektLiteratur() {
+  const quellen = [
+    "DAK. (2025). Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag). Statista.",
+    "Gassmann, O., Frankenberger, K. & Choudury, M. (2021). Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator (3., überarb. u. erw. Aufl.). Hanser.",
+    "Osterwalder, A. & Pigneur, Y. (2011). Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer. Campus.",
+    "Osterwalder, A., Pigneur, Y., Bernarda, G. & Smith, A. (2014). Value Proposition Design: How to Create Products and Services Customers Want. Wiley.",
+    "Statista Market Insights. (2026). App-Markt Bildung: Umsatz, Nutzer und Downloads in Deutschland 2017–2030. Statista.",
+    "Steiner, E. & Benesch, M. (2021). Der Fragebogen: Von der Forschungsidee zur SPSS-Auswertung (5., aktual. u. überarb. Aufl.). facultas.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
+  return page("Literatur", "Grundlagen- und Marktquellen · APA (IU-Format)") +
+    docPanel("Literaturverzeichnis", "", `<ul>${quellen}</ul>`) +
+    docPanel("Hinweis zum Zitierformat", "",
+      `<div class="doc-hint"><p>Die Quellen sind nach APA im IU-Format angegeben; bei Online-Quellen wird nach IU-Vorgabe kein Abrufdatum genannt. Aufgenommen sind die Grundlagenquellen; die eigenen Umfragedaten sind Primärdaten (Anhang) und keine Fremdquelle.</p></div>`);
+}
+
 function render() {
   const pages = {
     uebersicht: dashboard, kalender: calendar, termine: appointments, kinder: childrenView, daten: settingsView,
     projekt: projektDoku, problem: projektProblem, umfrage: projektUmfrage, markt: projektMarkt, geschaeftsmodell: projektBMC, ki: projektKI,
+    literatur: projektLiteratur,
   };
   day = localDate();
   const topbarDate = document.querySelector("#topbar-date");
