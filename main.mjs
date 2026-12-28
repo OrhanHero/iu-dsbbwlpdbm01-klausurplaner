@@ -475,7 +475,7 @@ function projektUmfrage() {
     "Methode: anonymer Online-Umfragebogen (Microsoft Forms), Dauer ca. 2 Minuten.",
     "Zweck: Validierung der Ausgangshypothesen H1–H5 (Problemrelevanz, Ursachen, Ausweichlösungen, Defizite, Lösungsbedarf).",
     "Anonymität & Datenschutz: Es werden keine personenbezogenen Daten (Name, Adresse, Geburtsdatum, Namen/Schulen realer Kinder) erhoben; die Antworten werden ausschließlich aggregiert ausgewertet.",
-    "Umfang: bewusst verschlankt auf genau eine Frage pro Abschnitt (6 Pflichtfragen) plus eine optionale offene Frage – ein guter Fragebogen enthält nicht möglichst viele, sondern gezielte Fragen und senkt so die Abbruchquote.",
+    "Umfang: bewusst schlank gehalten – 7 Fragen (6 Pflicht plus eine optionale offene Frage). Ein guter Fragebogen enthält nicht möglichst viele, sondern gezielte Fragen und senkt so die Abbruchquote.",
     "Skalen: Die Zustimmungsfragen nutzen eine 5-stufige Skala (1 = trifft überhaupt nicht zu, 5 = trifft voll zu).",
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
@@ -484,18 +484,19 @@ function projektUmfrage() {
     'Abschnitt 2 – Informationskanäle (Pflicht, Mehrfachauswahl): "Wie erfahren Sie normalerweise von Klausur- und Prüfungsterminen Ihrer Kinder?" (Schul-App z. B. Untis/SchoolFox / Zettel oder Hefte / mündlich vom Kind / Eltern-Chatgruppe / E-Mail der Schule / Sonstiges) — Zweck: H2 (dezentrale Kanäle).',
     'Abschnitt 3 – Belastung (Pflicht, Bewertung 1–5): "Wie sehr stimmen Sie zu: Die Organisation der Prüfungsphasen meiner Kinder stresst mich." (1 = stimme gar nicht zu, 5 = stimme voll zu) — Zweck: H1/H4.',
     'Abschnitt 4 – Heutiges Vorgehen (Pflicht, Mehrfachauswahl): "Wie behalten Sie die Klausurtermine Ihrer Kinder aktuell im Blick?" (in den Familienkalender übertragen / bei den Kindern nachfragen / Eltern-Chatgruppen / Schul-App / gar nicht / Sonstiges) — Zweck: bestehende Lösung/Defizit.',
-    'Abschnitt 5 – Lösungsbedarf (Pflicht, Bewertung 1–5): "Wie sehr stimmen Sie zu: Eine App, die alle Klausurtermine meiner Kinder an einem Ort bündelt, wäre für mich hilfreich." (1 = stimme gar nicht zu, 5 = stimme voll zu) — Zweck: H3/H5.',
-    'Optional (offene Antwort): "Gibt es etwas, das Ihnen den Familienalltag rund um Klausurtermine spürbar erleichtern würde?" — Zweck: qualitativer O-Ton.',
+    'Abschnitt 5 – Lösungsbedarf (Pflicht, Bewertung 1–5): "Wie sehr stimmen Sie zu: Eine App, die alle Klausurtermine meiner Kinder an einem Ort bündelt, wäre für mich hilfreich." (1 = stimme gar nicht zu, 5 = stimme voll zu) — Zweck: H5a (Nutzungsbereitschaft).',
+    'Abschnitt 5 – Zahlungsbereitschaft (Pflicht, Auswahl): "Haben Sie schon einmal Geld für eine App oder ein Hilfsmittel zur Familien- oder Lernorganisation ausgegeben?" (Ja / Nein / Weiß nicht) — Zweck: H5b (verhaltensnahe Zahlungsbereitschaft).',
+    'Optional (offene Antwort): "Was müsste eine ideale Lösung leisten? (optional)" — Zweck: qualitativer O-Ton.',
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
   return page("Umfrage", "Teil von Deliverable 2 – Umfragebogen & Befragungskonzept") +
     docPanel("Umfrage ist live", "Status: die Umfrage sammelt aktuell anonyme Antworten.",
       `<div class="doc-content"><p><a class="button button-primary" href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">Zur Umfrage (Microsoft Forms)</a></p><p>Direktlink: <a href="https://forms.cloud.microsoft/e/PKc4b2K17L" target="_blank" rel="noopener noreferrer">forms.cloud.microsoft/e/PKc4b2K17L</a></p></div>`) +
     docPanel("Befragungskonzept", "", `<ul>${konzept}</ul>`) +
-    docPanel("Fragenkatalog", "6 Fragen – je eine pro Abschnitt, davon 5 Pflicht plus eine optionale offene Frage",
+    docPanel("Fragenkatalog", "7 Fragen, davon 6 Pflicht plus eine optionale offene Frage",
       `<ul class="doc-questions">${fragenliste}</ul>`) +
-    docPanel("Bewusst nicht erhoben", "",
-      `<div class="doc-content"><p>Die Zahlungsbereitschaft wird in dieser Kurzumfrage bewusst nicht erhoben, sondern erst in einer späteren Testphase (Phase VI) gezielt geprüft, um die Umfrage kurz und die Abbruchquote niedrig zu halten.</p></div>`) +
+    docPanel("Hinweis zur Zahlungsbereitschaft", "",
+      `<div class="doc-content"><p>Die Zahlungsbereitschaft wird verhaltensnah über Frage 6 erhoben (tatsächliches früheres Zahlungsverhalten), weil das methodisch zuverlässiger ist als eine abstrakte Preisfrage. Eine konkrete Preis-/Produkttest-Erhebung ist für eine spätere Testphase (Phase VI, z. B. Fake-Door- oder Preisexperiment) vorgesehen.</p></div>`) +
     `<section class="panel"><div class="doc-content"><div class="doc-hint"><p>Ergebnisse (Customer Evidence) folgen nach der Datenerhebung. Es liegen noch KEINE echten Umfragedaten vor (IU-Regel: keine synthetischen Primärdaten).</p></div></div></section>`;
 }
 
