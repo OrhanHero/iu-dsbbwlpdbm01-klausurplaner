@@ -1537,6 +1537,13 @@ dialog::backdrop {
     gap: 0.12rem;
   }
 
+  .nav-section {
+    grid-column: 1 / -1;
+    margin: 0.5rem 0 0.1rem;
+    padding: 0.4rem 0.1rem 0.15rem;
+    text-align: left;
+  }
+
   .nav-button {
     width: 100%;
     justify-content: center;
