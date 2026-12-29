@@ -1535,6 +1535,7 @@ dialog::backdrop {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.32fr);
     gap: 0.12rem;
+    align-items: stretch;
   }
 
   .nav-section {
@@ -1546,7 +1547,8 @@ dialog::backdrop {
 
   .nav-button {
     width: 100%;
-    justify-content: center;
+    height: 100%;
+    justify-content: flex-start;
     min-height: 2.65rem;
     padding: 0.34rem 0.22rem;
     border-radius: 0.48rem;
