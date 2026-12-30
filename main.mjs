@@ -511,7 +511,7 @@ function projektMarkt() {
     "Schulmanager Online (schulmanager-online.de): modulare Plattform für Schulen mit nach eigenen Angaben über 4.000 Schulen und 33 Modulen; relevant u. a. das Modul \u201EKlassenarbeiten – Alle Klassenarbeiten auf einen Blick\u201C und ein zentraler Kalender. Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
     "Sdui (sdui.de): Teil von \u201ESeven Education\u201C, positioniert als vernetzte Bildungsplattform in drei Suites (Schulverwaltung; Kommunikation; Lernmanagement), DSGVO-konform; belegte B2B-Beispiele: Saarland (OSS-Messenger auf Sdui-Basis) und Stadt Solingen (Empfehlung als Standard). Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
     "SchoolFox (foxeducation.com/schoolfox): Schulkommunikations-App mit digitalem Klassenbuch, Zahlungsmanagement FoxPay sowie Übersetzung in über 46 Sprachen. Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
-    "WebUntis / Untis: schulzentrierte Stundenplan- und Klassenbuch-Software; konkretes Preis-/Lizenzmodell als Annahme (Hypothese, noch nicht validiert – Quelle während der Recherche nicht erreichbar).",
+    "WebUntis / Untis (untis.com): schulzentrierte Plattform für Schulen, Schulträger und Länder mit Stunden-/Vertretungsplanung, Klassenbuch, Schulkommunikation, Schulverwaltung sowie Termin-/Ressourcen- und Zahlungsverwaltung. Das Geschäftsmodell ist B2B-Lizenzierung (Kunde ist die Schule bzw. der Träger); für Erziehungsberechtigte ist die Nutzung kostenlos, der Zugang wird über die bestehende Schullizenz freigeschaltet. Konkrete Lizenzpreise werden öffentlich nicht beziffert; die genaue Preis-/Tarifstruktur bleibt daher Annahme (noch nicht validiert). Quelle: Anbieter-Website untis.com, abgerufen im Projektverlauf.",
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
   const kategorieB = [
@@ -531,7 +531,7 @@ function projektMarkt() {
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
   const marktlogik = [
-    ["WebUntis / Untis", "B2B-Lizenz / SaaS-Abo, Lock-in", "Lizenz-/Abo-Erlöse von Schulen (konkret: Annahme, noch nicht validiert)"],
+    ["WebUntis / Untis", "B2B-Lizenz / SaaS-Plattform, Lock-in", "Lizenz-/Vertragsmodelle mit Schulen/Trägern/Ländern; für Eltern kostenlos (konkrete Preise: Annahme, noch nicht validiert)"],
     ["SchoolFox", "B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay)", "Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement"],
     ["Sdui", "B2B-SaaS-Plattform, Lock-in", "Lizenz-/Vertragsmodelle mit Schulen, Kommunen, Ministerien"],
     ["Schulmanager Online", "B2B-SaaS, modular (Baukasten), Lock-in / Long Tail", "Lizenz je Schule; modular zubuchbar, kostenlos testbar"],
