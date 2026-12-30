@@ -231,8 +231,8 @@ Kunde ist die Schule/der Schulträger; Eltern sind nur Endnutzer.
 Kunde ist die Familie; generische Terminkoordination ohne Schulbezug.
 
 - **TimeTree:** geteilter Kalender, Freemium; Gratis-Version werbefinanziert,
-  Premium 4,49 USD/Monat bzw. 44,99 USD/Jahr (erster Monat gratis; Preise
-  regionsabhängig) mit werbefreier Nutzung, Dateianhängen, Event-Priorisierung,
+  Premium 2,99 €/Monat (erster Monat gratis; Quelle: App Store (DE)) mit
+  werbefreier Nutzung, Dateianhängen, Event-Priorisierung,
   vertikaler Ansicht, dediziertem Support.
 - **Google/Apple Familienkalender:** Teil der Plattform-Ökosysteme, für Endnutzer
   kostenlos; Monetarisierung indirekt über Ökosystem/Gerätebindung (branchenüblich
