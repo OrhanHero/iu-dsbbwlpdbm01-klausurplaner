@@ -220,11 +220,12 @@ Kunde ist die Schule/der Schulträger; Eltern sind nur Endnutzer.
   Abwesenheitsorganisation, Videokonferenzen, DSGVO-Cloud), Übersetzung in 46+
   Sprachen, App in 26 Systemsprachen, FoxPay als Zahlungsmanagement;
   Schwesterprodukt KidsFox für Kitas.
-- **WebUntis / Untis:** schulzentrierte Stundenplan-/Klassenbuch-Software,
-  Eltern-Ansichten oft passiv/eingeschränkt, Klausur-Module lizenzabhängig oft
-  nicht freigeschaltet. _Anbieter-Website während der Recherche nicht erreichbar;
-  Preis-/Lizenzdetails sind Annahme (Hypothese, noch nicht validiert – Quelle
-  nicht verifiziert)._
+- **WebUntis / Untis** (untis.com): schulzentrierte B2B-Plattform für Schulen,
+  Schulträger und Länder (Stunden-/Vertretungsplanung, Klassenbuch,
+  Schulkommunikation, Schulverwaltung). Für Erziehungsberechtigte kostenlos, Zugang
+  über die Schullizenz. Konkrete Lizenzpreise öffentlich nicht beziffert; genaue
+  Preis-/Tarifstruktur bleibt Annahme (noch nicht validiert). _Quelle:
+  Anbieter-Website untis.com, abgerufen im Projektverlauf._
 
 ### Kategorie B – Indirekte B2C-Familien-Apps
 

@@ -129,3 +129,21 @@ Dieses Dokument ist eine **Quellensammlung** zu Eltern- und Schul-Apps für den
 deutschen Markt. Es dient als Primärquellen-Beleg; die inhaltliche Analyse und
 Einordnung dieser Angebote als Geschäftsmodelle erfolgt in
 [`docs/04_market_landscape.md`](04_market_landscape.md) (Deliverable 3).
+
+---
+
+## 5. Untis – Recherche zur Kostenfreiheit für Eltern (nur Recherche, nicht als Zitat im Bericht verwendet)
+
+Diese Notiz dokumentiert die Belegführung dafür, dass die Nutzung der Untis-Plattform für Erziehungsberechtigte kostenlos ist. Sie dient ausschließlich als interne Recherchegrundlage und wird bewusst NICHT als Zitat bzw. Literaturverzeichnis-Eintrag in den Projektbericht übernommen.
+
+Kombinierte Primärquellen-Beweisführung aus drei offiziellen Herstellerdokumenten der Untis GmbH (Stockerau, Österreich):
+
+1. **Vertragspartei & Vergütungsmodell (AGB der Untis GmbH):** Die Bereitstellung und Vergütung der Untis-Plattform ist ausschließlich im B2B/B2G-Verhältnis mit Schulen, Schulträgern und Ländern geregelt (jährliche Vorauszahlung durch den institutionellen Kunden, kein Endkunden-Vertragsverhältnis mit Eltern).
+2. **Explizite Kostenfreiheit der mobilen Nutzung (Produktseite):** Auf der offiziellen Produktseite „Untis App: Stundenplan & Schulalltag am Handy" bestätigt der Hersteller, dass die App für Schüler:innen, Lehrkräfte und Erziehungsberechtigte kostenlos ist.
+3. **Bereitstellung & Zugang ohne eigenen Bezahlvorgang (offizielle Dokumentation):** Im Untis Hilfe Center zur Registrierung für Erziehungsberechtigte ist dokumentiert, dass Elternkonten administrativ über die Schullizenz (Verknüpfung der in den Schulstammdaten hinterlegten E-Mail-Adresse) freigeschaltet werden, ohne dass ein Kauf- oder Abonnementprozess durch die Erziehungsberechtigten stattfindet.
+
+Zitierfähige Quellenübersicht (APA-7-Format, als Recherche-Referenz):
+
+- Untis GmbH. (o. D.). Allgemeine Geschäftsbedingungen. Abgerufen am 30. Dezember 2026, von untis.at
+- Untis GmbH. (o. D.). Untis App: Stundenplan & Schulalltag am Handy. Abgerufen am 30. Dezember 2026, von untis.at
+- Untis GmbH. (2026, 22. Dezember). Registrierung für Erziehungsberechtigte. Untis Hilfe Center. Abgerufen am 30. Dezember 2026, von https://help.untis.com/hc/de/articles/360015611339-Registrierung-f%C3%BCr-Erziehungsberechtigte

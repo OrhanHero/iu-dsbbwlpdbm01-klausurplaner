@@ -78,12 +78,15 @@ app-übergreifende Klausurbündelung.
   bündelt; integrierte Übersetzung in über 46 Sprachen, App in 26 Systemsprachen.
   Schwesterprodukt KidsFox adressiert Kitas. _Quelle: Anbieter-Website, abgerufen
   im Projektverlauf._
-- **WebUntis / Untis**: schulzentrierte Stundenplan- und Klassenbuch-Software mit
-  Eltern-Ansichten, die oft passiv oder eingeschränkt sind; Klausur-Module sind
-  lizenzabhängig häufig nicht freigeschaltet. _Hinweis: Die Anbieter-Website war
-  während der Recherche nicht erreichbar. Alle darüber hinausgehenden Aussagen
-  (konkretes Preis-/Lizenzmodell) sind daher als **Annahme (Hypothese, noch nicht
-  validiert – Quelle nicht verifiziert)** zu verstehen._
+- **WebUntis / Untis** (untis.com): schulzentrierte Plattform für Schulen,
+  Schulträger und Länder mit Stunden-/Vertretungsplanung, Klassenbuch,
+  Schulkommunikation, Schulverwaltung sowie Termin-/Ressourcen- und
+  Zahlungsverwaltung. Das Geschäftsmodell ist **B2B-Lizenzierung** (Kunde ist die
+  Schule bzw. der Träger); für Erziehungsberechtigte ist die Nutzung kostenlos,
+  der Zugang wird über die bestehende Schullizenz freigeschaltet. Konkrete
+  Lizenzpreise werden öffentlich nicht beziffert (keine frei zugängliche
+  Preisliste); die genaue Preis-/Tarifstruktur bleibt daher **Annahme (noch nicht
+  validiert)**. _Quelle: Anbieter-Website untis.com, abgerufen im Projektverlauf._
 
 Die Value Proposition dieser Kategorie ist durchweg **schul- bzw.
 institutionszentriert**: Verwaltung, Kommunikation und Organisation auf
@@ -347,7 +350,7 @@ Muster und seinem Monetarisierungsort ("Capture") zu.
 
 | Analyseobjekt | Dominierendes Geschäftsmodell-Muster | Marktlogik / Monetarisierung (Capture) |
 | --- | --- | --- |
-| WebUntis / Untis | B2B-Lizenz / SaaS-Abo, Lock-in | Lizenz-/Abo-Erlöse von Schulen (konkret: _Annahme, noch nicht validiert_) |
+| WebUntis / Untis | B2B-Lizenz / SaaS-Plattform, Lock-in | Lizenz-/Vertragsmodelle mit Schulen/Trägern/Ländern; für Eltern kostenlos (konkrete Preise: _Annahme, noch nicht validiert_) |
 | SchoolFox | B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay) | Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement (Bargeld/Überweisung wird Schüler:innen zugeordnet) |
 | Sdui | B2B-SaaS-Plattform, Lock-in | Lizenz-/Vertragsmodelle mit Schulen, Kommunen, Ministerien |
 | Schulmanager Online | B2B-SaaS, modular (Baukasten), Lock-in | Lizenz je Schule; modular zubuchbar, kostenlos testbar |
