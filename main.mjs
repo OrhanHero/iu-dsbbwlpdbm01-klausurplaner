@@ -523,6 +523,13 @@ function projektMarkt() {
     "Analoge Wandkalender, Hausaufgabenhefte, WhatsApp-Elterngruppen, Kühlschranknotizen: etablierte Verhaltensweisen ohne eigentliches Geschäftsmodell und ohne Monetarisierung.",
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
+  const kategorieD = [
+    "SchulPlaner (Eltern-Modus): Schüler-/Eltern-App für Stundenplan, Hausaufgaben, Noten und Prüfungen; über den Eltern-Modus erhalten Eltern Einblick in die Schulorganisation ihrer Kinder inkl. Geschwister-Unterstützung. Grundfunktionen kostenlos (werbefinanziert); SchulPlaner Pro 1,99 €/Monat, 7,99 €/Jahr oder 22,99 € einmalig (Lifetime). Elternnah, aber an das Kind-Gerät / iCloud gebunden und auf das Apple-Ökosystem beschränkt. Quelle: Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf.",
+    "FamilyPlan: elternzentrierter Familienplaner, der Termine, Aktivitäten und Aufgaben pro Kind in einem gemeinsamen Kalender bündelt. Kostenlos ladbar mit optionalem Premium-Abo; FamilyPlan Premium 3,99 €/Monat oder 39,99 €/Jahr (Familienpreis), 30 Tage gratis. Bündelt bereits Termine pro Kind, ist aber ein Voll-Familienkalender ohne schul- oder klausurspezifische Logik. Quelle: Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf.",
+    "FamilyWall: elternzentrierte Familien-App mit gemeinsamem Kalender und Zusatzfunktionen (Aufgaben, Einkauf, Standort); Termine pro Familienmitglied/Kind an einem Ort. Kostenlose Basis mit optionalem Premium-Abo; FamilyWall Premium 4,99 €/Monat oder 39,99 €/Jahr, nach 30 Tagen gratis. Elternzentriert und kind-bündelnd, aber ebenfalls ein generischer Voll-Familienkalender ohne Klausur-/Lernfokus. Quelle: Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf.",
+    "Schulplaner von Dal Cin: Schulplaner-App für Stundenplan, Hausaufgaben, Noten und Prüfungen; mehrere Kinderprofile anlegbar, sodass Eltern mehrere Kinder abbilden können. Kostenlos (werbefinanziert) mit optionalen In-App-Käufen (Beträge variieren). Erlaubt mehrere Kinder, ist aber gerätegebunden auf Android. Quelle: Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf.",
+  ].map((item) => `<li>${text(item)}</li>`).join("");
+
   const marktlogik = [
     ["WebUntis / Untis", "B2B-Lizenz / SaaS-Abo, Lock-in", "Lizenz-/Abo-Erlöse von Schulen (konkret: Annahme, noch nicht validiert)"],
     ["SchoolFox", "B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay)", "Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement"],
@@ -530,6 +537,10 @@ function projektMarkt() {
     ["Schulmanager Online", "B2B-SaaS, modular (Baukasten), Lock-in / Long Tail", "Lizenz je Schule; modular zubuchbar, kostenlos testbar"],
     ["TimeTree", "Freemium + werbefinanziert", "Werbung (Gratis) + Premium-Abo (4,49 USD/Monat bzw. 44,99 USD/Jahr)"],
     ["Google/Apple Familienkalender", "Plattform / Ökosystem, Hidden Revenue, Lock-in", "Indirekt über Gerätebindung und Ökosystem (für Endnutzer kostenlos)"],
+    ["SchulPlaner (Eltern-Modus)", "Freemium + werbefinanziert", "Werbung (Gratis) + Pro-Kauf (1,99 €/Monat, 7,99 €/Jahr oder 22,99 € Lifetime)"],
+    ["FamilyPlan", "Freemium + Abo", "Premium-Abo (3,99 €/Monat oder 39,99 €/Jahr, Familienpreis)"],
+    ["FamilyWall", "Freemium + Abo", "Premium-Abo (4,99 €/Monat oder 39,99 €/Jahr)"],
+    ["Schulplaner von Dal Cin", "Freemium + werbefinanziert", "Werbung (Gratis) + optionale In-App-Käufe (Beträge variieren)"],
     ["Substitute (analog/informell)", "Kein Geschäftsmodell", "Keine Monetarisierung"],
   ].map(([objekt, muster, capture]) => `<tr><td>${text(objekt)}</td><td>${text(muster)}</td><td>${text(capture)}</td></tr>`).join("");
 
@@ -537,6 +548,7 @@ function projektMarkt() {
     ["Kategorie A (B2B-Schul-Apps)", "nein", "ja", "nein"],
     ["Kategorie B (B2C-Familien-Apps)", "ja", "nein", "nein"],
     ["Kategorie C (Substitute)", "ja", "teilweise", "nein"],
+    ["Kategorie D (Eltern-/Familien-Schulplaner)", "ja", "teilweise", "teilweise (pro Kind, nicht app-übergreifend)"],
     ["Geplante Lösung (Klausurplaner)", "ja", "ja", "ja"],
   ].map(([objekt, eltern, schul, uebergreifend]) => `<tr><td>${text(objekt)}</td><td>${text(eltern)}</td><td>${text(schul)}</td><td>${text(uebergreifend)}</td></tr>`).join("");
 
@@ -554,13 +566,17 @@ function projektMarkt() {
     docPanel("Kategorie A – Direkte B2B-Schul-Apps", "WebUntis, SchoolFox, Sdui, Schulmanager Online", `<ul>${kategorieA}</ul>`) +
     docPanel("Kategorie B – Indirekte B2C-Familien-Apps", "TimeTree, Google-/Apple-Familienkalender", `<ul>${kategorieB}</ul>`) +
     docPanel("Kategorie C – Substitute (analog & informell)", "", `<ul>${kategorieC}</ul>`) +
+    docPanel("Kategorie D – Eltern-/Familien-Schulplaner", "SchulPlaner (Eltern-Modus), FamilyPlan, FamilyWall, Schulplaner von Dal Cin",
+      `<p>Elternzentrierte Planer, die Termine pro Kind bündeln, und damit die thematisch nächsten Wettbewerber. Preise in Euro, Store-Region Deutschland.</p>
+       <ul>${kategorieD}</ul>
+       <p class="doc-note">Opportunity-Hinweis (noch nicht validiert): Diese elternzentrierten Planer bündeln bereits Termine pro Kind, doch keiner kombiniert zugleich eine kindübergreifende Kollisions-Erkennung von Klausurterminen, einen Prüfungsvorbereitungs-Fokus und Unabhängigkeit von Schul-IT und Kind-Gerät. Das ist eine noch nicht validierte Opportunity.</p>`) +
     docPanel("Business-Model-Typen / Marktlogik", "",
       `<table class="doc-table"><thead><tr><th scope="col">Analyseobjekt</th><th scope="col">Dominierendes Muster</th><th scope="col">Monetarisierung (Capture)</th></tr></thead><tbody>${marktlogik}</tbody></table>
        <p class="doc-note">Kursmuster: Subscription, Freemium, Werbe-/Hidden Revenue, Long Tail und Lock-in (vgl. Gassmann, Frankenberger &amp; Choudury, 2021). DVC-Hinweis: In Kategorie A fällt das Capture auf der Schulseite an, während der Wert bei Eltern und Schülern entsteht.</p>`) +
     docPanel("Value-Proposition-Vergleich", "",
       `<table class="doc-table"><thead><tr><th scope="col">Angebot</th><th scope="col">elternzentriert?</th><th scope="col">Schul-/Lernbezug?</th><th scope="col">kind-/app-übergreifend?</th></tr></thead><tbody>${vergleich}</tbody></table>`) +
     docPanel("Opportunity", "als Hypothese, noch nicht validiert",
-      `<div class="doc-hint"><p>Opportunity-Hypothese (noch nicht validiert): elternzentrierte, schul- und app-übergreifende Bündelung der Klausur- und Lerntermine über mehrere Kinder hinweg – inklusive Erkennung von Überschneidungen und proaktiver Erinnerung an Vorbereitungszeiten.</p></div>`);
+      `<div class="doc-hint"><p>Opportunity-Hypothese (noch nicht validiert): elternzentrierte, schul- und app-übergreifende Bündelung der Klausur- und Lerntermine über mehrere Kinder hinweg – inklusive Erkennung von Überschneidungen und proaktiver Erinnerung an Vorbereitungszeiten.</p><p>Ehrliche Einordnung: Es gibt inzwischen elternzentrierte Planer (Kategorie D), die Termine pro Kind bündeln. Die Opportunity ist dadurch schärfer, nicht verschwunden: Keiner dieser Anbieter kombiniert zugleich eine kindübergreifende Kollisions-Erkennung von Klausurterminen, einen Prüfungsvorbereitungs-Fokus und Unabhängigkeit von Schul-IT und Kind-Gerät.</p></div>`);
 }
 
 function projektBMC() {
