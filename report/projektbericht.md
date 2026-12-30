@@ -140,7 +140,15 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
   auf den St. Galler Business Model Navigator mit seinen 55+ Mustern
   (Gassmann et al., 2021, S. 25), insbesondere auf die Muster Freemium
   (Gassmann et al., 2021, S. 189–193) und Subscription (Gassmann et al., 2021,
-  S. 336–339).
+  S. 336–339). Der Klausurplaner adressiert bewusst einen Nischenmarkt; die
+  Long-Tail-Diskussion zeigt jedoch, dass der Begriff uneinheitlich verwendet
+  wird und die erwartete Nischen-Dominanz empirisch fraglich bleibt (Eckert,
+  Hinz & Skiera, 2009, S. 761–764). Elberses empirische Analyse widerlegt die
+  Long-Tail-These: Hits und Blockbuster bleiben dominant, Nischenangebote sind
+  schwer profitabel (Elberse, 2008, S. 88–96); dem steht Anderson (2006, zitiert
+  nach Elberse, 2008, S. 88) gegenüber. Die schwer direkte Monetarisierbarkeit
+  von Nischen spricht daher für ein alternatives Erlösmodell und nicht primär
+  für einen Endkunden-Kauf.
 
 ## 6. Business Model Canvas v1.0 (Phase V)
 
@@ -182,6 +190,8 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
 > **APA-Stil (7th Edition).** _wird im Laufe der Ausarbeitung ergänzt._
 
 - DAK. (2025). *Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag)*. Statista. https://de.statista.com/statistik/daten/studie/1489507/umfrage/taegliche-mediennutzungsdauer-unter-schulkindern-in-deutschland-nach-klassen/
+- Eckert, J., Hinz, O. & Skiera, B. (2009). Long Tail. *Die Betriebswirtschaft, 69*(6), 761–765.
+- Elberse, A. (2008). Should you invest in the Long Tail? *Harvard Business Review, 86*(7/8), 88–96.
 - Gassmann, O., Frankenberger, K. & Choudury, M. (2021). *Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator* (3., überarb. u. erw. Aufl.). Hanser.
 - Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 79–91). Springer Gabler.
 - Osterwalder, A. & Pigneur, Y. (2011). *Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer*. Campus.
