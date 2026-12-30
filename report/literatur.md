@@ -59,7 +59,8 @@
 | Autor(en) | Werk (Kurztitel) | Wofür im Bericht | Campus-Suchbegriff | Status |
 | --- | --- | --- | --- | --- |
 | Anderson, C. | The Long Tail | Long-Tail-Argument (Marktlogik D3) | „Long Tail Anderson" | offen |
-| Elberse, A. | Blockbusters | Gegenposition zu Long Tail (kritische Marktlogik) | „Blockbusters Elberse" | offen |
+| Elberse, A. (2008) | Should you invest in the Long Tail? | empirische Gegenposition zur Long-Tail-These: Hits/Blockbuster bleiben dominant, Nische schwer monetarisierbar (Marktlogik D3, Erlösmodell) | „Should you invest in the Long Tail Elberse" | aufgenommen |
+| Eckert, J., Hinz, O. & Skiera, B. (2009) | Long Tail (DBW) | deutschsprachiger Überblick + Kritik am uneinheitlichen Long-Tail-Begriff, Nischen-Dominanz empirisch fraglich (Marktlogik D3) | „Long Tail Eckert Hinz Skiera Die Betriebswirtschaft" | aufgenommen |
 | `[Autor]` | Übersichtswerk digitale Geschäftsmodelle | digitale BM-Typen, Freemium/Subscription | „digitale Geschäftsmodelle", „digital business models" | offen |
 | `[Autor]` | Plattformökonomie / Netzwerkeffekte | Skalierung, Plattform-/Netzwerkeffekte (D3) | „Plattformökonomie", „network effects platform" | offen |
 
@@ -178,3 +179,5 @@ Fremdquelle in das Literaturverzeichnis.
 - DAK. (2025). *Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag)*. Statista. https://de.statista.com/statistik/daten/studie/1489507/umfrage/taegliche-mediennutzungsdauer-unter-schulkindern-in-deutschland-nach-klassen/ (Jahr/Auflage im Campus-Zugang bzw. Impressum verifizieren)
 - Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 79–91). Springer Gabler.
 - Schwarz-Musch, A. (2016). Customer Centered Innovation: Einbeziehung von Kunden in den Innovationsprozess. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), *Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell* (S. 95–105). Springer Gabler.
+- Eckert, J., Hinz, O. & Skiera, B. (2009). Long Tail. *Die Betriebswirtschaft, 69*(6), 761–765.
+- Elberse, A. (2008). Should you invest in the Long Tail? *Harvard Business Review, 86*(7/8), 88–96.
