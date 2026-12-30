@@ -33,7 +33,7 @@ Die Website ist reines HTML/CSS/JS **ohne Build-Schritt**:
   Datenerhebung ein sichtbarer Platzhalter. Annahmen im Business Model Canvas und
   in der Marktanalyse sind als Hypothese gekennzeichnet; Quellenhinweise aus der
   Marktanalyse bleiben erhalten.
-- **Grundlagenliteratur aufgenommen:** Die acht Quellen stehen im
+- **Grundlagenliteratur aufgenommen:** Die zehn Quellen stehen im
   Literaturverzeichnis der Seite „Projektbericht & Dokumente" (APA nach
   IU-Vorgabe; bei Online-Quellen ohne Abrufdatum). Neben den Grundlagen- und
   Marktquellen sind dort auch zwei deutsche Vorgehens-/Methodik-Quellen
