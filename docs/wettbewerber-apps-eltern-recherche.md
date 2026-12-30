@@ -22,10 +22,9 @@ Schule sie freischalten muss.
   Kinder (Geschwister). Die Synchronisation läuft über das Kind-Gerät bzw.
   iCloud; die App ist auf das Apple-Ökosystem beschränkt.
 - **Plattformen:** iOS / iPadOS (Apple App Store); keine Android-Version.
-- **Preismodell (EUR, DE):** Grundfunktionen kostenlos ladbar; ein optionaler
-  Premium-/In-App-Kauf ist im Store-Eintrag angegeben, jedoch dort nicht mit
-  einem festen Euro-Betrag ausgewiesen (daher hier nicht beziffert, um keine
-  Zahlen zu erfinden).
+- **Preismodell (EUR, DE):** Grundfunktionen kostenlos (werbefinanziert);
+  SchulPlaner Pro kostet **1,99 € pro Monat**, **7,99 € pro Jahr** oder
+  **22,99 € einmalig (Lifetime)**.
 - **Primärquellen:** Apple App Store (Store-Region Deutschland),
   <https://apps.apple.com/de/app/schulplaner/id1146446451>.
 
@@ -36,9 +35,9 @@ Schule sie freischalten muss.
   Kinder in einem gemeinsamen Kalender; der Fokus liegt auf der Organisation des
   Familienalltags (Voll-Familienkalender), nicht speziell auf Klausuren.
 - **Plattformen:** iOS / iPadOS (Apple App Store), Android (Google Play).
-- **Preismodell (EUR, DE):** Kostenlos ladbar mit optionalem Premium-Abo; der
-  Store-Eintrag weist die Abo-Stufe aus, nennt aber in den eingesehenen Quellen
-  keinen festen Euro-Betrag (daher hier nicht beziffert).
+- **Preismodell (EUR, DE):** Kostenlos ladbar mit optionalem Premium-Abo;
+  FamilyPlan Premium kostet **3,99 € pro Monat** oder **39,99 € pro Jahr
+  (Familienpreis)**, mit **30 Tagen gratis**.
 - **Primärquellen:** Hersteller-Website <https://www.familyplan.app/>; Apple App
   Store (Store-Region Deutschland) und Google Play (Store-Region Deutschland).
 
@@ -50,9 +49,8 @@ Schule sie freischalten muss.
   einen Voll-Familienkalender ohne schul- oder klausurspezifische Logik.
 - **Plattformen:** iOS / iPadOS (Apple App Store), Android (Google Play), Web.
 - **Preismodell (EUR, DE):** Kostenlose Basisversion mit optionalem
-  Premium-Abo; die Store-/Website-Angaben weisen die Premium-Stufe aus, der
-  konkrete Euro-Betrag ist in den eingesehenen Quellen nicht einheitlich
-  ausgewiesen (daher hier nicht beziffert).
+  Premium-Abo; FamilyWall Premium kostet **4,99 € pro Monat** oder
+  **39,99 € pro Jahr**, nach **30 Tagen gratis**.
 - **Primärquellen:** Hersteller-Website <https://www.familywall.com/>; Apple App
   Store und Google Play (jeweils Store-Region Deutschland).
 
@@ -63,16 +61,17 @@ Schule sie freischalten muss.
   anlegen, sodass Eltern mehrere Kinder abbilden können; die App ist
   gerätegebunden auf Android.
 - **Plattformen:** Android (Google Play); keine iOS-Version.
-- **Preismodell (EUR, DE):** Kostenlos ladbar, werbe- bzw.
-  In-App-Kauf-finanziert; ein fester Euro-Preis ist im Store-Eintrag nicht
-  ausgewiesen (daher hier nicht beziffert).
+- **Preismodell (EUR, DE):** Kostenlos (werbefinanziert) mit optionalen
+  In-App-Käufen (Beträge variieren).
 - **Primärquellen:** Google Play (Store-Region Deutschland),
   <https://play.google.com/store/apps/details?id=daldev.android.gradehelper>.
 
-> **Hinweis zur Preisangabe:** Wo die offiziellen Store-Einträge keinen festen
-> Euro-Betrag ausweisen (optionale In-App-Käufe / Abos ohne genannte Höhe), wird
-> der Betrag hier bewusst nicht beziffert, statt eine Zahl zu erfinden. Belegte
-> Euro-Beträge stehen in Abschnitt 2 (SchoolFox-Schullizenz).
+> **Hinweis zur Preisangabe:** Alle Euro-Beträge sind für die Store-Region
+> Deutschland angegeben und beruhen auf offiziellen Store-Einträgen und
+> Hersteller-Websites. Wo nur optionale In-App-Käufe ohne feste Höhe bestehen
+> (Dal Cin), ist dies als „Beträge variieren" vermerkt, statt eine Zahl zu
+> erfinden; die SchoolFox-Grundgebühr wird aus demselben Grund mit „zzgl.
+> Grundgebühr" angegeben.
 
 ---
 
@@ -103,8 +102,9 @@ einsetzt und den Elternzugang freischaltet. Die Bindung besteht jeweils an
   Klassenarbeitsterminen. Auch hier ist der Zugang an **eine** Schule gebunden.
 - **Plattformen:** iOS / iPadOS, Android; zusätzlich Web.
 - **Kosten für Eltern (EUR, DE):** Für Eltern **kostenlos**. Die Finanzierung
-  läuft über die **Schullizenz ab 1,00–2,00 € pro Schüler und Jahr** (die Schule
-  bzw. der Schulträger ist Vertrags- und Zahlungspartner).
+  läuft über die **Schullizenz ab 1,00 € bis 2,00 € pro Schüler und Jahr zzgl.
+  Grundgebühr** (die Schule bzw. der Schulträger ist Vertrags- und
+  Zahlungspartner).
 - **Primärquellen:** Hersteller-Website <https://foxeducation.com/schoolfox/>;
   Apple App Store und Google Play (jeweils Store-Region Deutschland).
 
@@ -114,12 +114,12 @@ einsetzt und den Elternzugang freischaltet. Die Bindung besteht jeweils an
 
 | App | Besonderheit für Eltern | Plattformen | Kosten für Eltern (EUR, DE) | Primärquelle |
 | --- | --- | --- | --- | --- |
-| SchulPlaner (Eltern-Modus) | Eltern-Modus mit Geschwister-Unterstützung; an Kind-Gerät / iCloud gebunden | iOS / iPadOS | Basis kostenlos; optionaler In-App-Kauf (Betrag im Store nicht ausgewiesen) | Apple App Store (de) |
-| FamilyPlan | Elternzentrierter Voll-Familienkalender, bündelt Termine pro Kind | iOS / iPadOS, Android | Kostenlos mit optionalem Premium-Abo (Betrag nicht ausgewiesen) | Hersteller-Website; Apple App Store & Google Play (de) |
-| FamilyWall | Elternzentrierter Voll-Familienkalender, Termine pro Familienmitglied | iOS / iPadOS, Android, Web | Basis kostenlos; optionales Premium-Abo (Betrag nicht einheitlich ausgewiesen) | Hersteller-Website; Apple App Store & Google Play (de) |
-| Schulplaner (Dal Cin) | Mehrere Kinderprofile möglich; gerätegebunden | Android | Kostenlos (werbe- / In-App-Kauf-finanziert, Betrag nicht ausgewiesen) | Google Play (de) |
-| Untis Mobile (WebUntis) | Eltern-Zugang zu Plan und ggf. Prüfungsterminen, an eine Schule gebunden | iOS / iPadOS, Android, Web | Kostenlos für Eltern (über Schullizenz) | Hersteller-Website; Apple App Store & Google Play (de) |
-| SchoolFox | Eltern-Zugang zu Mitteilungen/Terminen, an eine Schule gebunden | iOS / iPadOS, Android, Web | Kostenlos für Eltern; Schullizenz ab 1,00–2,00 € pro Schüler/Jahr | Hersteller-Website; Apple App Store & Google Play (de) |
+| SchulPlaner (Eltern-Modus) | Eltern-Modus mit Geschwister-Unterstützung; an Kind-Gerät / iCloud gebunden | iOS / iPadOS | Grundfunktionen kostenlos (werbefinanziert); SchulPlaner Pro 1,99 €/Monat, 7,99 €/Jahr oder 22,99 € einmalig (Lifetime) | Apple App Store (de) |
+| FamilyPlan | Elternzentrierter Voll-Familienkalender, bündelt Termine pro Kind | iOS / iPadOS, Android | Kostenlos; FamilyPlan Premium 3,99 €/Monat oder 39,99 €/Jahr (Familienpreis), 30 Tage gratis | Hersteller-Website; Apple App Store & Google Play (de) |
+| FamilyWall | Elternzentrierter Voll-Familienkalender, Termine pro Familienmitglied | iOS / iPadOS, Android, Web | Basis kostenlos; FamilyWall Premium 4,99 €/Monat oder 39,99 €/Jahr, nach 30 Tagen gratis | Hersteller-Website; Apple App Store & Google Play (de) |
+| Schulplaner (Dal Cin) | Mehrere Kinderprofile möglich; gerätegebunden | Android | Kostenlos (werbefinanziert) mit optionalen In-App-Käufen (Beträge variieren) | Google Play (de) |
+| Untis Mobile (WebUntis) | Eltern-Zugang zu Plan und ggf. Prüfungsterminen, an eine Schule gebunden | iOS / iPadOS, Android, Web | Für Eltern/Schüler komplett kostenlos (Lizenz trägt Schule/Schulträger) | Hersteller-Website; Apple App Store & Google Play (de) |
+| SchoolFox | Eltern-Zugang zu Mitteilungen/Terminen, an eine Schule gebunden | iOS / iPadOS, Android, Web | Für Eltern kostenlos; Schullizenz ab 1,00 € bis 2,00 € pro Schüler/Jahr zzgl. Grundgebühr | Hersteller-Website; Apple App Store & Google Play (de) |
 
 ---
 

@@ -286,33 +286,33 @@ Quellensammlung zu diesen Apps findet sich in
 - **SchulPlaner (Eltern-Modus):** Schüler-/Eltern-App für Stundenplan,
   Hausaufgaben, Noten und Prüfungen. _Zielgruppe & Value Proposition:_ Eltern
   erhalten über den Eltern-Modus Einblick in die Schulorganisation ihrer Kinder,
-  inkl. Geschwister-Unterstützung. _Erlös-/Kostenlogik:_ Basis kostenlos ladbar,
-  optionaler In-App-Kauf; die offiziellen Store-Einträge weisen keinen festen
-  Euro-Betrag aus (daher nicht beziffert). _Bezug zum Projekt:_ elternnah, aber
+  inkl. Geschwister-Unterstützung. _Erlös-/Kostenlogik:_ Grundfunktionen
+  kostenlos (werbefinanziert); SchulPlaner Pro kostet 1,99 €/Monat, 7,99 €/Jahr
+  oder 22,99 € einmalig (Lifetime). _Bezug zum Projekt:_ elternnah, aber
   an das Kind-Gerät / iCloud gebunden und auf das Apple-Ökosystem beschränkt.
   _Quelle: Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im
   Projektverlauf._
 - **FamilyPlan:** Elternzentrierter Familienplaner. _Zielgruppe & Value
   Proposition:_ Eltern bündeln Termine, Aktivitäten und Aufgaben pro Kind in
   einem gemeinsamen Kalender. _Erlös-/Kostenlogik:_ kostenlos ladbar mit
-  optionalem Premium-Abo; kein fester Euro-Betrag in den eingesehenen Quellen
-  ausgewiesen (daher nicht beziffert). _Bezug zum Projekt:_ bündelt bereits
+  optionalem Premium-Abo; FamilyPlan Premium kostet 3,99 €/Monat oder
+  39,99 €/Jahr (Familienpreis), 30 Tage gratis. _Bezug zum Projekt:_ bündelt bereits
   Termine pro Kind, ist aber ein Voll-Familienkalender ohne schul- oder
   klausurspezifische Logik. _Quelle: Anbieter-Website bzw. App-Store-Eintrag
   (de), abgerufen im Projektverlauf._
 - **FamilyWall:** Elternzentrierte Familien-App mit gemeinsamem Kalender und
   Zusatzfunktionen (Aufgaben, Einkauf, Standort). _Zielgruppe & Value
   Proposition:_ Termine pro Familienmitglied/Kind an einem Ort. _Erlös-/
-  Kostenlogik:_ kostenlose Basis mit optionalem Premium-Abo; Euro-Betrag in den
-  eingesehenen Quellen nicht einheitlich ausgewiesen (daher nicht beziffert).
+  Kostenlogik:_ kostenlose Basis mit optionalem Premium-Abo; FamilyWall Premium
+  kostet 4,99 €/Monat oder 39,99 €/Jahr, nach 30 Tagen gratis.
   _Bezug zum Projekt:_ elternzentriert und kind-bündelnd, aber ebenfalls ein
   generischer Voll-Familienkalender ohne Klausur-/Lernfokus. _Quelle:
   Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf._
 - **Schulplaner von Dal Cin:** Schulplaner-App für Stundenplan, Hausaufgaben,
   Noten und Prüfungen. _Zielgruppe & Value Proposition:_ mehrere Kinderprofile
   anlegbar, sodass Eltern mehrere Kinder abbilden können. _Erlös-/Kostenlogik:_
-  kostenlos ladbar (werbe-/In-App-Kauf-finanziert); kein fester Euro-Betrag im
-  Store-Eintrag ausgewiesen (daher nicht beziffert). _Bezug zum Projekt:_ erlaubt
+  kostenlos (werbefinanziert) mit optionalen In-App-Käufen (Beträge variieren).
+  _Bezug zum Projekt:_ erlaubt
   mehrere Kinder, ist aber gerätegebunden auf Android. _Quelle: Anbieter-Website
   bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf._
 
