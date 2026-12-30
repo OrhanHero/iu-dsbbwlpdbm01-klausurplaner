@@ -260,7 +260,7 @@ Muster und seinem Monetarisierungsort ("Capture") zu.
 | SchoolFox | B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay) | Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement (Bargeld/Überweisung wird Schüler:innen zugeordnet) |
 | Sdui | B2B-SaaS-Plattform, Lock-in | Lizenz-/Vertragsmodelle mit Schulen, Kommunen, Ministerien |
 | Schulmanager Online | B2B-SaaS, modular (Baukasten), Lock-in | Lizenz je Schule; modular zubuchbar, kostenlos testbar |
-| TimeTree | Freemium + werbefinanziert | Werbung (Gratis-Version) + Premium-Abo (4,49 USD/Monat bzw. 44,99 USD/Jahr) |
+| TimeTree | Freemium + werbefinanziert | Werbung (Gratis-Version) + Premium-Abo (2,99 €/Monat, erster Monat gratis) |
 | Google/Apple Familienkalender | Plattform / Ökosystem, Hidden Revenue, Lock-in | Indirekt über Gerätebindung und Ökosystem (für Endnutzer kostenlos) |
 | Substitute (analog/informell) | Kein Geschäftsmodell | Keine Monetarisierung |
 
