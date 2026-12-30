@@ -515,7 +515,7 @@ function projektMarkt() {
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
   const kategorieB = [
-    "TimeTree (timetreeapp.com): geteilter Familien-/Gruppenkalender im Freemium-Modell: Gratis-Version werbefinanziert; TimeTree Premium 4,49 USD/Monat bzw. 44,99 USD/Jahr (Preise regionsabhängig). Quelle: Anbieter-Website, abgerufen im Projektverlauf.",
+    "TimeTree (timetreeapp.com): geteilter Familien-/Gruppenkalender im Freemium-Modell: Gratis-Version werbefinanziert; TimeTree Premium 2,99 €/Monat (erster Monat gratis; Preise regionsabhängig). Quelle: TimeTree Premium, App Store (DE), abgerufen im Projektverlauf.",
     "Google/Apple Familienkalender: für Endnutzer kostenlos; Monetarisierung indirekt über Plattform-Ökosystem und Gerätebindung (Hidden Revenue).",
   ].map((item) => `<li>${text(item)}</li>`).join("");
 
@@ -535,7 +535,7 @@ function projektMarkt() {
     ["SchoolFox", "B2B-SaaS, Lock-in, teils Hidden/Transaktions-Revenue (FoxPay)", "Lizenz gegenüber Schulen/Städten; FoxPay als Zahlungsmanagement"],
     ["Sdui", "B2B-SaaS-Plattform, Lock-in", "Lizenz-/Vertragsmodelle mit Schulen, Kommunen, Ministerien"],
     ["Schulmanager Online", "B2B-SaaS, modular (Baukasten), Lock-in / Long Tail", "Lizenz je Schule; modular zubuchbar, kostenlos testbar"],
-    ["TimeTree", "Freemium + werbefinanziert", "Werbung (Gratis) + Premium-Abo (4,49 USD/Monat bzw. 44,99 USD/Jahr)"],
+    ["TimeTree", "Freemium + werbefinanziert", "Werbung (Gratis) + Premium-Abo (2,99 €/Monat, erster Monat gratis)"],
     ["Google/Apple Familienkalender", "Plattform / Ökosystem, Hidden Revenue, Lock-in", "Indirekt über Gerätebindung und Ökosystem (für Endnutzer kostenlos)"],
     ["SchulPlaner (Eltern-Modus)", "Freemium + werbefinanziert", "Werbung (Gratis) + Pro-Kauf (1,99 €/Monat, 7,99 €/Jahr oder 22,99 € Lifetime)"],
     ["FamilyPlan", "Freemium + Abo", "Premium-Abo (3,99 €/Monat oder 39,99 €/Jahr, Familienpreis)"],
@@ -545,12 +545,12 @@ function projektMarkt() {
   ].map(([objekt, muster, capture]) => `<tr><td>${text(objekt)}</td><td>${text(muster)}</td><td>${text(capture)}</td></tr>`).join("");
 
   const vergleich = [
-    ["Kategorie A (B2B-Schul-Apps)", "nein", "ja", "nein"],
-    ["Kategorie B (B2C-Familien-Apps)", "ja", "nein", "nein"],
-    ["Kategorie C (Substitute)", "ja", "teilweise", "nein"],
-    ["Kategorie D (Eltern-/Familien-Schulplaner)", "ja", "teilweise", "teilweise (pro Kind, nicht app-übergreifend)"],
-    ["Geplante Lösung (Klausurplaner)", "ja", "ja", "ja"],
-  ].map(([objekt, eltern, schul, uebergreifend]) => `<tr><td>${text(objekt)}</td><td>${text(eltern)}</td><td>${text(schul)}</td><td>${text(uebergreifend)}</td></tr>`).join("");
+    ["Kategorie A (B2B-Schul-Apps)", "nein", "ja", "nein", "nein"],
+    ["Kategorie B (B2C-Familien-Apps)", "ja", "nein", "nein", "nein"],
+    ["Kategorie C (Substitute)", "ja", "teilweise", "nein", "nein"],
+    ["Kategorie D (Eltern-/Familien-Schulplaner)", "ja", "teilweise", "teilweise (pro Kind, nicht app-übergreifend)", "nein"],
+    ["Geplante Lösung (Klausurplaner)", "ja", "ja", "ja", "ja"],
+  ].map(([objekt, eltern, schul, uebergreifend, kollision]) => `<tr><td>${text(objekt)}</td><td>${text(eltern)}</td><td>${text(schul)}</td><td>${text(uebergreifend)}</td><td>${text(kollision)}</td></tr>`).join("");
 
   return page("Markt & Wettbewerb", "Deliverable 3 – Business Model Landscape") +
     docPanel("Einleitung & Methodik", "",
@@ -574,7 +574,7 @@ function projektMarkt() {
       `<table class="doc-table"><thead><tr><th scope="col">Analyseobjekt</th><th scope="col">Dominierendes Muster</th><th scope="col">Monetarisierung (Capture)</th></tr></thead><tbody>${marktlogik}</tbody></table>
        <p class="doc-note">Kursmuster: Subscription, Freemium, Werbe-/Hidden Revenue, Long Tail und Lock-in (vgl. Gassmann, Frankenberger &amp; Choudury, 2021). DVC-Hinweis: In Kategorie A fällt das Capture auf der Schulseite an, während der Wert bei Eltern und Schülern entsteht.</p>`) +
     docPanel("Value-Proposition-Vergleich", "",
-      `<table class="doc-table"><thead><tr><th scope="col">Angebot</th><th scope="col">elternzentriert?</th><th scope="col">Schul-/Lernbezug?</th><th scope="col">kind-/app-übergreifend?</th></tr></thead><tbody>${vergleich}</tbody></table>`) +
+      `<table class="doc-table"><thead><tr><th scope="col">Angebot</th><th scope="col">elternzentriert?</th><th scope="col">Schul-/Lernbezug?</th><th scope="col">kind-/app-übergreifend?</th><th scope="col">Kollisions-Erkennung + Prüfungsfokus?</th></tr></thead><tbody>${vergleich}</tbody></table>`) +
     docPanel("Opportunity", "als Hypothese, noch nicht validiert",
       `<div class="doc-hint"><p>Opportunity-Hypothese (noch nicht validiert): elternzentrierte, schul- und app-übergreifende Bündelung der Klausur- und Lerntermine über mehrere Kinder hinweg – inklusive Erkennung von Überschneidungen und proaktiver Erinnerung an Vorbereitungszeiten.</p><p>Ehrliche Einordnung: Es gibt inzwischen elternzentrierte Planer (Kategorie D), die Termine pro Kind bündeln. Die Opportunity ist dadurch schärfer, nicht verschwunden: Keiner dieser Anbieter kombiniert zugleich eine kindübergreifende Kollisions-Erkennung von Klausurterminen, einen Prüfungsvorbereitungs-Fokus und Unabhängigkeit von Schul-IT und Kind-Gerät.</p></div>`);
 }
