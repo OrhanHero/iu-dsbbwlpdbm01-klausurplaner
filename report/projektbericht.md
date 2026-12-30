@@ -140,9 +140,11 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
   auf den St. Galler Business Model Navigator mit seinen 55+ Mustern
   (Gassmann et al., 2021, S. 25), insbesondere auf die Muster Freemium
   (Gassmann et al., 2021, S. 189–193) und Subscription (Gassmann et al., 2021,
-  S. 336–339). Der Klausurplaner adressiert bewusst einen Nischenmarkt; die
-  Long-Tail-Diskussion zeigt jedoch, dass der Begriff uneinheitlich verwendet
-  wird und die erwartete Nischen-Dominanz empirisch fraglich bleibt (Eckert,
+  S. 336–339). Der Klausurplaner adressiert bewusst einen Nischenmarkt; Long
+  Tail ist dabei selbst eines der 55+ Muster des St. Galler Business Model
+  Navigators (Gassmann et al., 2021, S. 239–243). Die Long-Tail-Diskussion zeigt
+  jedoch, dass der Begriff uneinheitlich verwendet wird und die erwartete
+  Nischen-Dominanz empirisch fraglich bleibt (Eckert,
   Hinz & Skiera, 2009, S. 761–764). Elberses empirische Analyse widerlegt die
   Long-Tail-These: Hits und Blockbuster bleiben dominant, Nischenangebote sind
   schwer profitabel (Elberse, 2008, S. 88–96); dem steht Anderson (2006, zitiert
