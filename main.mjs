@@ -608,6 +608,8 @@ function projektKI() {
 function projektLiteratur() {
   const quellen = [
     "DAK. (2025). Tägliche digitale Mediennutzungsdauer unter Schulkindern in Deutschland nach Klassenstufen in den Jahren 2024 und 2025 (in Stunden pro Tag). Statista.",
+    "Eckert, J., Hinz, O. & Skiera, B. (2009). Long Tail. Die Betriebswirtschaft, 69(6), 761–765.",
+    "Elberse, A. (2008). Should you invest in the Long Tail? Harvard Business Review, 86(7/8), 88–96.",
     "Gassmann, O., Frankenberger, K. & Choudury, M. (2021). Geschäftsmodelle entwickeln: 55+ innovative Konzepte mit dem St. Galler Business Model Navigator (3., überarb. u. erw. Aufl.). Hanser.",
     "Kandolf, T. (2016). Geschäftsmodellentwicklung für Start-up Unternehmen. In P. Granig, E. Hartlieb & D. Lingenhel (Hrsg.), Geschäftsmodellinnovationen: Vom Trend zum Geschäftsmodell (S. 79–91). Springer Gabler.",
     "Osterwalder, A. & Pigneur, Y. (2011). Business Model Generation: Ein Handbuch für Visionäre, Spielveränderer und Herausforderer. Campus.",
