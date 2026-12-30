@@ -179,11 +179,10 @@ Lernbezug.
 ### 3.3 Erlös- & Kostenlogik
 
 - **TimeTree** nutzt ein **Freemium-Modell**: Die kostenlose Version ist
-  werbefinanziert; **TimeTree Premium** kostet **4,49 USD/Monat** bzw.
-  **44,99 USD/Jahr** (erster Monat gratis) und bietet werbefreie Nutzung,
-  Dateianhänge, Event-Priorisierung, vertikale Ansicht und dedizierten Support;
-  die Preise sind regionsabhängig. _Quelle: Anbieter-Website, abgerufen im
-  Projektverlauf._
+  werbefinanziert; **TimeTree Premium** kostet **2,99 €/Monat** (erster Monat
+  gratis) und bietet werbefreie Nutzung, Dateianhänge, Event-Priorisierung,
+  vertikale Ansicht und dedizierten Support; die Preise sind regionsabhängig.
+  _Quelle: TimeTree Premium, App Store (DE), abgerufen im Projektverlauf._
 - **Google/Apple Familienkalender** sind für Endnutzer kostenlos; die
   Monetarisierung erfolgt **indirekt** über das Plattform-Ökosystem und die
   Gerätebindung (Hidden Revenue). _Diese Einordnung ist branchenüblich bekannt;
@@ -309,12 +308,13 @@ Elternbedarf monetarisiert.
 
 ## 6. Value Proposition im Vergleich
 
-| Angebot | Zentrale Value Proposition | Elternzentriert? | Schul-/Lernbezug? | Kindübergreifend / app-übergreifend? |
-| --- | --- | --- | --- | --- |
-| Kategorie A (B2B-Schul-Apps) | Schulverwaltung & -kommunikation | Nein (Schule ist Kunde) | Ja | Nein (pro Schule/Lizenz) |
-| Kategorie B (B2C-Familien-Apps) | Generische Terminkoordination | Ja | Nein | Nein (manuelle Pflege) |
-| Kategorie C (Substitute) | Behelfsmäßiger Überblick | Ja | Teilweise | Nein (unstrukturiert) |
-| **Geplante Lösung (Klausurplaner)** | **Elternzentrierte, zentrale Klausur-/Lernübersicht über mehrere Kinder, Schulen und Kanäle** | **Ja** | **Ja** | **Ja (Bündelung als Kernnutzen)** |
+| Angebot | Zentrale Value Proposition | Elternzentriert? | Schul-/Lernbezug? | Kindübergreifend / app-übergreifend? | Kollisions-Erkennung + Prüfungsfokus? |
+| --- | --- | --- | --- | --- | --- |
+| Kategorie A (B2B-Schul-Apps) | Schulverwaltung & -kommunikation | Nein (Schule ist Kunde) | Ja | Nein (pro Schule/Lizenz) | Nein |
+| Kategorie B (B2C-Familien-Apps) | Generische Terminkoordination | Ja | Nein | Nein (manuelle Pflege) | Nein |
+| Kategorie C (Substitute) | Behelfsmäßiger Überblick | Ja | Teilweise | Nein (unstrukturiert) | Nein |
+| Kategorie D (Eltern-/Familien-Schulplaner) | Elternzentrierte Terminbündelung pro Kind | Ja | Teilweise | Teilweise (pro Kind, nicht app-übergreifend) | Nein |
+| **Geplante Lösung (Klausurplaner)** | **Elternzentrierte, zentrale Klausur-/Lernübersicht über mehrere Kinder, Schulen und Kanäle** | **Ja** | **Ja** | **Ja (Bündelung als Kernnutzen)** | **Ja** |
 
 Kein bestehendes Angebot verbindet alle vier Merkmale gleichzeitig:
 **elternzentriert**, **schul-/lernspezifisch**, **kindübergreifend** und **schul-
