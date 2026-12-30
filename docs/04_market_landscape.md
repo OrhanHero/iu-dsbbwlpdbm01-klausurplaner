@@ -147,6 +147,29 @@ nicht das zentrale Nutzenversprechen.
 > mehrere Kinder und Schulen hinweg**. Die genannten Module sind pro Schule bzw.
 > Lizenz organisiert und bieten keinen kindübergreifenden Elternfokus.
 
+### 2.6 Offizielle Eltern-Zugänge der Schul-Apps (ergänzender Hinweis)
+
+Ergänzend zum Obigen ist festzuhalten, dass zwei der Schul-Apps ausdrücklich
+**offizielle Eltern-Zugänge** über die Schul-Freischaltung anbieten, über die
+Eltern Prüfungstermine bzw. Klassenarbeiten einsehen können:
+
+- **Untis Mobile (WebUntis):** Eltern erhalten über die Schullizenz einen
+  Elternzugang zu Stundenplan, Vertretungen und – je nach freigeschaltetem Modul
+  – Prüfungs-/Klausurterminen. Für Eltern ist der Zugang **kostenlos** (die
+  Schule ist Vertrags- und Zahlungspartner). _Quelle: Anbieter-Website bzw.
+  App-Store-Eintrag (de), abgerufen im Projektverlauf._
+- **SchoolFox:** Eltern erhalten über die Schule einen Zugang zu Mitteilungen,
+  Terminen und – je nach Einsatz – Prüfungs-/Klassenarbeitsterminen. Für Eltern
+  ist der Zugang **kostenlos**; die **Schullizenz beginnt bei 1,00–2,00 € pro
+  Schüler und Jahr**. _Quelle: Anbieter-Website bzw. App-Store-Eintrag (de),
+  abgerufen im Projektverlauf._
+
+Beide Eltern-Zugänge sind jedoch jeweils an **eine** Schule gebunden: Sie bieten
+**keine kind- oder schulübergreifende Bündelung** der Termine über mehrere Kinder
+und Schulen hinweg. Eine Dokumentation der geprüften Eltern-Zugänge und
+eigenständigen Eltern-Planer findet sich in
+[`docs/wettbewerber-apps-eltern-recherche.md`](wettbewerber-apps-eltern-recherche.md).
+
 ---
 
 ## 3. Kategorie B – Indirekte B2C-Familien-Apps
@@ -248,6 +271,74 @@ behelfsmäßig erfüllen.
 
 ---
 
+## 4a. Kategorie D – Eltern-/Familien-Schulplaner
+
+**Analyseobjekte:** SchulPlaner (Eltern-Modus), FamilyPlan, FamilyWall,
+Schulplaner von Dal Cin.
+
+Dies sind **elternzentrierte Planer**, die Termine pro Kind bündeln – und damit
+die thematisch nächsten Wettbewerber des geplanten Produkts. Eine geprüfte
+Quellensammlung zu diesen Apps findet sich in
+[`docs/wettbewerber-apps-eltern-recherche.md`](wettbewerber-apps-eltern-recherche.md).
+
+### 4a.1 Kurzanalyse entlang der etablierten Logik
+
+- **SchulPlaner (Eltern-Modus):** Schüler-/Eltern-App für Stundenplan,
+  Hausaufgaben, Noten und Prüfungen. _Zielgruppe & Value Proposition:_ Eltern
+  erhalten über den Eltern-Modus Einblick in die Schulorganisation ihrer Kinder,
+  inkl. Geschwister-Unterstützung. _Erlös-/Kostenlogik:_ Grundfunktionen
+  kostenlos (werbefinanziert); SchulPlaner Pro kostet 1,99 €/Monat, 7,99 €/Jahr
+  oder 22,99 € einmalig (Lifetime). _Bezug zum Projekt:_ elternnah, aber
+  an das Kind-Gerät / iCloud gebunden und auf das Apple-Ökosystem beschränkt.
+  _Quelle: Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im
+  Projektverlauf._
+- **FamilyPlan:** Elternzentrierter Familienplaner. _Zielgruppe & Value
+  Proposition:_ Eltern bündeln Termine, Aktivitäten und Aufgaben pro Kind in
+  einem gemeinsamen Kalender. _Erlös-/Kostenlogik:_ kostenlos ladbar mit
+  optionalem Premium-Abo; FamilyPlan Premium kostet 3,99 €/Monat oder
+  39,99 €/Jahr (Familienpreis), 30 Tage gratis. _Bezug zum Projekt:_ bündelt bereits
+  Termine pro Kind, ist aber ein Voll-Familienkalender ohne schul- oder
+  klausurspezifische Logik. _Quelle: Anbieter-Website bzw. App-Store-Eintrag
+  (de), abgerufen im Projektverlauf._
+- **FamilyWall:** Elternzentrierte Familien-App mit gemeinsamem Kalender und
+  Zusatzfunktionen (Aufgaben, Einkauf, Standort). _Zielgruppe & Value
+  Proposition:_ Termine pro Familienmitglied/Kind an einem Ort. _Erlös-/
+  Kostenlogik:_ kostenlose Basis mit optionalem Premium-Abo; FamilyWall Premium
+  kostet 4,99 €/Monat oder 39,99 €/Jahr, nach 30 Tagen gratis.
+  _Bezug zum Projekt:_ elternzentriert und kind-bündelnd, aber ebenfalls ein
+  generischer Voll-Familienkalender ohne Klausur-/Lernfokus. _Quelle:
+  Anbieter-Website bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf._
+- **Schulplaner von Dal Cin:** Schulplaner-App für Stundenplan, Hausaufgaben,
+  Noten und Prüfungen. _Zielgruppe & Value Proposition:_ mehrere Kinderprofile
+  anlegbar, sodass Eltern mehrere Kinder abbilden können. _Erlös-/Kostenlogik:_
+  kostenlos (werbefinanziert) mit optionalen In-App-Käufen (Beträge variieren).
+  _Bezug zum Projekt:_ erlaubt
+  mehrere Kinder, ist aber gerätegebunden auf Android. _Quelle: Anbieter-Website
+  bzw. App-Store-Eintrag (de), abgerufen im Projektverlauf._
+
+### 4a.2 Differenzierung gegen die vier Abgrenzungsmerkmale des Projekts
+
+Die vier Abgrenzungsmerkmale des geplanten Produkts sind: (1) app- und
+schulübergreifend, (2) mehrere Kinder, (3) kindübergreifende Überschneidungs-/
+Kollisions-Erkennung von Klausurterminen, (4) Prüfungsvorbereitungs-Fokus. Entlang
+dieser Merkmale ergibt sich ein sachliches, belegbares Bild:
+
+- **FamilyPlan** und **FamilyWall** bündeln bereits Termine pro Kind und sind
+  elternzentriert; sie erfüllen damit das Merkmal „mehrere Kinder".
+- Der **SchulPlaner-Eltern-Modus** unterstützt Geschwister, ist aber an das
+  Kind-Gerät / iCloud gebunden und auf Apple beschränkt.
+- **Dal Cin** erlaubt mehrere Kinderprofile, ist aber auf Android gerätegebunden.
+
+**Keine** dieser Apps bietet jedoch eine **kindübergreifende Überschneidungs-/
+Kollisions-Erkennung von Klausurterminen** oder einen gezielten
+**Prüfungsvorbereitungs-Fokus**: Sie sind entweder **Voll-Familienkalender**
+(FamilyPlan, FamilyWall) oder an ein Gerät bzw. Ökosystem gebunden (SchulPlaner,
+Dal Cin). Die elternzentrierte Bündelung existiert hier also teilweise, die
+klausurspezifische Kollisions-Erkennung und der Prüfungsvorbereitungs-Fokus
+hingegen nicht.
+
+---
+
 ## 5. Digitale Business-Model-Typen & Marktlogik
 
 Die untersuchten Angebote lassen sich den aus dem Kurs bekannten
@@ -341,15 +432,35 @@ Begründung aus der Geschäftsmodell-Analyse:
   Die Lücke liegt **nicht** darin, ob Klausurdaten digital vorliegen, sondern dass
   diese Module **pro Schule/Lizenz** organisiert sind und **keinen
   kindübergreifenden, app-übergreifenden Elternfokus** bieten. Nutzen (bei Eltern)
-  und Monetarisierung (bei der Schule) fallen auseinander.
+  und Monetarisierung (bei der Schule) fallen auseinander. Untis Mobile (WebUntis)
+  und SchoolFox bieten zudem **offizielle Eltern-Zugänge**, über die Eltern
+  Prüfungstermine einsehen können – diese sind aber an **eine** Schule gebunden.
 - **Indirekte B2C-Familien-Apps** (Kategorie B) sind elternnah, aber **generisch**
   und erfordern **manuellen Übertragungsaufwand** ohne Schul-/Lernbezug.
 - **Substitute** (Kategorie C) sind **fehleranfällig**, unstrukturiert und nicht
   skalierbar.
+- **Eltern-/Familien-Schulplaner** (Kategorie D) sind inzwischen elternzentriert
+  und bündeln **Termine pro Kind** (FamilyPlan, FamilyWall, SchulPlaner-Eltern-
+  Modus, Dal Cin). Sie schließen damit einen Teil der früher angenommenen Lücke –
+  bleiben jedoch entweder Voll-Familienkalender oder an ein Gerät/Ökosystem
+  gebunden.
+
+Ehrliche Einordnung: Es gibt inzwischen elternzentrierte Planer (Kategorie D), die
+Termine pro Kind bündeln, sowie Eltern-Zugänge der Schul-Apps (Untis, SchoolFox).
+Die verbleibende Opportunity ist dadurch **schärfer, nicht verschwunden**: Keiner
+dieser Anbieter kombiniert zugleich (a) eine **kindübergreifende Überschneidungs-/
+Kollisions-Erkennung von Klausurterminen**, (b) einen gezielten
+**Prüfungsvorbereitungs-/Lernzeit-Fokus statt Voll-Familienkalender** und (c)
+**Unabhängigkeit von Schul-IT und Kind-Gerät** zugleich.
 
 > **Opportunity-Hypothese (noch nicht validiert):** Es besteht eine Lücke für eine
 > **elternorientierte, zentrale Klausur-/Lernübersicht**, die Termine mehrerer
-> Kinder und mehrerer Kanäle bündelt, Überschneidungen erkennt und proaktiv an
-> Vorbereitungszeiten erinnert. Diese These wird in `03_customer_evidence.md`
-> anhand der Umfrageergebnisse geprüft und fließt in den Business Model Canvas
+> Kinder und mehrerer Kanäle bündelt und die drei Merkmale (a)
+> kindübergreifende Überschneidungs-/Kollisions-Erkennung von Klausurterminen, (b)
+> Prüfungsvorbereitungs-/Lernzeit-Fokus statt Voll-Familienkalender und (c)
+> Unabhängigkeit von Schul-IT und Kind-Gerät **zugleich** vereint. Weder die
+> Schul-Apps und ihre Eltern-Zugänge (Kategorie A) noch die Familien-Apps
+> (Kategorie B) noch die eigenständigen Eltern-Planer (Kategorie D) decken diese
+> Kombination bislang ab. Diese These wird in `03_customer_evidence.md` anhand der
+> Umfrageergebnisse geprüft und fließt in den Business Model Canvas
 > (`05_bmc_v1.md`) ein.

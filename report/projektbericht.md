@@ -132,7 +132,23 @@ Das Deckblatt folgt der offiziellen IU-Vorlage
   Familienkalender – Defizite: `[…]`
 - **5.3 Substitute:** analoge Wandkalender, Hausaufgabenhefte, WhatsApp-
   Elterngruppen, Kühlschranknotizen.
-- **5.4 Marktlücke und Positionierung:** `[…]` _(als Hypothese gekennzeichnet)_
+- **5.4 Elternzentrierte Planer (Kategorie D):** SchulPlaner-Eltern-Modus,
+  FamilyPlan, FamilyWall, Dal Cin – elternzentrierte Planer, die Termine pro
+  Kind bündeln und damit die thematisch nächsten Wettbewerber sind. FamilyPlan
+  und FamilyWall sind Voll-Familienkalender; der SchulPlaner-Eltern-Modus ist an
+  das Kind-Gerät / iCloud (Apple) gebunden, Dal Cin ist gerätegebunden auf
+  Android. Keiner dieser Anbieter bietet eine kindübergreifende Kollisions-
+  Erkennung von Klausurterminen oder einen gezielten Prüfungsvorbereitungs-Fokus.
+  Zusätzlich bieten die Schul-Apps Untis Mobile (WebUntis) und SchoolFox
+  offizielle, aber je an eine Schule gebundene Eltern-Zugänge (Anbieter-Websites
+  bzw. App-Store-Einträge (de), abgerufen im Projektverlauf). Belege siehe
+  [`docs/wettbewerber-apps-eltern-recherche.md`](../docs/wettbewerber-apps-eltern-recherche.md).
+- **5.5 Marktlücke und Positionierung:** `[…]` _(als Hypothese gekennzeichnet)_
+  Trotz elternzentrierter Planer (Kategorie D) und der Eltern-Zugänge der
+  Schul-Apps bleibt die Positionierung tragfähig, aber schärfer: Die verbleibende
+  Lücke ist die **gleichzeitige** Kombination aus kindübergreifender Kollisions-
+  Erkennung von Klausurterminen, einem Prüfungsvorbereitungs-/Lernzeit-Fokus
+  (statt Voll-Familienkalender) und Unabhängigkeit von Schul-IT und Kind-Gerät.
   Der Markt für Bildungs-Apps in Deutschland wächst von rund 269 Mio. € (2025)
   auf prognostizierte rund 651 Mio. € (2030) (Statista Market Insights, 2026).
   Schulkinder in Deutschland nutzen digitale Medien an Schultagen durchschnittlich
